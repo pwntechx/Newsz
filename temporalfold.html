@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="description" content="Temporal Fold — a hybrid black hole / white hole model. One load-bearing hypothesis on published Planck-star physics and the Feynman–Stueckelberg interpretation.">
+<title>TEMPORAL FOLD · Time-Reversal Hybrid Model · PWNTECHX v3.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0C0F; --bg-2:#0E1115; --panel:#12161B; --panel-2:#171C22;
+    --line:#20262D; --line-strong:#313840;
+    --ink:#E4E8EC; --ink-dim:#A3ABB3; --ink-faint:#737B83;
+    --teal:#5FB3A3; --coral:#D97757; --amber:#D9A857; --red:#C0555A;
+    --svg-blue:#5B9FE0; --svg-coral:#E08B63;
+    --glow-teal:rgba(95,179,163,0.10); --glow-coral:rgba(217,119,87,0.08);
+    --serif:'Newsreader',Georgia,'Times New Roman',serif;
+    --mono:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#FBFAF7; --bg-2:#F4F2EE; --panel:#F3F1EC; --panel-2:#ECE9E3;
+           --line:#E2DFD8; --line-strong:#CBC6BD;
+           --ink:#16181A; --ink-dim:#43484D; --ink-faint:#6B7278;
+           --teal:#2E8A76; --coral:#B85732; --amber:#9A6B16; --red:#A33A3F;
+           --svg-blue:#1D5FA8; --svg-coral:#B85732;
+           --glow-teal:rgba(46,138,118,0.08); --glow-coral:rgba(184,87,50,0.06); }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation:none !important; transition:none !important;} }
+  body{background:var(--bg); color:var(--ink); margin:0; -webkit-font-smoothing:antialiased;}
+  a{color:var(--teal);}
+  :focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:2px;}
+  .visually-hidden{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+
+  /* reading progress */
+  #progress{position:fixed; top:0; left:0; height:2px; width:0; background:linear-gradient(90deg,var(--svg-blue),var(--teal),var(--svg-coral)); z-index:30;}
+
+  /* hero */
+  header.hero{position:relative; overflow:hidden; border-bottom:1px solid var(--line);
+    background:radial-gradient(60% 80% at 85% 20%, var(--glow-coral), transparent 70%),
+               radial-gradient(70% 90% at 10% 100%, var(--glow-teal), transparent 70%), var(--bg-2);}
+  .hero-inner{max-width:760px; margin:0 auto; padding:28px 22px 40px; position:relative;}
+  .topline{display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:11.5px; letter-spacing:0.1em; color:var(--ink-faint);}
+  .topline a{color:var(--ink-faint); text-decoration:none;} .topline a:hover{color:var(--teal);}
+  .ver-chip{border:1px solid var(--line-strong); border-radius:999px; padding:3px 10px; color:var(--teal);}
+  .hero-grid{display:grid; grid-template-columns:1fr 168px; gap:20px; align-items:center; margin-top:34px;}
+  h1{font-family:var(--serif); font-weight:300; font-size:clamp(44px,8vw,68px); letter-spacing:-0.025em; margin:0; line-height:0.98;}
+  .subtitle{font-family:var(--serif); font-style:italic; color:var(--ink-dim); font-size:20px; margin:14px 0 0; line-height:1.45;}
+  .emblem{width:168px; height:168px;}
+  .emblem path{fill:none;}
+  .emblem .in{stroke:var(--svg-blue); stroke-width:2.2; stroke-dasharray:100; stroke-dashoffset:100; animation:draw 2.4s ease-out .2s forwards;}
+  .emblem .out{stroke:var(--svg-coral); stroke-width:2.2; stroke-dasharray:5 5; opacity:0; animation:fade 1s ease-out 2.4s forwards;}
+  @keyframes draw{to{stroke-dashoffset:0;}} @keyframes fade{to{opacity:1;}}
+
+  /* sticky section menu */
+  nav.toc{position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
+  nav.toc .row{max-width:760px; margin:0 auto; padding:0 14px; display:flex; gap:2px; overflow-x:auto; scrollbar-width:none;}
+  nav.toc .row::-webkit-scrollbar{display:none;}
+  nav.toc a{flex:none; font-family:var(--mono); font-size:11.5px; letter-spacing:0.04em; color:var(--ink-faint); text-decoration:none; padding:12px 9px; border-bottom:2px solid transparent;}
+  nav.toc a:hover{color:var(--ink);}
+  nav.toc a.active{color:var(--teal); border-bottom-color:var(--teal);}
+
+  main.wrap{max-width:760px; margin:0 auto; padding:34px 22px 90px; font-family:var(--serif); font-size:18px; line-height:1.72;}
+  p{color:var(--ink-dim); margin:0 0 18px;}
+  p b{color:var(--ink); font-weight:500;}
+
+  .stat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:0 0 34px;}
+  .stat-card{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px 14px;}
+  .stat-card .v{font-family:var(--mono); font-size:30px; color:var(--teal); line-height:1;}
+  .stat-card .l{font-family:var(--mono); font-size:10.5px; color:var(--ink-faint); letter-spacing:0.06em; margin-top:8px; line-height:1.45;}
+  .stat-card:nth-child(2) .v{color:var(--coral);} .stat-card:nth-child(3) .v{color:var(--amber);} .stat-card:nth-child(4) .v{color:var(--red);}
+
+  .lede{display:grid; gap:2px; margin-bottom:10px;}
+  .lede p{padding:16px 18px; background:var(--panel); border:1px solid var(--line); margin:0; font-size:16.5px;}
+  .lede p:first-child{border-radius:10px 10px 0 0;} .lede p:last-child{border-radius:0 0 10px 10px;}
+  .lede .k{display:block; font-family:var(--mono); font-size:11px; letter-spacing:0.1em; color:var(--teal); margin-bottom:4px; font-weight:500;}
+
+  section{scroll-margin-top:56px;}
+  h2.sys{display:flex; align-items:baseline; gap:12px; font-family:var(--mono); font-size:12px; letter-spacing:0.12em; color:var(--ink-faint); margin:64px 0 6px; font-weight:400;}
+  h2.sys .num{font-size:28px; letter-spacing:0; color:var(--teal); font-weight:500; line-height:1;}
+  h2.sys::after{content:""; flex:1; height:1px; background:var(--line); transform:translateY(-4px);}
+  h3.title{font-family:var(--serif); font-weight:400; font-size:30px; color:var(--ink); margin:4px 0 14px; line-height:1.18; letter-spacing:-0.01em;}
+  h3.title em{display:block; color:var(--ink-faint); font-style:italic; font-size:17px; margin-top:4px;}
+
+  table{width:100%; border-collapse:collapse; margin:20px 0; font-family:var(--mono); font-size:12.5px;}
+  th{text-align:left; color:var(--ink-faint); font-weight:400; letter-spacing:0.08em; padding:8px 10px; border-bottom:1px solid var(--line-strong); font-size:10.5px;}
+  td{padding:10px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--ink-dim); line-height:1.6;}
+  td:first-child{color:var(--ink); white-space:nowrap;}
+
+  /* the six stages */
+  ol.stages{list-style:none; padding:0; margin:24px 0; display:grid; grid-template-columns:repeat(3,1fr); gap:10px; counter-reset:st;}
+  ol.stages li{counter-increment:st; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px; position:relative;}
+  ol.stages li::before{content:counter(st, decimal-leading-zero); font-family:var(--mono); font-size:10.5px; color:var(--ink-faint);}
+  ol.stages .name{display:block; font-family:var(--serif); font-size:19px; color:var(--ink); margin:2px 0 8px;}
+  ol.stages .rel{display:inline-block; font-family:var(--mono); font-size:12px; color:var(--teal); border:1px solid color-mix(in srgb, var(--teal) 45%, transparent); border-radius:999px; padding:2px 9px; margin-bottom:8px;}
+  ol.stages .env{display:block; font-size:14.5px; color:var(--ink-dim); line-height:1.5;}
+  ol.stages li.in{border-top:2px solid var(--svg-blue);} ol.stages li.pivot{border-top:2px solid var(--ink);} ol.stages li.out{border-top:2px solid var(--svg-coral);}
+
+  /* callouts carry their standing */
+  .callout{position:relative; border:1px solid var(--line); border-left:3px solid var(--line-strong); border-radius:0 10px 10px 0; padding:16px 18px; margin:22px 0; background:var(--panel); font-size:16px; color:var(--ink-dim); line-height:1.68;}
+  .callout .k{display:inline-block; font-family:var(--mono); font-size:10.5px; letter-spacing:0.1em; margin-bottom:8px; padding:2px 8px; border-radius:4px; background:var(--panel-2); color:var(--ink);}
+  .callout.confirmed{border-left-color:var(--teal);} .callout.confirmed .k{color:var(--teal);}
+  .callout.hypothesis{border-left-color:var(--coral); background:linear-gradient(90deg, var(--glow-coral), transparent 60%), var(--panel);} .callout.hypothesis .k{color:var(--coral);}
+  .callout.tension{border-left-color:var(--amber);} .callout.tension .k{color:var(--amber);}
+  .callout.limit{border-left-color:var(--red);} .callout.limit .k{color:var(--red);}
+  .callout.core{border:1px solid color-mix(in srgb, var(--coral) 55%, transparent); border-left:3px solid var(--coral); font-size:17.5px; color:var(--ink);}
+
+  /* diagram */
+  figure{margin:26px 0;}
+  .diagram-box{background:var(--panel); border:1px solid var(--line-strong); border-radius:12px; padding:14px;}
+  .diagram-toggle{display:inline-flex; gap:2px; padding:3px; border:1px solid var(--line-strong); border-radius:8px; margin-bottom:10px; font-family:var(--mono); font-size:12px;}
+  .diagram-toggle button{background:none; border:0; color:var(--ink-faint); padding:6px 12px; border-radius:6px; cursor:pointer; font-family:inherit; font-size:inherit;}
+  .diagram-toggle button.active{background:var(--panel-2); color:var(--teal);}
+  #diagramSvg{display:block; width:100%; max-width:420px; margin:0 auto;}
+  #diagramSvg text{font-family:var(--mono);}
+  .ring{fill:none; stroke:var(--line-strong); stroke-width:1;}
+  .ring.core{fill:color-mix(in srgb, var(--ink) 6%, transparent);}
+  .layer{transition:opacity .35s ease;}
+  .dim .ring{opacity:.45;}
+  figcaption.diagram-caption{font-family:var(--mono); font-size:12px; color:var(--ink-faint); margin-top:10px; line-height:1.6;}
+
+  .mathblock{font-family:var(--mono); background:var(--bg-2); border:1px solid var(--line-strong); border-radius:10px; padding:18px 20px; margin:22px 0; font-size:14px; color:var(--ink); overflow-x:auto;}
+  .mathblock .label{color:var(--ink-faint); font-size:10.5px; letter-spacing:0.1em; display:block; margin-bottom:10px;}
+  .mathblock .eq{font-size:16px; color:var(--ink); white-space:nowrap;}
+  .mathblock .cite{color:var(--ink-faint); font-size:11.5px; margin-top:8px; display:block;}
+  .mathblock .explain{font-family:var(--serif); color:var(--ink-dim); font-size:16px; margin-top:14px; padding-top:14px; border-top:1px solid var(--line); line-height:1.65; white-space:normal;}
+
+  /* glass box */
+  .glassbox{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:20px;}
+  .gb-col{background:var(--panel); border:1px solid var(--line); border-top:3px solid var(--line-strong); border-radius:10px; padding:16px;}
+  .gb-col.v{border-top-color:var(--teal);} .gb-col.wp{border-top-color:var(--amber);} .gb-col.wm{border-top-color:#C99A4A;} .gb-col.o{border-top-color:var(--coral);}
+  .gb-label{font-family:var(--mono); font-size:11px; letter-spacing:0.1em; margin-bottom:10px; display:block; font-weight:500;}
+  .gb-col.v .gb-label{color:var(--teal);} .gb-col.wp .gb-label{color:var(--amber);} .gb-col.wm .gb-label{color:#C99A4A;} .gb-col.o .gb-label{color:var(--coral);}
+  .gb-col ul{margin:0; padding-left:18px; font-size:14.5px; line-height:1.6; color:var(--ink-dim);}
+  .gb-col li{margin-bottom:6px;}
+
+  .sources-box{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:28px 0; font-family:var(--mono); font-size:12px; color:var(--ink-dim); line-height:1.75;}
+  .sources-box .label{color:var(--teal); letter-spacing:0.1em; display:block; margin-bottom:10px; font-size:10.5px;}
+  .sources-box ul{margin:0; padding-left:16px;}
+
+  .changelog{font-family:var(--mono); font-size:12px; color:var(--ink-dim); margin-top:14px; border-left:1px solid var(--line-strong); padding-left:18px;}
+  .changelog .entry{position:relative; padding:6px 0 6px; line-height:1.6;}
+  .changelog .entry::before{content:""; position:absolute; left:-22px; top:13px; width:7px; height:7px; border-radius:50%; background:var(--line-strong);}
+  .changelog .entry.now::before{background:var(--teal); box-shadow:0 0 0 4px var(--glow-teal);}
+  .changelog .ver{color:var(--teal); margin-right:10px;}
+
+  .receipt{margin-top:40px; border:1px dashed var(--line-strong); border-radius:10px; padding:20px 22px; font-family:var(--mono); font-size:12px; color:var(--ink-faint); line-height:1.85;}
+  .receipt b{color:var(--ink); letter-spacing:0.08em;}
+  footer{margin-top:44px; padding-top:22px; border-top:1px solid var(--line); font-family:var(--mono); font-size:11px; color:var(--ink-faint); letter-spacing:0.05em; text-align:center; line-height:1.9;}
+  footer a{color:var(--ink-faint);}
+
+  @media (max-width:680px){
+    main.wrap{font-size:16.5px; padding:26px 18px 70px;}
+    .hero-grid{grid-template-columns:1fr 96px; gap:12px; margin-top:24px;}
+    .emblem{width:96px; height:96px;}
+    .subtitle{font-size:17px;}
+    .stat-grid{grid-template-columns:repeat(2,1fr);}
+    ol.stages{grid-template-columns:repeat(2,1fr);}
+    .glassbox{grid-template-columns:1fr;}
+    h3.title{font-size:25px;}
+    td:first-child{white-space:normal;}
+    .mathblock .eq{white-space:normal;}
+  }
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="topline"><a href="index.html">PWNTECHX · NEWSZ</a><span class="ver-chip">TEMPORAL FOLD · v3.1</span></div>
+    <div class="hero-grid">
+      <div>
+        <h1>Temporal Fold</h1>
+        <p class="subtitle">One worldline, folded at the core. Proper time reverses at the fold.</p>
+      </div>
+      <svg class="emblem" viewBox="0 0 380 400" aria-hidden="true">
+        <path class="in" pathLength="100" d="M367.4 164.0 L367.9 183.6 L366.3 202.9 L362.7 221.6 L357.1 239.6 L349.7 256.7 L340.5 272.6 L329.9 287.2 L317.8 300.4 L304.6 312.0 L290.4 322.0 L275.4 330.2 L259.8 336.7 L243.9 341.3 L227.7 344.1 L211.6 345.2 L195.7 344.4 L180.2 342.0 L165.3 337.9 L151.2 332.3 L138.0 325.3 L125.8 317.1 L114.8 307.7 L105.0 297.3 L96.6 286.1 L89.6 274.2 L84.0 261.8 L79.9 249.2 L77.3 236.3 L76.1 223.5 L76.3 210.9 L77.9 198.6 L80.8 186.7 L84.9 175.5 L90.1 164.9 L96.4 155.3 L103.5 146.5 L111.4 138.7 L119.9 132.0 L129.0 126.4 L138.4 121.9 L148.1 118.6 L157.8 116.4 L167.5 115.3 L177.1 115.4 L186.4 116.4 L195.3 118.5 L203.8 121.5 L211.6 125.3 L218.8 129.8 L225.3 135.0 L231.1 140.8 L236.0 147.0 L240.1 153.5 L243.3 160.3 L245.7 167.3 L247.2 174.2 L247.9 181.1 L247.9 187.8 L247.1 194.3 L245.5 200.5 L243.4 206.3 L240.7 211.7 L237.5 216.5 L233.9 220.8 L230.0 224.5 L225.7 227.7 L221.3 230.2 L216.8 232.1 L212.3 233.5 L207.8 234.3 L203.4 234.5 L199.2 234.3 L195.2 233.5 L191.5 232.4 L188.1 230.8 L185.0 229.0 L182.3 226.9 L180.0 224.6 L178.1 222.1 L176.5 219.6 L175.4 217.0 L174.5 214.4 L174.1 211.9 L173.9 209.5 L174.0 207.3 L174.4 205.1 L174.9 203.2 L175.6 201.5 L176.4 199.9 L177.1 198.5"/>
+        <path class="out" d="M177.1 198.5 L176.4 199.9 L175.6 201.5 L174.9 203.2 L174.4 205.1 L174.0 207.3 L173.9 209.5 L174.1 211.9 L174.5 214.4 L175.4 217.0 L176.5 219.6 L178.1 222.1 L180.0 224.6 L182.3 226.9 L185.0 229.0 L188.1 230.8 L191.5 232.4 L195.2 233.5 L199.2 234.3 L203.4 234.5 L207.8 234.3 L212.3 233.5 L216.8 232.1 L221.3 230.2 L225.7 227.7 L230.0 224.5 L233.9 220.8 L237.5 216.5 L240.7 211.7 L243.4 206.3 L245.5 200.5 L247.1 194.3 L247.9 187.8 L247.9 181.1 L247.2 174.2 L245.7 167.3 L243.3 160.3 L240.1 153.5 L236.0 147.0 L231.1 140.8 L225.3 135.0 L218.8 129.8 L211.6 125.3 L203.8 121.5 L195.3 118.5 L186.4 116.4 L177.1 115.4 L167.5 115.3 L157.8 116.4 L148.1 118.6 L138.4 121.9 L129.0 126.4 L119.9 132.0 L111.4 138.7 L103.5 146.5 L96.4 155.3 L90.1 164.9 L84.9 175.5 L80.8 186.7 L77.9 198.6 L76.3 210.9 L76.1 223.5 L77.3 236.3 L79.9 249.2 L84.0 261.8 L89.6 274.2 L96.6 286.1 L105.0 297.3 L114.8 307.7 L125.8 317.1 L138.0 325.3 L151.2 332.3 L165.3 337.9 L180.2 342.0 L195.7 344.4 L211.6 345.2 L227.7 344.1 L243.9 341.3 L259.8 336.7 L275.4 330.2 L290.4 322.0 L304.6 312.0 L317.8 300.4 L329.9 287.2 L340.5 272.6 L349.7 256.7 L357.1 239.6 L362.7 221.6 L366.3 202.9 L367.9 183.6 L367.4 164.0"/>
+        <circle cx="190" cy="200" r="8" fill="var(--ink)"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Section navigation" id="toc">
+  <div class="row">
+    <a href="#s01">01 Bounce</a><a href="#s02">02 Worldline</a><a href="#s03">03 Hypothesis</a><a href="#s04">04 Frame</a><a href="#s05">05 What Stands</a><a href="#s06">06 Open</a><a href="#s07">07 Limits</a><a href="#glassbox">Glass Box</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="v">1</div><div class="l">LOAD-BEARING CLAIM</div></div>
+    <div class="stat-card"><div class="v">1</div><div class="l">STANDING PREDICTION</div></div>
+    <div class="stat-card"><div class="v">1</div><div class="l">CANDIDATE MECHANISM, NOT YET A PREDICTION</div></div>
+    <div class="stat-card"><div class="v">1</div><div class="l">OPEN PROBLEM UPSTREAM OF ANY TEST</div></div>
+  </div>
+
+  <div class="lede">
+    <p><span class="k">PREMISE</span>A black hole does not end in a singularity. At Planck density, collapse halts and reverses. The published bounce model treats this as a symmetric geometry with forward-running matter. This document takes that symmetry at its word, applies it to the matter's own proper time, and follows the consequence: at the fold, proper time reverses sign relative to the exterior clock. By Feynman–Stueckelberg, a worldline with reversed proper time is an antiparticle. Infall and outflow are not two events. They are one worldline, folded and read twice.</p>
+    <p><span class="k">WHY IT MATTERS</span>The published model leaves one interpretive question open — whether the outflow is delayed-forward matter or genuine time-reversed matter. This document answers that question one way, and states exactly what would have to be seen to know if the answer is wrong. It does not modify general relativity, quantum field theory, or the bounce model. It takes one step the standard treatment does not take, and holds the consequence in the open.</p>
+    <p><span class="k">IMPLICATIONS</span>If the claim is correct: the outflow is antimatter by identity, not by analogy; the black hole leaves no compact remnant, because the outflow carries away all the mass-energy that fell in; neither direction through the fold is privileged, because proper time is defined only by comparison; the horizon is a null surface the worldline crosses, not a second worldline meeting it; and the fold's own tunneling timescale — not anything falling in later — is what determines how long the exterior interval is.</p>
+  </div>
+
+  <section aria-labelledby="symbols">
+  <h2 class="sys" id="symbols"><span class="num">00</span> SYMBOLS</h2>
+  <table>
+    <thead><tr><th scope="col">Symbol</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>t</td><td>Time — one component of spacetime.</td></tr>
+      <tr><td>sp</td><td>Space — the other component of spacetime. This work's own notation, deliberately not a standard symbol. t and sp are not two separate things; they are the two components of one thing. The comparison between them, at each stage, shows which component is dominant there.</td></tr>
+      <tr><td>τ</td><td>Proper time — the time measured along a worldline by the particle itself.</td></tr>
+      <tr><td>ρ</td><td>Density.</td></tr>
+      <tr><td>ρ<sub>P</sub></td><td>Planck density ≈ 5.16 × 10⁹⁶ kg/m³.</td></tr>
+      <tr><td>M</td><td>Black hole mass.</td></tr>
+      <tr><td>c, G, ħ</td><td>Standard constants: speed of light, gravitational constant, reduced Planck constant.</td></tr>
+    </tbody>
+  </table>
+  </section>
+
+  <section id="s01" aria-labelledby="h01">
+  <h2 class="sys"><span class="num">01</span> THE BOUNCE</h2>
+  <h3 class="title" id="h01">Planck Star <em>Published input, not this document's hypothesis</em></h3>
+  <p>At Planck density, quantum-gravitational pressure halts collapse before a true singularity forms. This is Rovelli and Vidotto's published 2014 result, extended since — a theoretical model from loop quantum gravity, not yet observed. A real, physically-formed black hole has no third region beyond the bounce — the mirror-universe structure exists only in the idealized eternal solution, never in one that formed by collapse. Inherited from general relativity broadly, not established by the Planck star papers specifically.</p>
+
+  <div class="mathblock">
+    <span class="label">BOUNCE CONDITION</span>
+    <span class="eq">ρ → ρ<sub>P</sub>, &nbsp; ρ<sub>P</sub> = c⁵ / (ħG²) ≈ 5.16 × 10⁹⁶ kg/m³</span>
+    <span class="cite">Independently confirmed against four published derivations.</span>
+  </div>
+
+  <div class="callout tension">
+    <span class="k">WALLED · PHYSICS</span><br>
+    The Kerr inner horizon this model passes through is a Cauchy horizon, believed unstable under Poisson–Israel mass inflation — counter-streaming radiation drives exponential mass growth there. The resulting "weak" null singularity diverges in tidal force but over such short proper time that spacetime is barely distorted. Unstable does not mean destroyed. Whether quantum gravity resolves this before it becomes physically significant is unresolved, not ruled out either way.
+  </div>
+  </section>
+
+  <section id="s02" aria-labelledby="h02">
+  <h2 class="sys"><span class="num">02</span> THE WORLDLINE</h2>
+  <h3 class="title" id="h02">One Path, Traversed Twice <em>Not a loop</em></h3>
+  <p>Infall and outflow are not two paths connecting the same two points. They are one path, folded at the core and read in opposite directions. Frame-dragging makes that path a spiral — not a straight radial line — even for a particle with zero initial angular momentum.</p>
+
+  <ol class="stages" aria-label="Dominance of time vs space across the six stages of the worldline">
+    <li class="in"><span class="name">Approach</span><span class="rel">t &gt; sp</span><span class="env">Ordinary spacetime; frame-drag negligible</span></li>
+    <li class="in"><span class="name">Horizon</span><span class="rel">t = sp</span><span class="env">Degenerate crossing — coefficients swap sign</span></li>
+    <li class="in"><span class="name">Descent</span><span class="rel">t &lt; sp</span><span class="env">Spiral tightens; inward motion now involuntary</span></li>
+    <li class="pivot"><span class="name">Core</span><span class="rel">pivot</span><span class="env">Planck density — classical GR breaks down; the bounce takes over</span></li>
+    <li class="out"><span class="name">Outflow</span><span class="rel">t &lt; sp → t = sp</span><span class="env">Same spiral, retraced, antiparticle</span></li>
+    <li class="out"><span class="name">Return</span><span class="rel">t &gt; sp</span><span class="env">Ordinary spacetime</span></li>
+  </ol>
+
+  <figure>
+    <div class="diagram-box">
+      <div class="diagram-toggle" role="group" aria-label="Diagram layer toggle">
+        <button id="btnContain" class="active" aria-pressed="true" type="button">Containment</button>
+        <button id="btnWorld" aria-pressed="false" type="button">Worldline</button>
+      </div>
+      <svg id="diagramSvg" viewBox="0 0 380 400" role="img" aria-labelledby="svgTitle" tabindex="0">
+        <title id="svgTitle">Containment: spacetime, horizon, inner horizon, core</title>
+        <defs>
+          <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="var(--svg-blue)" stroke-width="1.6"/></marker>
+          <marker id="arrCoral" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="var(--svg-coral)" stroke-width="1.6"/></marker>
+        </defs>
+        <g id="rings">
+          <circle class="ring" cx="190" cy="200" r="170"/>
+          <circle class="ring" cx="190" cy="200" r="120"/>
+          <circle class="ring" cx="190" cy="200" r="72"/>
+          <circle class="ring core" cx="190" cy="200" r="28"/>
+        </g>
+        <g id="layerContain" class="layer">
+          <text x="190" y="44" text-anchor="middle" fill="var(--ink-faint)" font-size="11">SPACETIME</text>
+          <text x="190" y="94" text-anchor="middle" fill="var(--ink-faint)" font-size="11">HORIZON</text>
+          <text x="190" y="142" text-anchor="middle" fill="var(--ink-faint)" font-size="11">INNER HORIZON</text>
+          <text x="190" y="204" text-anchor="middle" fill="var(--ink)" font-size="11">CORE</text>
+        </g>
+        <g id="layerWorld" class="layer" style="display:none">
+          <path d="M367.4 164.0 L367.9 183.6 L366.3 202.9 L362.7 221.6 L357.1 239.6 L349.7 256.7 L340.5 272.6 L329.9 287.2 L317.8 300.4 L304.6 312.0 L290.4 322.0 L275.4 330.2 L259.8 336.7 L243.9 341.3 L227.7 344.1 L211.6 345.2 L195.7 344.4 L180.2 342.0 L165.3 337.9 L151.2 332.3 L138.0 325.3 L125.8 317.1 L114.8 307.7 L105.0 297.3 L96.6 286.1 L89.6 274.2 L84.0 261.8 L79.9 249.2 L77.3 236.3 L76.1 223.5 L76.3 210.9 L77.9 198.6 L80.8 186.7 L84.9 175.5 L90.1 164.9 L96.4 155.3 L103.5 146.5 L111.4 138.7 L119.9 132.0 L129.0 126.4 L138.4 121.9 L148.1 118.6 L157.8 116.4 L167.5 115.3 L177.1 115.4 L186.4 116.4 L195.3 118.5 L203.8 121.5 L211.6 125.3 L218.8 129.8 L225.3 135.0 L231.1 140.8 L236.0 147.0 L240.1 153.5 L243.3 160.3 L245.7 167.3 L247.2 174.2 L247.9 181.1 L247.9 187.8 L247.1 194.3 L245.5 200.5 L243.4 206.3 L240.7 211.7 L237.5 216.5 L233.9 220.8 L230.0 224.5 L225.7 227.7 L221.3 230.2 L216.8 232.1 L212.3 233.5 L207.8 234.3 L203.4 234.5 L199.2 234.3 L195.2 233.5 L191.5 232.4 L188.1 230.8 L185.0 229.0 L182.3 226.9 L180.0 224.6 L178.1 222.1 L176.5 219.6 L175.4 217.0 L174.5 214.4 L174.1 211.9 L173.9 209.5 L174.0 207.3 L174.4 205.1 L174.9 203.2 L175.6 201.5 L176.4 199.9 L177.1 198.5" fill="none" stroke="var(--svg-blue)" stroke-width="2.6" marker-end="url(#arrBlue)"/>
+          <path d="M177.1 198.5 L176.4 199.9 L175.6 201.5 L174.9 203.2 L174.4 205.1 L174.0 207.3 L173.9 209.5 L174.1 211.9 L174.5 214.4 L175.4 217.0 L176.5 219.6 L178.1 222.1 L180.0 224.6 L182.3 226.9 L185.0 229.0 L188.1 230.8 L191.5 232.4 L195.2 233.5 L199.2 234.3 L203.4 234.5 L207.8 234.3 L212.3 233.5 L216.8 232.1 L221.3 230.2 L225.7 227.7 L230.0 224.5 L233.9 220.8 L237.5 216.5 L240.7 211.7 L243.4 206.3 L245.5 200.5 L247.1 194.3 L247.9 187.8 L247.9 181.1 L247.2 174.2 L245.7 167.3 L243.3 160.3 L240.1 153.5 L236.0 147.0 L231.1 140.8 L225.3 135.0 L218.8 129.8 L211.6 125.3 L203.8 121.5 L195.3 118.5 L186.4 116.4 L177.1 115.4 L167.5 115.3 L157.8 116.4 L148.1 118.6 L138.4 121.9 L129.0 126.4 L119.9 132.0 L111.4 138.7 L103.5 146.5 L96.4 155.3 L90.1 164.9 L84.9 175.5 L80.8 186.7 L77.9 198.6 L76.3 210.9 L76.1 223.5 L77.3 236.3 L79.9 249.2 L84.0 261.8 L89.6 274.2 L96.6 286.1 L105.0 297.3 L114.8 307.7 L125.8 317.1 L138.0 325.3 L151.2 332.3 L165.3 337.9 L180.2 342.0 L195.7 344.4 L211.6 345.2 L227.7 344.1 L243.9 341.3 L259.8 336.7 L275.4 330.2 L290.4 322.0 L304.6 312.0 L317.8 300.4 L329.9 287.2 L340.5 272.6 L349.7 256.7 L357.1 239.6 L362.7 221.6 L366.3 202.9 L367.9 183.6 L367.4 164.0" fill="none" stroke="var(--svg-coral)" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrCoral)"/>
+          <circle cx="190" cy="200" r="7" fill="var(--ink)"/>
+          <circle cx="28" cy="26" r="4" fill="var(--ink)"/><text x="40" y="30" fill="var(--ink-faint)" font-size="11">core: ρ = ρ<tspan baseline-shift="sub" font-size="8">P</tspan></text>
+          <text x="300" y="70" fill="var(--svg-blue)" font-size="11">τ &gt; 0 infall</text>
+          <text x="22" y="388" fill="var(--svg-coral)" font-size="11">τ &lt; 0 outflow (same path)</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption class="diagram-caption" id="diagramCaption">Four nested regions, not a Penrose diamond. No third region — a real black hole never has one. Toggle to Worldline to see the fold.</figcaption>
+  </figure>
+
+  <div class="callout confirmed">
+    <span class="k">CONFIRMED</span><br>
+    A Kerr black hole drags even a zero-angular-momentum particle into spiral motion by frame-dragging alone. An earlier radial straight-line version of this model was wrong and has been retired.
+  </div>
+
+  <div class="callout tension">
+    <span class="k">NAMED EXTENSION</span><br>
+    The bounce constructions this model rests on (Rovelli–Vidotto, Haggard–Rovelli, Barceló et al.) are built for non-rotating, spherically symmetric collapse. Carrying the bounce into a rotating Kerr interior, with its inner horizon and frame-dragged spiral, is this model's own extension, not something those papers derive.
+  </div>
+  </section>
+
+  <section id="s03" aria-labelledby="h03">
+  <h2 class="sys"><span class="num">03</span> THE HYPOTHESIS</h2>
+  <h3 class="title" id="h03">τ → −τ at the Core <em>Everything else follows from this</em></h3>
+  <p>The foundational bounce model is built on time-reversal symmetry — a stated assumption of the research program, not this document's reading of it. Haggard &amp; Rovelli (2015) construct the geometry so the symmetry holds structurally; a direct follow-up in the same program makes it an explicit premise: <i>"we assume the process to be time-reversal invariant"</i> (Christodoulou, Rovelli, Speziale &amp; Vilensky, 2016). A second, independent group builds a structurally similar bounce (Barceló, Carballo-Rubio &amp; Garay, 2014).</p>
+
+  <div class="callout tension">
+    <span class="k">NAMED TENSION</span><br>
+    Later work deliberately breaks this exact symmetry. De Lorenzo and Perez's "Improved Black Hole Fireworks" builds an explicitly asymmetric version of the same model, specifically to fix the instabilities the symmetric version suffers from. The field's own response to those instabilities was, in part, to abandon perfect time-symmetry — the property this hypothesis depends on. This is a real tension, not a footnote.
+  </div>
+
+  <div class="mathblock">
+    <span class="label">FOLD CONDITION</span>
+    <span class="eq">lim<sub>ρ → ρ<sub>P</sub></sub> dτ/dt → 0, &nbsp; then &nbsp; dτ → −dτ |<sub>exterior</sub></span>
+    <div class="explain">dτ/dt is how fast the particle's own clock runs relative to a distant observer's. As density approaches Planck scale, gravitational time dilation drives this ratio toward zero — the particle's clock appears to stop from outside. If the underlying geometry is genuinely time-symmetric, as the foundational papers assume, the only way to continue the worldline past this point is for the sign of dτ to flip relative to the exterior clock. That flip is the hypothesis; everything before it is dilation already established by general relativity.</div>
+  </div>
+
+  <div class="callout hypothesis core">
+    <span class="k">HYPOTHESIS · THE LOAD-BEARING CLAIM</span><br>
+    At ρ = ρ<sub>P</sub>, proper time flips sign relative to the exterior clock. By Feynman–Stueckelberg and CPT, a worldline with dτ &lt; 0 is mathematically identical to an outgoing antiparticle — not an added postulate, but what the flip already means.
+  </div>
+  </section>
+
+  <section id="s04" aria-labelledby="h04">
+  <h2 class="sys"><span class="num">04</span> FRAME SYMMETRY</h2>
+  <h3 class="title" id="h04">Which Side Is Forward <em>Neither, absolutely</em></h3>
+  <p>Antimatter's proper time is defined as inverted <i>compared to</i> surrounding matter — a comparison, not a one-sided fact. Each side calls its own direction forward and perceives the other in reverse, with no external referee. A structurally similar idea appears in Sean Carroll's arrow-of-time work at cosmic scale.</p>
+
+  <div class="callout tension">
+    <span class="k">HELD OPEN, NOT RESOLVED</span><br>
+    What the reversed particle perceives happening to unrelated matter around it — as opposed to its own spatial trajectory, which is settled — remains genuinely unclear.
+  </div>
+  </section>
+
+  <section id="s05" aria-labelledby="h05">
+  <h2 class="sys"><span class="num">05</span> WHAT STANDS</h2>
+  <h3 class="title" id="h05">One Prediction, One Candidate Mechanism, One Positional Consequence</h3>
+
+  <div class="callout hypothesis">
+    <span class="k">PREDICTION · NO REMNANT</span><br>
+    The model predicts full dematerialization at the horizon-core meeting point, with no compact remnant — because the outflow is a complete time-reversal of the infall, carrying away all the mass-energy that fell in rather than leaving any of it behind in a residual object. This distinguishes the model from remnant-scenario alternatives and follows from the retrace geometry alone, without depending on any coupling mechanism being derived.
+  </div>
+
+  <div class="callout hypothesis">
+    <span class="k">HYPOTHESIS · THE HORIZON-CROSSING MECHANISM</span><br>
+    The model's only candidate path to an observable signal. The re-emerging worldline crosses the black hole's own shrinking event horizon — a null surface, not a second worldline, so this is one worldline crossing a surface, not two meeting. That crossing is the outer re-crossing point in the fold's stage sequence, and it is the one exterior event where an outgoing antiparticle would be visible at all. This is not yet a prediction: no physical coupling has been derived that turns "the worldline crosses the horizon" into an emitted signal, or specifies what that signal would look like. Named as the direction a real test would have to take.
+  </div>
+
+  <div class="callout tension">
+    <span class="k">POSITIONAL CONSEQUENCE</span><br>
+    Independent of whether the coupling above is ever derived: if the outflow is a retrace, whatever mass-energy fell in reappears at the same spatial location it disappeared from, modulo the fold. This is a positional claim, not a spectral one — not observationally accessible for astrophysical black holes, but named here rather than left as a silent gap.
+  </div>
+
+  <div class="callout tension">
+    <span class="k">TIMESCALE</span><br>
+    The exterior interval of the fold is set by the fold's own tunneling amplitude — not by anything falling in later. Christodoulou, Rovelli, Speziale &amp; Vilensky (2016) compute Δt ~ M²; at least one effective-metric treatment gets a different scaling. This is an open calculation, not an open future.
+  </div>
+  </section>
+
+  <section id="s06" aria-labelledby="h06">
+  <h2 class="sys"><span class="num">06</span> OPEN PROBLEM</h2>
+  <h3 class="title" id="h06">What the Fold Does to the Field <em>Upstream of any prediction</em></h3>
+  <p>§03's flip is stated for a classical worldline: dτ → −dτ. Feynman–Stueckelberg licenses reading that worldline as an antiparticle, but does not by itself show that the fold acts on the underlying quantum field the way charge conjugation does — mapping a particle creation operator to an antiparticle creation operator. Whether the transformation this model needs looks like φ<sub>out</sub>(x) = Cφ<sub>in</sub>*(Rx), or something weaker that stops short of that, has not been derived. This is the load-bearing open question, upstream of any prediction this document could make.</p>
+  </section>
+
+  <section id="s07" aria-labelledby="h07">
+  <h2 class="sys"><span class="num">07</span> LIMITS</h2>
+  <h3 class="title" id="h07">Named, Not Solved</h3>
+  <p>Two things the document cannot currently resolve: what a reversed observer perceives about unrelated external matter, as distinct from the frame-symmetry setup itself, which is settled; and whether the time-symmetry the hypothesis depends on survives the instabilities that motivated asymmetric alternatives. Both are stated honestly rather than closed. Some things here may only be sayable in the physics above, not drawable in any single image or closed by any single citation.</p>
+  </section>
+
+  <section id="glassbox" aria-labelledby="hgb">
+  <h2 class="sys"><span class="num">◇</span> GLASS BOX</h2>
+  <h3 class="title" id="hgb">What Rests on What</h3>
+  <div class="glassbox">
+    <div class="gb-col v">
+      <span class="gb-label">VERIFIED</span>
+      <ul>
+        <li>Planck star bounce as a published model (Rovelli, Vidotto, 2014+) — theoretical, not observed</li>
+        <li>Time-reversal symmetry as a stated foundational assumption of the bounce program (Haggard–Rovelli 2015; made explicit in Christodoulou, Rovelli, Speziale &amp; Vilensky 2016)</li>
+        <li>Feynman–Stueckelberg antiparticles as past-directed worldlines</li>
+        <li>CPT theorem</li>
+        <li>Frame-dragging at zero angular momentum</li>
+        <li>No third region in a real black hole</li>
+        <li>Planck density = c⁵/ħG² ≈ 5.16×10⁹⁶ kg/m³, independently confirmed</li>
+      </ul>
+    </div>
+    <div class="gb-col wp">
+      <span class="gb-label">WALLED · PHYSICS</span>
+      <ul>
+        <li>Kerr inner-horizon stability under mass inflation — an internal-consistency question about the fixed geometry, not a contingent-future one</li>
+        <li>The exact Δt ~ M² scaling, contradicted by at least one effective-metric model</li>
+        <li>Whether time-symmetry survives in the versions of this model built to resist Eardley-type instability, given that later papers deliberately break it</li>
+      </ul>
+    </div>
+    <div class="gb-col wm">
+      <span class="gb-label">WALLED · MODELING CHOICE</span>
+      <ul>
+        <li>Whether τ → −τ is a strict requirement at the Planck boundary or one option consistent with an underdetermined bounce</li>
+        <li>Extending the spherically symmetric bounce constructions to a rotating (Kerr) interior</li>
+        <li>Carroll–Chen's specific two-arrows model — speculative by the authors' own framing, distinct from the general arrow-of-time work that is established</li>
+      </ul>
+    </div>
+    <div class="gb-col o">
+      <span class="gb-label">OPEN</span>
+      <ul>
+        <li>Whether the fold implements charge conjugation on the underlying field, or only reverses a classical trajectory's parametrization</li>
+        <li>What physical coupling turns the re-emerging worldline's crossing of the shrinking event horizon into an emitted signal</li>
+        <li>Which of the competing tunneling-amplitude calculations is correct</li>
+        <li>What a reversed observer perceives about unrelated external matter</li>
+      </ul>
+    </div>
+  </div>
+  </section>
+
+  <div class="sources-box">
+    <span class="label">SOURCES</span>
+    <ul>
+      <li>Planck density formula, independently re-derived against 4 published sources.</li>
+      <li>Time-reversal symmetry as stated assumption — traced to its precise textual source, Christodoulou/Rovelli/Speziale/Vilensky 2016, PRD 94, 084035, building on Haggard–Rovelli 2015, PRD 92, 104020; structurally similar construction in Barceló/Carballo-Rubio/Garay 2014.</li>
+      <li>Asymmetric-model departure: De Lorenzo &amp; Perez 2016, PRD 93, 124018.</li>
+      <li>The vertex requirement for annihilation and the scope of the Feynman–Stueckelberg interpretation, standard QFT treatment: Peskin &amp; Schroeder (1995) §3.6 (time reversal, charge conjugation), §4.7 (Feynman rules for fermions); Weinberg, <i>The Quantum Theory of Fields</i>, Vol. 1 (1995), ch. 2 (relativistic quantum mechanics) and ch. 5 (quantum fields and antiparticles).</li>
+    </ul>
+  </div>
+
+  <h2 class="sys"><span class="num">⟲</span> CHANGELOG</h2>
+  <div class="changelog">
+    <div class="entry"><span class="ver">v1.0</span>initial claim: one worldline, folded, retraced; proper time reverses at the fold.</div>
+    <div class="entry"><span class="ver">v1.1 DEEPSEEK</span>antimatter-annihilation implication derived; later retracted (v2.2).</div>
+    <div class="entry"><span class="ver">v1.2 GEMINI</span>Eardley pruning proposed, retracted same version on primary-source check.</div>
+    <div class="entry"><span class="ver">v2.0 META</span>diagram, math blocks, WALLED split into physics vs. modeling.</div>
+    <div class="entry"><span class="ver">v2.1</span>Planck density re-verified; time-symmetry citation demanded and found.</div>
+    <div class="entry"><span class="ver">v2.2</span>511 keV prediction retracted (category error: worldline vs. flux); field-level conjugation named as open problem.</div>
+    <div class="entry"><span class="ver">v2.3</span>every load-bearing citation checked against primary source; one attribution corrected.</div>
+    <div class="entry"><span class="ver">v2.4</span>Barceló citation retracted as branch-decider (open-future framework, incompatible with fixed worldline).</div>
+    <div class="entry"><span class="ver">v2.5</span>internal-consistency audit; four substantive disagreements reconciled.</div>
+    <div class="entry"><span class="ver">v2.6</span>author-directed cleanse of borrowed material.</div>
+    <div class="entry"><span class="ver">v3.0</span>deep clean. Narration removed. t/sp notation restored with symbol table. Six-stage table restored. All generative additions cut.</div>
+    <div class="entry now"><span class="ver">v3.1 CLAUDE</span>redesign: fonts loaded, stage cards, worldline redrawn as one exactly retraced spiral over the containment rings, Glass Box as lists. Planck star labelled published-not-observed (was "verified"). Spherical-to-Kerr extension named. Peskin &amp; Schroeder sections corrected (§3.4, §4.2 → §3.6, §4.7); Weinberg cited by chapter. Version unified to v3.1. Claim unchanged.</div>
+  </div>
+
+  <div class="receipt">
+    <b>RECEIPT · v3.1</b><br>
+    One claim: proper time reverses at the fold; the outflow is antiparticle by identity; neither direction is privileged. Inputs, verified as published: Planck star bounce, Feynman–Stueckelberg, CPT, frame-dragging. Standing: no compact remnant. Candidate mechanism, not yet a prediction: horizon-crossing. Open upstream: whether the fold implements charge conjugation on the field. One tension in the bounce literature (De Lorenzo–Perez) and one in the Kerr interior (mass inflation) are named as live risks, not resolved; the Kerr extension itself is named as a modeling choice. E=1.
+  </div>
+
+  <footer>
+    PWNTECHX · TEMPORAL FOLD v3.1 · 2026<br>
+    BUILT THROUGH DIRECT, ADVERSARIAL AUDIT · GEMINI · DEEPSEEK · META · CLAUDE · CHATGPT<br>
+    <a href="index.html">← back to Newsz</a>
+  </footer>
+
+</main>
+<script>
+  // diagram layers: the rings stay as the frame; the worldline is drawn over them
+  const captions = {
+    contain: 'Four nested regions, not a Penrose diamond. No third region — a real black hole never has one. Toggle to Worldline to see the fold.',
+    world: 'Solid blue infall (τ > 0), dashed coral outflow (τ < 0) — the same spiral retraced, not a parallel path.'
+  };
+  const titles = {
+    contain: 'Containment: spacetime, horizon, inner horizon, core',
+    world: 'Worldline: solid blue spiral infall with proper time greater than 0, dashed coral spiral outflow with proper time less than 0 along the same path, meeting at the Planck-density core'
+  };
+  function showLayer(layer){
+    const svg = document.getElementById('diagramSvg');
+    document.getElementById('layerContain').style.display = layer === 'contain' ? '' : 'none';
+    document.getElementById('layerWorld').style.display = layer === 'world' ? '' : 'none';
+    svg.classList.toggle('dim', layer === 'world');
+    for (const [id, l] of [['btnContain', 'contain'], ['btnWorld', 'world']]) {
+      const b = document.getElementById(id);
+      b.classList.toggle('active', layer === l);
+      b.setAttribute('aria-pressed', String(layer === l));
+    }
+    document.getElementById('svgTitle').textContent = titles[layer];
+    document.getElementById('diagramCaption').textContent = captions[layer];
+  }
+  document.getElementById('btnContain').addEventListener('click', () => showLayer('contain'));
+  document.getElementById('btnWorld').addEventListener('click', () => showLayer('world'));
+
+  // section menu follows the reading position; a thin bar shows how far along you are
+  const sections = [...document.querySelectorAll('section[id]')];
+  const links = [...document.querySelectorAll('nav.toc a')];
+  const bar = document.getElementById('progress');
+  let ticking = false;
+  function update(){
+    ticking = false;
+    let current = '';
+    for (const s of sections) if (window.scrollY >= s.offsetTop - 90) current = s.id;
+    for (const l of links) {
+      const on = l.getAttribute('href') === '#' + current;
+      if (on && !l.classList.contains('active')) l.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      l.classList.toggle('active', on);
+    }
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + '%';
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+</script>
+</body>
+</html>
