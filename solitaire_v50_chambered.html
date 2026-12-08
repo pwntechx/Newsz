@@ -445,11 +445,15 @@ footer {
         </tbody>
       </table>
     </div>
+    <div class="callout red">
+      <div class="callout-label">CLAUDE AUDIT NOTE — HULL MASS CRITICAL</div>
+      The habitat line is 680T for 56 Starship hulls. Chamber IV gives each hull a dry mass of 65–75T, and 56 × 65–75T = 3,640–4,200T: five to six times the line, and close to the whole 4,800T budget. Both cannot be true. Either the torus uses only a short barrel section of each hull (≈12T each would fit 680T), and Chamber IV should say what is cut away and where the rest goes, or the habitat line and the total must be rebuilt. Until that is reconciled, the 4,800T total is a target, not a sealed number.
+    </div>
     <div class="callout amber">
       <div class="callout-label">OVERRUN PRIORITY STACK</div>
       If mass is exceeded: reduce propellant reserve first (up to 2%, ~40T), then System A field strength (2T → 1.8T, ~8% GCR penalty), then spare redundancy (3× → 2× on non-critical systems). PRESERVE non-negotiable: System B, life support consumables, crew habitat rotation. A 1% overrun (48T) is absorbed without biological compromise.
     </div>
-    <div class="verdict sealed">VERDICT: SEALED. The number is clean. The priority stack handles overruns.</div>
+    <div class="verdict sealed">VERDICT: SEALED* — the arithmetic sums and the priority stack handles overruns (*hull mass reconciliation CRITICAL, see note).</div>
   </div>
 </div>
 
@@ -468,7 +472,7 @@ footer {
         <tbody>
           <tr><td class="label">System A — standoff dipole</td><td>GCR deflection</td><td>2T, 150m standoff, 10¹⁹ particles/m³ plasma</td></tr>
           <tr><td class="label">System B — hull solenoid</td><td>Biological habitat field</td><td>1.5T, ±0.5% homogeneity, crew never enters System A</td></tr>
-          <tr><td class="label">Habitat torus</td><td>Artificial gravity</td><td>80m radius, 2.65 RPM, 0.5g</td></tr>
+          <tr><td class="label">Habitat torus</td><td>Artificial gravity</td><td>80m radius, 2.36 RPM, 0.5g</td></tr>
           <tr><td class="label">ELF Schumann generator</td><td>Chronobiological coherence</td><td>7.83 Hz, 1 pT, 8T system — OPEN node, see Chamber VII</td></tr>
         </tbody>
       </table>
@@ -565,7 +569,7 @@ footer {
     <span class="chamber-title">THE TORUS GEOMETRY</span>
     <span class="status-badge sealed">SEALED</span>
   </div>
-  <div class="chamber-function">Function: 80m radius, 0.5g, 2.65 RPM. The crew habitat.</div>
+  <div class="chamber-function">Function: 80m radius, 0.5g, 2.36 RPM. The crew habitat.</div>
   <div class="chamber-body">
     <div class="tbl-wrap">
       <table>
@@ -574,20 +578,20 @@ footer {
           <tr><td class="label">Hull count</td><td>56 Starships</td><td>9m diameter each</td></tr>
           <tr><td class="label">Circumference</td><td>502.6m</td><td>56 × 9m = 504m ≈ 502.6m (accounting for weld overlap)</td></tr>
           <tr><td class="label">Radius</td><td>80m</td><td>C = 2πr → r = 502.6 / 6.283 = 80m ✓</td></tr>
-          <tr><td class="label">Rotation rate</td><td>2.65 RPM</td><td>g = ω²r → ω = √(4.905/80) = 0.2476 rad/s = 2.365 RPM — see note</td></tr>
+          <tr><td class="label">Rotation rate</td><td>2.36 RPM</td><td>g = ω²r → ω = √(4.905/80) = 0.2476 rad/s = 2.36 RPM ✓</td></tr>
           <tr><td class="label">Artificial gravity</td><td>0.5g</td><td>Target</td></tr>
-          <tr><td class="label">Spin-up energy</td><td>1.2 GJ</td><td>Raptor engines (336), tangential fire</td></tr>
-          <tr><td class="label">Spin-up fuel</td><td>~23T methalox</td><td>Within propellant budget</td></tr>
+          <tr><td class="label">Spin-up energy</td><td>0.94 GJ</td><td>Raptor engines (336), tangential fire</td></tr>
+          <tr><td class="label">Spin-up fuel</td><td>~21T methalox</td><td>Within propellant budget</td></tr>
           <tr><td class="label">Spin-up time</td><td>~22 seconds</td><td>Skip-Hull Protocol</td></tr>
           <tr><td class="label">Mass balance</td><td>Dynamic ballast manifold</td><td>Methalox or water pumped between hulls</td></tr>
         </tbody>
       </table>
     </div>
     <div class="callout amber">
-      <div class="callout-label">RPM CORRECTION NOTE</div>
-      The document states 2.65 RPM. Physics check: g = ω²r, solving for 0.5g at 80m radius gives ω = 0.2476 rad/s = 2.365 RPM. The 2.65 RPM figure produces 0.63g — about 26% above target. Either the target is 0.63g or the RPM should be 2.37. A real discrepancy, not fatal. Recommend confirming target gravity before final design review.
+      <div class="callout-label">RPM CORRECTION — RESOLVED</div>
+      Earlier versions stated 2.65 RPM. Physics check: g = ω²r, solving for 0.5g at 80m radius gives ω = 0.2476 rad/s = 2.36 RPM; 2.65 RPM would produce 0.63g, 26% above target. The 0.5g target is the intent, so the rate is corrected to 2.36 RPM. Spin-up energy (½Iω², I = 3.07 × 10¹⁰ kg·m²) falls from 1.18 to 0.94 GJ, and methalox scales with angular momentum, from ~23T to ~21T.
     </div>
-    <div class="verdict sealed">VERDICT: SEALED with minor RPM clarification required. The torus spins. The wobble is neutralized by dynamic ballast.</div>
+    <div class="verdict sealed">VERDICT: SEALED. RPM corrected to 2.36 for 0.5g. The torus spins. The wobble is neutralized by dynamic ballast.</div>
   </div>
 </div>
 
@@ -708,11 +712,11 @@ footer {
         <thead><tr><th>CHAMBER</th><th>STATUS</th><th>READY CONDITION</th></tr></thead>
         <tbody>
           <tr><td class="label">0 — Status Board</td><td class="sealed-td">SEALED</td><td>Audit log initialized</td></tr>
-          <tr><td class="label">I — Mass Budget</td><td class="sealed-td">SEALED</td><td>Total ≤ 4,800T with MGA</td></tr>
+          <tr><td class="label">I — Mass Budget</td><td class="sealed-td">SEALED*</td><td>Total ≤ 4,800T with MGA (*hull mass vs Chamber IV — CRITICAL)</td></tr>
           <tr><td class="label">II — Three Fields</td><td class="sealed-td">SEALED</td><td>Geometry verified, fields distinct</td></tr>
           <tr><td class="label">III — Algae Barrier</td><td class="sealed-td">SEALED*</td><td>Refresh cycle defined (*core longevity simulation walled)</td></tr>
           <tr><td class="label">IV — Assembly</td><td class="walled-td">WALLED</td><td>Cold-weld QA ground demo required</td></tr>
-          <tr><td class="label">V — Torus</td><td class="sealed-td">SEALED*</td><td>Geometry verified (*RPM clarification minor)</td></tr>
+          <tr><td class="label">V — Torus</td><td class="sealed-td">SEALED</td><td>Geometry verified (RPM corrected to 2.36)</td></tr>
           <tr><td class="label">VI — Power</td><td class="sealed-td">SEALED*</td><td>Baseline defined (*battery sub-node walled)</td></tr>
           <tr><td class="label">VII — Schumann</td><td class="open-td">OPEN</td><td>ISS trial required — no crew until passed</td></tr>
           <tr><td class="label">VIII — NTR</td><td class="walled-td">WALLED</td><td>Inert launch path defined — regulatory framework pending</td></tr>
@@ -745,7 +749,7 @@ footer {
           <tr><td class="val">3</td><td class="label">NTR inert launch certification — regulatory engagement, PATH A framework</td><td class="walled-td">Chamber VIII → SEALED</td><td>10–20 years</td></tr>
           <tr><td class="val">4</td><td class="label">Battery system specification — capacity, mass, charge cycle for 880 kW peak gap</td><td class="walled-td">Chamber VI sub-node → SEALED</td><td>6 months</td></tr>
           <tr><td class="val">5</td><td class="label">Core algae longevity simulation — 900-day GCR secondary flux model on inner hull</td><td class="walled-td">Chamber III sub-node → SEALED</td><td>1 year</td></tr>
-          <tr><td class="val">6</td><td class="label">RPM confirmation — verify target gravity (0.5g vs 0.63g) and adjust spin-up parameters</td><td class="sealed-td">Chamber V clarification</td><td>1 month</td></tr>
+          <tr><td class="val">6</td><td class="label">RPM confirmation — resolved: 2.36 RPM holds the 0.5g target; spin-up energy and fuel rescaled</td><td class="sealed-td">Chamber V — CLOSED</td><td>Done</td></tr>
         </tbody>
       </table>
     </div>

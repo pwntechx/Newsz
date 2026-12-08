@@ -385,7 +385,7 @@
             <div>MISSION <span>900 DAYS</span></div>
             <div>POWER TOTAL <span>~2.1 MW</span></div>
             <div>HABITAT RADIUS <span>80 M</span></div>
-            <div>ROTATION <span>2.65 RPM @ 0.5g</span></div>
+            <div>ROTATION <span>2.36 RPM @ 0.5g</span></div>
         </div>
     </div>
 
@@ -415,7 +415,7 @@
      │    │                                         │             │
      │    │    ┌───────────────────────────┐       │             │
      │    │    │  HABITAT TORUS            │       │             │
-     │    │    │  80m radius · 2.65 RPM   │       │             │
+     │    │    │  80m radius · 2.36 RPM   │       │             │
      │    │    │  0.5g · 7.83 Hz ELF      │       │             │
      │    │    │  16-loop lattice          │       │             │
      │    │    │  pCO₂ cycling active     │       │             │
@@ -441,8 +441,8 @@
         <table class="spec-table">
             <thead><tr><th>PARAMETER</th><th>VALUE</th><th>ENGINEERING NOTE</th></tr></thead>
             <tbody>
-                <tr><td>HABITAT RADIUS</td><td>80 m (floor to axis)</td><td>Minimum for 0.5g at 2.65 RPM without unacceptable Coriolis effects on vestibular system. Below 50m, head-to-foot gravity gradient causes nausea at this RPM.</td></tr>
-                <tr><td>ROTATION RATE</td><td>2.65 RPM</td><td>Upper comfort limit approximately 3 RPM for adapted crew. 2.65 RPM at 80m gives exactly 0.5g. Margin exists for minor radius variation during construction.</td></tr>
+                <tr><td>HABITAT RADIUS</td><td>80 m (floor to axis)</td><td>Minimum for 0.5g at 2.36 RPM without unacceptable Coriolis effects on vestibular system. Below 50m, head-to-foot gravity gradient causes nausea at this RPM.</td></tr>
+                <tr><td>ROTATION RATE</td><td>2.36 RPM</td><td>Upper comfort limit approximately 3 RPM for adapted crew. 2.36 RPM at 80m gives 0.5g (ω = √(4.905/80) = 0.248 rad/s). Margin exists for minor radius variation during construction.</td></tr>
                 <tr><td>FLOOR GRAVITY</td><td>0.5g (4.9 m/s²)</td><td>Sufficient for spindle orientation recovery. Below 0.3g, mitotic fidelity gains diminish sharply. 0.5g is minimum effective dose, not maximum.</td></tr>
                 <tr><td>HULL MATERIAL</td><td>Al-Li 2195 alloy outer / UHMWPE inner sandwich</td><td>Al-Li 2195: 7% density reduction vs 2219 Al, superior cryogenic toughness. UHMWPE inner: hydrogen-rich for secondary particle moderation. 8cm composite wall total.</td></tr>
                 <tr><td>PRESSURIZATION</td><td>101.3 kPa · 21% O₂ · 79% N₂</td><td>Sea-level equivalent. O₂ partial pressure maintained at 21.3 kPa. CO₂ partial pressure cycled actively — see §05.</td></tr>
@@ -453,7 +453,7 @@
 
         <div class="eng-note">
             <span class="eng-note-label">ENGINEERING NOTE · CORIOLIS BUDGET</span>
-            At 2.65 RPM, crew member moving radially at 1 m/s experiences 0.28 m/s² Coriolis acceleration — roughly 6% of floor gravity. Below vestibular disturbance threshold in adapted crew. Crew adaptation protocol: 2-week gradual spinup from 0 RPM to 2.65 RPM at mission start.
+            At 2.36 RPM, crew member moving radially at 1 m/s experiences 0.50 m/s² Coriolis acceleration (2ωv) — roughly 10% of floor gravity. Below vestibular disturbance threshold in adapted crew. Crew adaptation protocol: 2-week gradual spinup from 0 RPM to 2.36 RPM at mission start.
         </div>
 
         <div class="failure">
@@ -537,7 +537,7 @@
                 <tr><td>PRIMARY FREQUENCY</td><td>7.83 Hz ± 0.1 Hz</td><td>Earth Schumann fundamental. Kill condition defined below with full test protocol.</td></tr>
                 <tr><td>FIELD STRENGTH</td><td>1 pT in crew volume</td><td>Matched to terrestrial Schumann amplitude. Higher amplitudes not validated biologically. Precision over power.</td></tr>
                 <tr><td>HARMONICS</td><td>14.3, 20.8, 27.3 Hz (Q3–Q5)</td><td>Full harmonic spectrum generated simultaneously. Biological response to fundamental alone not established as sufficient.</td></tr>
-                <tr class="corrected"><td>LOOP GEOMETRY</td><td>16 ELF loops · continuous overlapping lattice</td><td>Revised from 8 loops. At 2.65 RPM and 80m radius, 8 loops produce measurable field nodes and antinodes as crew move radially — dead zones where pT amplitude drops below entrainment threshold. 16 overlapping loops in continuous lattice geometry eliminates nodes. Field homogeneity ±0.5% maintained regardless of crew radial velocity. Mass increase: ~4 kg. Correction: Gemini node.</td></tr>
+                <tr class="corrected"><td>LOOP GEOMETRY</td><td>16 ELF loops · continuous overlapping lattice</td><td>Revised from 8 loops. At 2.36 RPM and 80m radius, 8 loops produce measurable field nodes and antinodes as crew move radially — dead zones where pT amplitude drops below entrainment threshold. 16 overlapping loops in continuous lattice geometry eliminates nodes. Field homogeneity ±0.5% maintained regardless of crew radial velocity. Mass increase: ~4 kg. Correction: Gemini node.</td></tr>
                 <tr><td>POWER DRAW</td><td>180 W continuous</td><td>Lowest power critical system. Engineering challenge is precision and stability, not power.</td></tr>
                 <tr><td>DURING BIOSTASIS</td><td>MAINTAINED at full specification</td><td>Non-negotiable. Fields remain hot during entire torpor cycle. No power savings from this system during biostasis.</td></tr>
             </tbody>
@@ -759,7 +759,7 @@
     <div class="close-block">
         <div class="close-line"><span class="cl-v">✓</span><span>SYSTEM A: Dual-interlaced REBCO HTS dipole · 2T combined · 1.1T degraded · 150m standoff · 820 kW</span></div>
         <div class="close-line"><span class="cl-v">✓</span><span>SYSTEM B: 1.5T NbTi/Nb₃Sn hull solenoid · 340 kW · biological habitat field</span></div>
-        <div class="close-line"><span class="cl-v">✓</span><span>HABITAT: 80m radius torus · 2.65 RPM · 0.5g · 8 crew · Al-Li 2195 / UHMWPE hull</span></div>
+        <div class="close-line"><span class="cl-v">✓</span><span>HABITAT: 80m radius torus · 2.36 RPM · 0.5g · 8 crew · Al-Li 2195 / UHMWPE hull</span></div>
         <div class="close-line"><span class="cl-v">✓</span><span>ELF: 7.83 Hz ± 0.1 Hz · 1 pT · 16-loop continuous lattice · 180W · maintained during torpor</span></div>
         <div class="close-line"><span class="cl-v">✓</span><span>SCHUMANN KILL CONDITION: RMSSD + LF/HF · r &gt; 0.65 p &lt; 0.05 · CMO + Mission Commander authority</span></div>
         <div class="close-line"><span class="cl-v">✓</span><span>pCO₂: 400–800 ppm · 90-min sinusoidal · LiOH partial scrub · reduced amplitude during biostasis</span></div>

@@ -489,8 +489,8 @@ footer {
     <div class="spec-item"><span class="spec-key">Propulsion</span><span class="spec-val">Janus Drive (thrust differential) + Diamond Winch (vacuum gradient following)</span></div>
     <div class="spec-item"><span class="spec-key">Core field (face)</span><span class="spec-val">1–3T REBCO HTS</span></div>
     <div class="spec-item"><span class="spec-key">Field at crew habitat</span><span class="spec-val">&lt;0.4T at 15–22m standoff (ICNIRP)</span></div>
-    <div class="spec-item"><span class="spec-key">Rotation</span><span class="spec-val">2.65 RPM, 0.5g at 80m radius</span></div>
-    <div class="spec-item"><span class="spec-key">Power</span><span class="spec-val">4.2 MW (3× Kilopower 720 kW + solar 500 kW)</span></div>
+    <div class="spec-item"><span class="spec-key">Rotation</span><span class="spec-val">2.36 RPM, 0.5g at 80m radius</span></div>
+    <div class="spec-item"><span class="spec-key">Power</span><span class="spec-val">2.66 MW (3× Kilopower 720 kW + solar 500 kW)</span></div>
     <div class="spec-item"><span class="spec-key">Assembly</span><span class="spec-val">LEO — modular, reversible, reconfigurable</span></div>
     <div class="cover-abstract">
       <strong>STATUS TAXONOMY:</strong> SEALED (verified, no open dependencies) · AUGMENTED (working mechanism + NV witness layer, gap named) · WALLED (regulatory or demo pending) · OPEN (ISS trial required)
@@ -519,7 +519,7 @@ footer {
         <thead><tr><th>COMPONENT</th><th>FORWARD TORUS (CORE A)</th><th>AFT TORUS (CORE B)</th></tr></thead>
         <tbody>
           <tr><td class="lbl">Primary function</td><td>Tractor, command, forward habitat</td><td>Pusher, backup, aft habitat</td></tr>
-          <tr><td class="lbl">Rotation</td><td>2.65 RPM, 0.5g at 80m radius</td><td>2.65 RPM, 0.5g at 80m radius</td></tr>
+          <tr><td class="lbl">Rotation</td><td>2.36 RPM, 0.5g at 80m radius</td><td>2.36 RPM, 0.5g at 80m radius</td></tr>
           <tr><td class="lbl">NTR orientation</td><td>Fires forward (away from cargo)</td><td>Fires aft (away from cargo)</td></tr>
           <tr><td class="lbl">Magnetic face</td><td>Directs field toward aft torus</td><td>Directs field toward forward torus</td></tr>
           <tr><td class="lbl">Crew capacity</td><td>Primary crew quarters (8–12)</td><td>Backup crew quarters (4–8)</td></tr>
@@ -698,19 +698,19 @@ footer {
     <span class="ch-title">TORUS ROTATION — 0.5g AT 80m</span>
     <span class="badge augmented">AUGMENTED</span>
   </div>
-  <div class="ch-fn">Function: Torus rotates at 2.65 RPM, producing 0.5g at 80m radius. 56 Starship hulls. Spin-up: 336 Raptor engines, 23 tonnes methalox, 22 seconds. NV-diamond quantum compass provides absolute orientation — no gyro drift.</div>
+  <div class="ch-fn">Function: Torus rotates at 2.36 RPM, producing 0.5g at 80m radius. 56 Starship hulls. Spin-up: 336 Raptor engines, 21 tonnes methalox, 22 seconds. NV-diamond quantum compass provides absolute orientation — no gyro drift.</div>
   <div class="ch-body">
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>PARAMETER</th><th>VALUE</th></tr></thead>
         <tbody>
           <tr><td class="lbl">Radius</td><td>80 m</td></tr>
-          <tr><td class="lbl">Angular velocity</td><td>0.277 rad/s</td></tr>
+          <tr><td class="lbl">Angular velocity</td><td>0.248 rad/s</td></tr>
           <tr><td class="lbl">Centripetal acceleration</td><td>0.5g</td></tr>
           <tr><td class="lbl">Number of hulls</td><td>56 (2π×80/9)</td></tr>
           <tr><td class="lbl">Moment of inertia</td><td>3.07 × 10¹⁰ kg·m²</td></tr>
-          <tr><td class="lbl">Spin-up energy</td><td>1.18 × 10⁹ J</td></tr>
-          <tr><td class="lbl">Methalox</td><td>23 T (Raptor Isp ~380s)</td></tr>
+          <tr><td class="lbl">Spin-up energy</td><td>9.4 × 10⁸ J</td></tr>
+          <tr><td class="lbl">Methalox</td><td>21 T (Raptor Isp ~380s)</td></tr>
         </tbody>
       </table>
     </div>
@@ -728,10 +728,10 @@ footer {
 <div id="c6" class="chamber augmented">
   <div class="ch-header">
     <span class="ch-id">CHAMBER VI</span>
-    <span class="ch-title">POWER — 4.2 MW BASELINE</span>
+    <span class="ch-title">POWER — 2.66 MW BASELINE</span>
     <span class="badge augmented">AUGMENTED</span>
   </div>
-  <div class="ch-fn">Function: 4.2 MW total: 3× Kilopower-class reactors (720 kW electric each) + concentrated solar (500 kW peak). NV-diamonds embedded in reactor cladding measure local temperature gradients with millikelvin precision — detect thermal "ghost murmurs" before hot spots trigger redline.</div>
+  <div class="ch-fn">Function: 2.66 MW total: 3× Kilopower-class reactors (720 kW electric each) + concentrated solar (500 kW peak). NV-diamonds embedded in reactor cladding measure local temperature gradients with millikelvin precision — detect thermal "ghost murmurs" before hot spots trigger redline.</div>
   <div class="ch-body">
     <div class="tbl-wrap">
       <table>
@@ -739,8 +739,8 @@ footer {
         <tbody>
           <tr><td class="lbl">Kilopower reactor (×3)</td><td>720 kW each</td><td>Total 2.16 MW</td></tr>
           <tr><td class="lbl">Concentrated solar</td><td>500 kW peak</td><td>Total 2.66 MW baseline</td></tr>
-          <tr><td class="lbl">Battery storage (peak gap)</td><td>440 kWh (880 kW × 0.5h)</td><td>2 T Li-ion</td></tr>
-          <tr><td class="lbl">Total baseline</td><td>4.2 MW</td><td>—</td></tr>
+          <tr><td class="lbl">Battery storage (peak gap)</td><td>1.17 MWh (2.34 MW × 0.5h)</td><td>5.3 T Li-ion</td></tr>
+          <tr><td class="lbl">Total baseline</td><td>2.66 MW</td><td>—</td></tr>
           <tr><td class="lbl">Peak load (with Diamond Winch)</td><td>~5.0 MW</td><td>—</td></tr>
         </tbody>
       </table>
@@ -751,7 +751,7 @@ footer {
       NV-diamonds embedded in reactor cladding measure local temperature gradients at &lt;1 mK sensitivity. Detects thermal "ghost murmurs" — incipient hot spots — before they trigger redline. Provides predictive maintenance, not just post-failure diagnostics.
     </div>
 
-    <div class="verdict augmented">VERDICT: AUGMENTED. Power budget sealed. NV adds thermal witness. Battery mass (2T) within MGA margin.</div>
+    <div class="verdict augmented">VERDICT: AUGMENTED. Power budget sealed. NV adds thermal witness. Battery mass (5.3T) within MGA margin.</div>
   </div>
 </div>
 
@@ -873,7 +873,7 @@ footer {
           <tr><td class="lbl">Acoustic shadow (plasma-acoustic)</td><td class="w">WALLED</td><td>Ground vacuum chamber demo required</td></tr>
           <tr><td class="lbl">Regulatory void (NTR)</td><td class="w">WALLED</td><td>PATH B exists as fallback</td></tr>
           <tr><td class="lbl">Algae core decay</td><td class="a">AUGMENTED</td><td>NV monitoring detects but does not prevent — long-duration validation required</td></tr>
-          <tr><td class="lbl">Battery mass leak</td><td class="w">WALLED</td><td>2T mass within MGA margin</td></tr>
+          <tr><td class="lbl">Battery mass leak</td><td class="w">WALLED</td><td>5.3T mass within MGA margin</td></tr>
         </tbody>
       </table>
     </div>
