@@ -682,8 +682,8 @@ function build3D() {
       s.wrap = wrap; s.em = em;
       return { s, wrap, em, i, scl: 0.3 };
     });
-    w.link = line([new THREE.Vector3(), new THREE.Vector3()], GOLD, 0.16); w.link.frustumCulled = false; scene.add(w.link);
-    w.pulse = glow(GOLD, 0.5, 0.8); scene.add(w.pulse); w.c3 = c; w.openUntil = 0; w.traf = 0;
+    w.link = line([new THREE.Vector3(), new THREE.Vector3()], GOLD, 0.16); w.link.frustumCulled = false; w.link.renderOrder = -2; scene.add(w.link);
+    w.pulse = glow(GOLD, 0.5, 0.8); w.pulse.renderOrder = -2; scene.add(w.pulse); w.c3 = c; w.openUntil = 0; w.traf = 0;
   });
 
   // ----- comic pages: real art from Return to Zero, loaded only when someone heads there
@@ -773,6 +773,7 @@ function build3D() {
 
   // ----- frame loop (30 fps when settled, full rate while flying; stops with the tab)
   const v3 = new THREE.Vector3(), tmp = new THREE.Vector3(), goldC = col(GOLD);
+  const ZB = -1.9;   // transmissions run on this plane, behind the worlds (the core still draws over everything)
   let t = 0, lastDraw = 0, calm = false;
   const roll = { w: null, last: null, next: 2.5 };
   // the core's own roll: it picks top-left, top-right, bottom-right, bottom-left or centre, moves there
@@ -806,19 +807,18 @@ function build3D() {
   // ----- transmissions: the timed roll picks where traffic goes, and a world opens only when it arrives.
   // Most rolls send from the core; some send world to world along an arc, and the receiver replies (ping-pong).
   const PK = 36, packets = [];
-  for (let i = 0; i < PK; i++) { const sp = glow(GOLD, 0.45, 0.95); sp.visible = false; scene.add(sp); packets.push(sp); }
-  const arcs = [0, 1].map(() => { const l = dynLine(40, GOLD, 0); l.frustumCulled = false; l.visible = false; scene.add(l); return l; });
+  for (let i = 0; i < PK; i++) { const sp = glow(GOLD, 0.45, 0.95); sp.renderOrder = -2; sp.visible = false; scene.add(sp); packets.push(sp); }
+  const arcs = [0, 1].map(() => { const l = dynLine(40, GOLD, 0); l.frustumCulled = false; l.renderOrder = -2; l.visible = false; scene.add(l); return l; });
   const streams = [], later = [];
   const HOLD = 5, ctrl = new THREE.Vector3(), pp = new THREE.Vector3();
   function pathPoint(st, u, out) {
     const A = st.from ? st.from.g.position : core.position, B = st.to.g.position;
-    if (!st.from) return out.lerpVectors(A, B, u);
+    if (!st.from) return out.lerpVectors(A, B, u).setZ(ZB);
     ctrl.addVectors(A, B).multiplyScalar(0.5);
     const len = ctrl.length();
     if (len > 0.5) ctrl.multiplyScalar(1 + 2.6 / len); else ctrl.set(A.y - B.y, B.x - A.x, 0).normalize().multiplyScalar(3);
-    ctrl.z += 1.5;
     const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u;
-    return out.set(A.x * a + ctrl.x * b + B.x * c, A.y * a + ctrl.y * b + B.y * c, A.z * a + ctrl.z * b + B.z * c);
+    return out.set(A.x * a + ctrl.x * b + B.x * c, A.y * a + ctrl.y * b + B.y * c, ZB);
   }
   function send(from, to, replies = 0, leg = 1) { streams.push({ from, to, replies, leg, start: t, n: 9, gap: 0.11, travel: from ? 1.5 : 1.1, arrived: false }); }
   function transmissions(inCat) {
@@ -920,11 +920,11 @@ function build3D() {
       const ls = w.g.scale.x / (1 + 0.55 * eR);                                   // labels stay put while a world grows
       place(w.label, tmp.set(w.home.x + drift.off.x * PULL, w.home.y + drift.off.y * PULL - 1.75 * ls, w.g.position.z), !inCat);
       // links from the core
-      const lp = w.link.geometry.attributes.position; lp.setXYZ(0, core.position.x, core.position.y, core.position.z); lp.setXYZ(1, w.g.position.x, w.g.position.y, w.g.position.z); lp.needsUpdate = true;
+      const lp = w.link.geometry.attributes.position; lp.setXYZ(0, core.position.x, core.position.y, ZB); lp.setXYZ(1, w.g.position.x, w.g.position.y, ZB); lp.needsUpdate = true;
       w.traf += ((streams.some((x) => !x.from && x.to === w) ? 1 : 0) - w.traf) * kf;      // high traffic lights the line
       w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.2 + 0.6 * w.traf;
       w.link.material.color.copy(goldC).lerp(w.c3, w.traf * 0.8);
-      w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)); w.pulse.material.opacity = inCat ? 0 : 0.45;
+      w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)).setZ(ZB); w.pulse.material.opacity = inCat ? 0 : 0.45;
     });
     drawTraffic();
     if (satLayer._on !== !!inCat) { satLayer._on = !!inCat; satLayer.classList.toggle('on', !!inCat); }
