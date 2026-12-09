@@ -201,7 +201,7 @@ function build3D() {
         gl?.getExtension('WEBGL_lose_context')?.loseContext(); } catch (e) {}
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !soft && (devicePixelRatio || 1) < 2 });
   const maxScale = Math.min(devicePixelRatio || 1, 1.5);
-  let scale = soft ? Math.min(maxScale, 0.6) : maxScale;
+  let scale = soft && !location.search.includes('hq') ? Math.min(maxScale, 0.6) : maxScale;
   renderer.setPixelRatio(scale);
   renderer.setClearColor(0x090909, 1);
   const scene = new THREE.Scene();
@@ -464,6 +464,83 @@ function build3D() {
     },
   };
 
+  // ----- illustrated worlds (prototype): a wire globe holding a small scene, cel-shaded with ink outlines
+  const toonRamp = (() => { const t = new THREE.DataTexture(new Uint8Array([90, 90, 90, 255, 175, 175, 175, 255, 255, 255, 255, 255]), 3, 1); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+  const toonCache = new Map();
+  const toon = (c) => { const k = new THREE.Color(c).getHex(); if (!toonCache.has(k)) toonCache.set(k, new THREE.MeshToonMaterial({ color: c, gradientMap: toonRamp })); return toonCache.get(k); };
+  const INK = 0x0b0b0e;
+  function ink(geo, fill, line = INK, op = 0.9) { const m = new THREE.Mesh(geo, toon(fill)); m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo, 25), lineMat(line, op))); return m; }
+  function globeCage(c, r = 1.05) {
+    const g = new THREE.Group(), pts = (f) => { const a = []; for (let i = 0; i <= 64; i++) a.push(f(i / 64 * TAU)); return a; };
+    [-0.6, -0.3, 0.3, 0.6].forEach((y) => { const rr = Math.sqrt(1 - y * y) * r; g.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts((a) => new THREE.Vector3(Math.cos(a) * rr, y * r, Math.sin(a) * rr))), lineMat(c, 0.35))); });
+    for (let k = 0; k < 6; k++) { const ph = k / 6 * Math.PI; g.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts((a) => new THREE.Vector3(Math.cos(a) * Math.cos(ph) * r, Math.sin(a) * r, Math.cos(a) * Math.sin(ph) * r))), lineMat(c, 0.28))); }
+    g.add(new THREE.Mesh(new THREE.TorusGeometry(r, 0.012, 6, 96), basic(c, { opacity: 0.85 }))).rotation.x = Math.PI / 2;
+    return g;
+  }
+  function platform(c) {
+    const g = new THREE.Group();
+    const top = ink(new THREE.CylinderGeometry(0.66, 0.7, 0.07, 48), 0x23232c, c, 0.9); g.add(top);
+    g.position.y = -0.46; return g;
+  }
+  function screenTex(c, draw) { return canvasTex(256, 160, (g, w, h) => { g.fillStyle = '#0a0f08'; g.fillRect(0, 0, w, h); g.strokeStyle = c; g.fillStyle = c; draw(g, w, h); }); }
+  const DIORAMA = {
+    science(c) {
+      const g = new THREE.Group();
+      const bench = new THREE.Group();
+      bench.add(ink(new THREE.BoxGeometry(1.0, 0.06, 0.5), 0xe9e4d8));
+      [[-0.45, -0.2], [0.45, -0.2], [-0.45, 0.2], [0.45, 0.2]].forEach(([x, z]) => { const l = ink(new THREE.BoxGeometry(0.05, 0.36, 0.05), 0x2a2a33); l.position.set(x, -0.21, z); bench.add(l); });
+      bench.position.y = -0.06; bench.scale.set(0.95, 1, 1.1); g.add(bench);
+      // conical flask with liquid
+      const flaskP = [[0, 0], [0.16, 0], [0.17, 0.02], [0.06, 0.24], [0.05, 0.34], [0.065, 0.36]].map(([x, y]) => new THREE.Vector2(x, y));
+      const flask = ink(new THREE.LatheGeometry(flaskP, 20), 0xcfeee6, 0x0b0b0e, 0.7); flask.position.set(-0.22, -0.03, 0.02); flask.scale.setScalar(1.35);
+      const liquid = ink(new THREE.LatheGeometry([[0, 0], [0.15, 0], [0.155, 0.02], [0.1, 0.11], [0, 0.11]].map(([x, y]) => new THREE.Vector2(x, y)), 20), c);
+      flask.add(liquid); g.add(flask);
+      // microscope (removed at this scale)
+      const mic = new THREE.Group(); mic.visible = false;
+      mic.add(ink(new THREE.BoxGeometry(0.2, 0.04, 0.16), 0x2a2a33));
+      const arm = ink(new THREE.BoxGeometry(0.05, 0.3, 0.05), 0xe9e4d8); arm.position.set(-0.06, 0.16, 0); arm.rotation.z = 0.25; mic.add(arm);
+      const stage = ink(new THREE.BoxGeometry(0.14, 0.02, 0.12), 0x2a2a33); stage.position.set(0.02, 0.12, 0); mic.add(stage);
+      const tube = ink(new THREE.CylinderGeometry(0.03, 0.035, 0.2, 12), 0xe9e4d8); tube.position.set(0.03, 0.27, 0); tube.rotation.z = 0.3; mic.add(tube);
+      const lens = ink(new THREE.CylinderGeometry(0.02, 0.02, 0.04, 10), c); lens.position.set(0.06, 0.17, 0); mic.add(lens);
+      mic.position.set(0.22, -0.01, -0.04); g.add(mic);
+      // test tube rack
+      const rack = ink(new THREE.BoxGeometry(0.26, 0.04, 0.08), 0x2a2a33); rack.position.set(0.22, 0.0, 0.05); rack.scale.setScalar(1.3);
+      [c, GOLD, 0xe46a7a].forEach((cc, i) => { const t = ink(new THREE.CylinderGeometry(0.022, 0.022, 0.16, 10), cc); t.position.set(-0.08 + i * 0.08, 0.08, 0); rack.add(t); });
+      g.add(rack);
+      // the atom above the bench
+      const atom = new THREE.Group(); atom.position.y = 0.5; atom.scale.setScalar(1.25);
+      atom.add(ink(new THREE.IcosahedronGeometry(0.07, 1), GOLD));
+      const shells = [0, 1, 2].map((k) => { const sh = new THREE.Group(); sh.rotation.set(k * 1.05, k * 0.6, 0); sh.add(new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.006, 6, 64), basic(c, { opacity: 0.9 }))); const e = ink(new THREE.SphereGeometry(0.028, 10, 8), 0xffffff); e.position.x = 0.24; sh.add(e); atom.add(sh); return sh; });
+      g.add(atom);
+      return { g, tick(t) { shells.forEach((sh, k) => (sh.children[1].position.set(Math.cos(t * (1.6 + k * 0.4) + k) * 0.24, Math.sin(t * (1.6 + k * 0.4) + k) * 0.24, 0))); atom.rotation.y = t * 0.4; liquid.scale.y = 1 + 0.06 * Math.sin(t * 2); } };
+    },
+    live(c) {
+      const g = new THREE.Group();
+      const wave = screenTex(c, (x, w, h) => { x.lineWidth = 3; x.beginPath(); for (let i = 0; i <= w; i++) { const y = h / 2 + Math.sin(i / w * TAU * 2) * 28 + Math.sin(i / w * TAU * 7) * 10; i ? x.lineTo(i, y) : x.moveTo(i, y); } x.stroke(); x.globalAlpha = 0.25; for (let i = 0; i < w; i += 32) x.fillRect(i, 0, 1, h); });
+      wave.wrapS = THREE.RepeatWrapping;
+      const bars = screenTex(c, (x, w, h) => { for (let i = 0; i < 9; i++) { const bh = 20 + Math.abs(Math.sin(i * 1.7)) * 100; x.fillRect(14 + i * 26, h - 14 - bh, 16, bh); } });
+      const feed = screenTex(c, (x, w, h) => { x.font = 'bold 18px monospace'; ['SIGNAL ▲ 24', 'SCIENCE  12', 'SPACE    08', 'NATURE   05', 'YOUTUBE  ✓'].forEach((l, i) => x.fillText(l, 14, 32 + i * 27)); });
+      const screens = [[-0.5, wave, 0.55], [0, bars, 0], [0.5, feed, -0.55]].map(([x, tex, ry]) => {
+        const s = new THREE.Group();
+        s.add(ink(new THREE.BoxGeometry(0.46, 0.3, 0.03), 0x1d1d24, c, 0.8));
+        const face = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.26), new THREE.MeshBasicMaterial({ map: tex })); face.position.z = 0.017; s.add(face);
+        const post = ink(new THREE.BoxGeometry(0.03, 0.22, 0.03), 0x2a2a33); post.position.y = -0.26; s.add(post);
+        s.position.set(x * 1.05, 0.02, Math.abs(x) * 0.35); s.rotation.y = ry; s.scale.setScalar(1.15); g.add(s); return s;
+      });
+      // dish antenna with signal rings
+      const dish = new THREE.Group(); dish.position.set(0, 0.46, -0.18); dish.scale.setScalar(1.3);
+      const bowl = ink(new THREE.SphereGeometry(0.16, 20, 10, 0, TAU, 0, Math.PI / 2.4), 0xe9e4d8); bowl.rotation.x = Math.PI; dish.add(bowl);
+      const tip = ink(new THREE.SphereGeometry(0.025, 8, 6), c); tip.position.y = 0.1; dish.add(tip);
+      const mast = ink(new THREE.BoxGeometry(0.03, 0.3, 0.03), 0x2a2a33); mast.position.set(0, 0.25, -0.18); g.add(mast, dish);
+      const rings = [0, 1].map(() => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.006, 6, 48), basic(c, { opacity: 0.8 })); r.rotation.x = Math.PI / 2; g.add(r); return r; });
+      return { g, tick(t) {
+        wave.offset.x = t * 0.25; dish.rotation.y = Math.sin(t * 0.5) * 0.8; dish.rotation.x = -0.5;
+        tip.visible = Math.sin(t * 5) > -0.3;
+        rings.forEach((r, i) => { const f = fract(t * 0.35 + i * 0.5); r.position.set(0, 0.6 + f * 0.35, -0.18); r.scale.setScalar(1 + f * 2.2); r.material.opacity = 0.8 * (1 - f); });
+      } };
+    },
+  };
+
   // ----- background: stars and drifting gold dust
   const starG = new THREE.BufferGeometry(), sp = [];
   for (let i = 0; i < 1400; i++) { const v = new THREE.Vector3(rnd() * 2 - 1, rnd() * 2 - 1, rnd() * 2 - 1).normalize().multiplyScalar(60 + rnd() * 70); sp.push(v.x, v.y, v.z); }
@@ -483,9 +560,21 @@ function build3D() {
   const invisible = new THREE.MeshBasicMaterial({ visible: false });
   worlds.forEach((w) => {
     const c = col(w.color);
-    const orb = G(new THREE.Mesh(new THREE.IcosahedronGeometry(0.82, 1), std(c, { emissiveIntensity: 0.3 })), edges(new THREE.IcosahedronGeometry(1.0, 1), c, 0.35), glow(c, 3.2, 0.38));
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.008, 6, 120), basic(c, { opacity: 0.45 })); ring.rotation.x = 1.25; orb.add(ring);
-    const group = G(orb); group.userData.world = w; scene.add(group);
+    let orb, ring;
+    if (DIORAMA[w.id]) {
+      const d = DIORAMA[w.id](w.color); w.dio = d;
+      const stage = G(d.g, platform(w.color)); stage.scale.setScalar(1.25);
+      orb = G(stage, new THREE.Group(), glow(c, 2.6, 0.2));
+      ring = new THREE.Group(); orb.add(ring);
+      w.frame = G(new THREE.Mesh(new THREE.CircleGeometry(1.08, 72), basic(0x0c0c11, { opacity: 0.92, depthWrite: false })),
+                  new THREE.Mesh(new THREE.RingGeometry(1.08, 1.115, 96), basic(c, { opacity: 0.95 })),
+                  new THREE.Mesh(new THREE.RingGeometry(1.16, 1.168, 96), basic(c, { opacity: 0.35 })));
+      w.frame.children[0].position.z = -1.0; w.frame.children[0].renderOrder = -1;
+    } else {
+      orb = G(new THREE.Mesh(new THREE.IcosahedronGeometry(0.82, 1), std(c, { emissiveIntensity: 0.3 })), edges(new THREE.IcosahedronGeometry(1.0, 1), c, 0.35), glow(c, 3.2, 0.38));
+      ring = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.008, 6, 120), basic(c, { opacity: 0.45 })); ring.rotation.x = 1.25; orb.add(ring);
+    }
+    const group = G(orb); if (w.frame) group.add(w.frame); group.userData.world = w; scene.add(group);
     const hit = new THREE.Mesh(new THREE.SphereGeometry(1.8, 12, 8), invisible); hit.userData.world = w; group.add(hit); picks.push(hit);
     w.g = group; w.orb = orb; w.ring = ring; w.home = new THREE.Vector3(); w.hov = 0;
     w.sats = w.subs.map((s, i) => {
@@ -614,7 +703,9 @@ function build3D() {
       w.g.position.lerp(w.home, kf);
       const gs = active ? 1 : inCat ? 0.001 : ws * (1 + w.hov * 0.12); w.g.scale.lerp(tmp.setScalar(gs), kf);   // other worlds step aside
       w.g.visible = w.g.scale.x > 0.01;
-      w.orb.rotation.y = t * 0.12 + wi; w.ring.rotation.z = t * 0.2;
+      if (w.dio) { w.orb.rotation.set(0.42, Math.sin(t * 0.25 + wi) * 0.7, 0); w.dio.tick(t); } else w.orb.rotation.y = t * 0.12 + wi;
+      if (w.frame) { w.frame.scale.setScalar(w.orb.scale.x); w.frame.visible = w.orb.visible; }
+      w.ring.rotation.z = t * 0.2;
       const os = active ? 0.001 : 1; w.orb.scale.lerp(tmp.setScalar(os), kf); w.orb.visible = w.orb.scale.x > 0.02;
       w.orb.children[2].material.opacity = 0.32 + w.hov * 0.3;
       const n = w.sats.length, others = active ? w.sats.filter((x) => x.s !== route.sub) : null;
@@ -647,7 +738,7 @@ function build3D() {
   addEventListener('blur', () => (background = true));
   addEventListener('focus', () => (background = false));
   function adapt(gap, now) {
-    if (gap > 400 || background) return;                     // stalls and background throttling say nothing about the GPU
+    if (gap > 400 || background || location.search.includes('hq')) return;                     // stalls and background throttling say nothing about the GPU
     avg += (gap - avg) * 0.05;
     if (now - judged < 1500) return;
     if (avg > 50 && scale > 0.5) { scale = Math.max(0.5, scale - 0.15); renderer.setPixelRatio(scale); renderer.setSize(vw, vh, false); judged = now; }
