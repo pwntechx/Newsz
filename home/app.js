@@ -786,12 +786,13 @@ function build3D() {
       if (drift.away) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = t + 12 + Math.random() * 8; }
       else {
         const [sx, sy] = SPOTS[Math.floor(Math.random() * SPOTS.length)];
-        if (sx) { drift.tgt.set(sx * spread.x * 0.42, sy * spread.y * 0.42, 0); drift.away = true; drift.next = t + 3 + 5; }
+        if (sx) { const reach = 0.3 + Math.random() * 0.22; drift.tgt.set(sx * spread.x * reach, sy * spread.y * reach, 0); drift.away = true; drift.next = t + 3 + 5; }
         else drift.next = t + 10 + Math.random() * 6;                       // centre: it stays put this time
       }
     }
     drift.off.lerp(drift.tgt, reduce ? 1 : 1 - Math.exp(-dt * 1.3));
     core.position.copy(drift.off);
+    engulfCheck(inCat, dt);
   }
   const REVEAL_ALL = location.search.includes('revealall');   // review aid: every scene open at once
   function setVis(el, vis) { if (el._vis !== vis) { el._vis = vis; el.style.opacity = vis ? '' : 0; el.style.pointerEvents = vis ? '' : 'none'; } }
@@ -843,6 +844,40 @@ function build3D() {
       else { const pool = worlds.filter((x) => x !== roll.last); roll.last = pool[Math.floor(Math.random() * pool.length)]; send(null, roll.last); }
     }
   }
+  // ----- engulf: a world the roaming core comes too close to gets rapid transmissions,
+  // and a copy of the core's outlines leaves the core and closes around it, until the core drifts away.
+  const eng = { w: null, amt: 0, next: 0, at: new THREE.Vector3(), r: 1 };
+  const engG = G(edges(new THREE.IcosahedronGeometry(0.95), GOLD, 0.5), edges(new THREE.OctahedronGeometry(0.66), GOLD, 0.8), edges(new THREE.TetrahedronGeometry(0.42), GOLD, 0.95));
+  engG.traverse((o) => { if (!o.material) return; o.material = o.material.clone(); Object.assign(o.material, { depthTest: false, depthWrite: false, transparent: true }); o.renderOrder = 20; o.userData.op = o.material.opacity; });
+  engG.visible = false; scene.add(engG);
+  const NEAR_IN = 0.6, NEAR_OUT = 0.68;                     // closeness = distance to the core / the world's usual distance
+  function closeness(w) { const hx = w.home.x, hy = w.home.y; return Math.hypot(w.g.position.x - core.position.x, w.g.position.y - core.position.y) / Math.max(0.5, Math.hypot(hx, hy)); }
+  function engulfCheck(inCat, dt) {
+    if (inCat || reduce || REVEAL_ALL) eng.w = null;
+    else if (!eng.w) {
+      let best = null, bc = NEAR_IN;
+      for (const w of worlds) { const c = closeness(w); if (c < bc) { bc = c; best = w; } }
+      if (best) {
+        eng.w = best; eng.next = t;
+        later.length = 0;                                          // the engulf takes over: pending ping-pong is dropped
+        for (let i = streams.length - 1; i >= 0; i--) if (streams[i].to !== best) streams.splice(i, 1);
+        worlds.forEach((w) => { if (w !== best) w.openUntil = Math.min(w.openUntil, t); });
+      }
+    } else if (closeness(eng.w) > NEAR_OUT) eng.w = null;       // the core drifted away: let go
+    if (eng.w && t >= eng.next) { streams.push({ from: null, to: eng.w, replies: 0, leg: 1, start: t, n: 5, gap: 0.06, travel: 0.5, arrived: false }); eng.next = t + 0.28; }
+    // the outlines travel out from the core, grow around the world, and come back when released
+    eng.amt += ((eng.w ? 1 : 0) - eng.amt) * (reduce ? 1 : 1 - Math.exp(-dt * 2.6));
+    if (eng.w) { eng.at.copy(eng.w.g.position); eng.r = eng.w.g.scale.x; }
+    engG.visible = eng.amt > 0.01;
+    if (!engG.visible) return;
+    const a = eng.amt, e = a * a * (3 - 2 * a);
+    engG.position.lerpVectors(core.position, eng.at, e);
+    engG.scale.setScalar(core.scale.x * (1 - e) + 2.1 * eng.r * e);
+    const [ico, oct, tet] = engG.children, sp = 1 + 2 * e;
+    ico.rotation.set(t * 0.08 * sp, t * 0.12 * sp, 0); oct.rotation.set(-t * 0.2 * sp, -t * 0.35 * sp, 0); tet.rotation.set(t * 0.5 * sp, t * 0.3 * sp, 0);
+    engG.traverse((o) => { if (o.material) o.material.opacity = o.userData.op * Math.min(1, a * 1.6); });
+  }
+
   function drawTraffic() {
     let k = 0, ai = 0;
     for (const st of streams) {
