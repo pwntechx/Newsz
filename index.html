@@ -46,7 +46,7 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer;}
   background-size:100% 250%; background-position:center 0%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
   animation:codexPulse 8s cubic-bezier(.45,.05,.2,.95) infinite; filter:drop-shadow(0 0 15px rgba(191,149,63,.25));}
 @keyframes codexPulse{0%,100%{background-position:center 0%;}50%{background-position:center 100%;}}
-.tagline{font-family:var(--mono); font-size:.6rem; letter-spacing:.22em; color:var(--dim);}
+.tagline{font-family:var(--mono); font-size:.6rem; letter-spacing:.22em; color:var(--dim); text-wrap:balance; padding:0 16px;}
 
 /* ---------- cards (unchanged recipe) */
 .card-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:2px;}
@@ -208,7 +208,7 @@ html.app .hub{display:block;}
 
   <div class="layer brand">
     <a class="codex-title" href="#" id="homeLink" aria-label="PWNTECHX home">PWNTECHX</a>
-    <div class="tagline">SOLUTION REPOSITORY · BUILT ACROSS AI NODES · E = 1</div>
+    <div class="tagline">SOLUTION REPOSITORY · BUILT ACROSS AI NODES · <span style="white-space:nowrap">E = 1</span></div>
   </div>
 
   <nav class="layer dock" aria-label="Categories">
@@ -245,7 +245,7 @@ html.app .hub{display:block;}
 <div class="plain">
 <header>
   <h1 class="codex-title">PWNTECHX</h1>
-  <div class="tagline">SOLUTION REPOSITORY · BUILT ACROSS AI NODES · E = 1</div>
+  <div class="tagline">SOLUTION REPOSITORY · BUILT ACROSS AI NODES · <span style="white-space:nowrap">E = 1</span></div>
 </header>
 <main id="catalog">
   <section class="cat" id="cat-live" data-cat="live" data-var="--live" data-blurb="Signals as they arrive. Feeds with no algorithm in the middle.">
