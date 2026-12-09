@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#07080d">
+<meta name="description" content="Return to Zero, Episode 1: a 30-page regression manhwa. Read it in a Three.js viewer with zoom, page navigation and a cinematic auto-read.">
+<title>RETURN TO ZERO · Episode 1 · PWNTECHX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<style>
+  :root{
+    --bg:#07080d; --panel:rgba(14,15,24,.82); --line:rgba(167,139,250,.18); --line-2:rgba(167,139,250,.32);
+    --ink:#e9e6f7; --dim:#a7a2c4; --faint:#6f6a8f; --accent:#a78bfa; --accent-2:#c4b5fd; --glow:rgba(167,139,250,.35);
+    --hud:'Rajdhani',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; height:100%; background:var(--bg); color:var(--ink); overflow:hidden; font-family:var(--hud);}
+  canvas#stage{position:fixed; inset:0; width:100%; height:100%; display:block; touch-action:none; cursor:grab; outline:none;}
+  canvas#stage.dragging{cursor:grabbing;}
+  button{font:inherit; color:inherit;}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:6px;}
+
+  /* HUD */
+  .hud{position:fixed; left:0; right:0; z-index:5; transition:opacity .35s ease, transform .35s ease; pointer-events:none;}
+  .hud > *{pointer-events:auto;}
+  .hud.hidden{opacity:0; pointer-events:none;}
+  .hud.hidden > *{pointer-events:none;}
+  .top{top:0; padding:calc(10px + env(safe-area-inset-top)) 14px 10px; display:flex; align-items:center; gap:12px;
+       background:linear-gradient(to bottom, rgba(7,8,13,.92), rgba(7,8,13,.55) 70%, transparent);}
+  .top.hidden{transform:translateY(-12px);}
+  .back{font-family:var(--mono); font-size:12px; color:var(--dim); text-decoration:none; padding:6px 8px; border-radius:6px;}
+  .back:hover{color:var(--accent-2);}
+  .title{flex:1; min-width:0; text-align:center; line-height:1.05;}
+  .title .series{font-weight:700; letter-spacing:.14em; font-size:15px;}
+  .title .series span{color:var(--accent);}
+  .title .page{font-family:var(--mono); font-size:11.5px; color:var(--dim); margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .pill{font-family:var(--mono); font-size:11px; color:var(--accent-2); border:1px solid var(--line-2); border-radius:999px; padding:4px 10px; background:rgba(167,139,250,.06);}
+
+  .bottom{bottom:0; padding:10px 12px calc(12px + env(safe-area-inset-bottom));
+          background:linear-gradient(to top, rgba(7,8,13,.95), rgba(7,8,13,.6) 70%, transparent);}
+  .bottom.hidden{transform:translateY(12px);}
+  .scrub{position:relative; height:26px; margin:0 6px 6px; cursor:pointer; touch-action:none;}
+  .scrub .rail{position:absolute; left:0; right:0; top:11px; height:4px; border-radius:2px; background:rgba(255,255,255,.08);}
+  .scrub .fill{position:absolute; left:0; top:11px; height:4px; border-radius:2px; width:0;
+               background:linear-gradient(90deg,#6d5bd0,var(--accent),#e0d4ff); box-shadow:0 0 12px var(--glow);}
+  .scrub .tick{position:absolute; top:9px; width:1px; height:8px; background:rgba(255,255,255,.16);}
+  .scrub .knob{position:absolute; top:5px; width:16px; height:16px; margin-left:-8px; border-radius:50%; background:#efeaff;
+               box-shadow:0 0 0 4px rgba(167,139,250,.25), 0 0 16px var(--glow); left:0;}
+  .scrub .tip{position:absolute; bottom:28px; transform:translateX(-50%); font-family:var(--mono); font-size:11px; white-space:nowrap;
+              background:var(--panel); border:1px solid var(--line-2); padding:4px 8px; border-radius:6px; opacity:0; transition:opacity .15s; pointer-events:none;}
+  .scrub.show-tip .tip{opacity:1;}
+  .controls{display:flex; align-items:center; gap:4px; justify-content:center; flex-wrap:nowrap;}
+  .controls .group{display:flex; align-items:center; gap:2px; padding:3px; border:1px solid var(--line); border-radius:12px; background:var(--panel); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);}
+  .btn{display:grid; place-items:center; min-width:40px; height:40px; padding:0 8px; border:0; background:none; border-radius:9px; cursor:pointer; color:var(--ink);}
+  .btn:hover{background:rgba(167,139,250,.12);}
+  .btn:active{transform:scale(.95);}
+  .btn svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round;}
+  .btn.play{min-width:52px; height:44px; background:linear-gradient(180deg,#8b74f0,#6d5bd0); box-shadow:0 0 18px var(--glow);}
+  .btn.play:hover{background:linear-gradient(180deg,#9a86f5,#7563dc);}
+  .btn.play svg{fill:#fff; stroke:none; width:22px; height:22px;}
+  .btn.text{font-family:var(--mono); font-size:12px; min-width:52px; color:var(--accent-2);}
+  .spacer{flex:1; max-width:18px;}
+
+  /* page list */
+  .drawer{position:fixed; top:0; right:0; bottom:0; width:min(320px, 86vw); z-index:8; background:rgba(10,11,18,.96); border-left:1px solid var(--line-2);
+          transform:translateX(102%); transition:transform .3s cubic-bezier(.2,.8,.2,1); display:flex; flex-direction:column; backdrop-filter:blur(10px);}
+  .drawer.open{transform:none;}
+  .drawer header{display:flex; align-items:center; justify-content:space-between; padding:calc(14px + env(safe-area-inset-top)) 16px 12px; border-bottom:1px solid var(--line);}
+  .drawer header b{letter-spacing:.14em; font-size:14px;}
+  .drawer ol{list-style:none; margin:0; padding:6px 8px 20px; overflow:auto; flex:1;}
+  .drawer li button{width:100%; text-align:left; display:flex; gap:12px; align-items:baseline; padding:9px 10px; border:0; border-radius:8px; background:none; cursor:pointer; color:var(--dim);}
+  .drawer li button:hover{background:rgba(167,139,250,.08); color:var(--ink);}
+  .drawer li button.current{background:rgba(167,139,250,.14); color:var(--ink);}
+  .drawer li .n{font-family:var(--mono); font-size:11px; color:var(--accent); min-width:22px;}
+  .drawer li .t{font-size:16px; font-weight:600; letter-spacing:.02em;}
+  .scrim{position:fixed; inset:0; z-index:7; background:rgba(0,0,0,.45); opacity:0; pointer-events:none; transition:opacity .3s;}
+  .scrim.open{opacity:1; pointer-events:auto;}
+
+  /* toast, loader, end card, help */
+  .toast{position:fixed; left:50%; top:calc(74px + env(safe-area-inset-top)); transform:translate(-50%,-8px); z-index:9; opacity:0; transition:opacity .25s, transform .25s;
+         font-family:var(--mono); font-size:12px; background:var(--panel); border:1px solid var(--line-2); padding:8px 14px; border-radius:999px; pointer-events:none; white-space:nowrap;}
+  .toast.show{opacity:1; transform:translate(-50%,0);}
+  .loader{position:fixed; inset:0; z-index:10; display:grid; place-items:center; background:var(--bg); transition:opacity .5s;}
+  .loader.done{opacity:0; pointer-events:none;}
+  .loader .box{text-align:center;}
+  .loader .logo{font-weight:700; letter-spacing:.3em; font-size:26px;}
+  .loader .logo span{color:var(--accent); text-shadow:0 0 18px var(--glow);}
+  .loader .bar{width:180px; height:2px; background:rgba(255,255,255,.08); margin:16px auto 0; overflow:hidden; border-radius:2px;}
+  .loader .bar i{display:block; height:100%; width:40%; background:var(--accent); animation:load 1.1s ease-in-out infinite;}
+  @keyframes load{0%{transform:translateX(-100%);}100%{transform:translateX(260%);}}
+  .endcard{position:fixed; inset:0; z-index:6; display:grid; place-items:center; pointer-events:none; opacity:0; transition:opacity .8s;}
+  .endcard.show{opacity:1; pointer-events:auto;}
+  .endcard .box{text-align:center; background:rgba(7,8,13,.82); border:1px solid var(--line-2); border-radius:16px; padding:26px 30px; backdrop-filter:blur(8px); box-shadow:0 0 60px rgba(109,91,208,.25);}
+  .endcard .k{font-family:var(--mono); font-size:11px; letter-spacing:.2em; color:var(--accent);}
+  .endcard h2{margin:8px 0 4px; letter-spacing:.16em; font-size:26px;}
+  .endcard p{margin:0 0 18px; color:var(--dim); font-family:var(--mono); font-size:12px;}
+  .endcard .row{display:flex; gap:10px; justify-content:center;}
+  .endcard button, .endcard a{font-family:var(--mono); font-size:12px; padding:10px 14px; border-radius:10px; border:1px solid var(--line-2); background:rgba(167,139,250,.08); color:var(--ink); cursor:pointer; text-decoration:none;}
+  .help{position:fixed; inset:0; z-index:11; display:none; place-items:center; background:rgba(0,0,0,.55);}
+  .help.open{display:grid;}
+  .help .box{background:rgba(12,13,21,.97); border:1px solid var(--line-2); border-radius:14px; padding:20px 24px; font-family:var(--mono); font-size:12.5px; color:var(--dim); line-height:2; max-width:92vw;}
+  .help kbd{font-family:var(--mono); color:var(--ink); border:1px solid var(--line-2); border-radius:5px; padding:1px 6px; margin-right:6px;}
+  .help b{color:var(--ink); font-family:var(--hud); letter-spacing:.12em; font-size:15px;}
+  .credit{position:fixed; right:12px; bottom:calc(112px + env(safe-area-inset-bottom)); z-index:4; font-family:var(--mono); font-size:10px; color:var(--faint); pointer-events:none; transition:opacity .35s;}
+
+  /* no WebGL: a plain strip */
+  .fallback{position:fixed; inset:0; overflow:auto; background:var(--bg); padding:20px 0;}
+  .fallback img{display:block; width:min(100%,820px); margin:0 auto 8px; height:auto;}
+
+  @media (max-width:560px){
+    .title .series{font-size:13px; letter-spacing:.1em;}
+    .pill{display:none;}
+    .btn{min-width:36px; height:38px; padding:0 4px;}
+    .btn.text{min-width:40px; font-size:11px;}
+    .controls{gap:3px;}
+    .hide-sm{display:none;}
+    .credit{bottom:calc(104px + env(safe-area-inset-bottom));}
+  }
+  @media (prefers-reduced-motion: reduce){ .hud,.drawer,.toast,.endcard{transition:none;} .loader .bar i{animation:none; width:100%;} }
+</style>
+</head>
+<body>
+<canvas id="stage" tabindex="0" aria-label="Comic pages. Use arrow keys or Page Up and Page Down to move, plus and minus to zoom, Space for auto-read."></canvas>
+
+<div class="hud top" id="top">
+  <a class="back" href="../index.html" aria-label="Back to Newsz">← NEWSZ</a>
+  <div class="title">
+    <div class="series">RETURN <span>TO</span> ZERO</div>
+    <div class="page" id="pageLabel" aria-live="polite">EPISODE 1</div>
+  </div>
+  <span class="pill">EP · 01</span>
+</div>
+
+<div class="hud bottom" id="bottom">
+  <div class="scrub" id="scrub" role="slider" aria-label="Reading position" aria-valuemin="1" aria-valuemax="30" aria-valuenow="1" tabindex="0">
+    <div class="rail"></div><div class="fill" id="fill"></div><div class="knob" id="knob"></div><div class="tip" id="tip">01</div>
+  </div>
+  <div class="controls">
+    <div class="group">
+      <button class="btn" id="prev" aria-label="Previous page" title="Previous page (←)"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="btn play" id="play" aria-label="Start auto-read" title="Auto-read (Space)"><svg viewBox="0 0 24 24" id="playIcon"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="btn" id="next" aria-label="Next page" title="Next page (→)"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="btn text" id="speed" aria-label="Auto-read speed" title="Auto-read speed">1×</button>
+    </div>
+    <div class="spacer"></div>
+    <div class="group">
+      <button class="btn" id="zoomOut" aria-label="Zoom out" title="Zoom out (−)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M21 21l-5-5"/></svg></button>
+      <button class="btn text" id="zoomFit" aria-label="Fit to width" title="Fit width (0)">100%</button>
+      <button class="btn" id="zoomIn" aria-label="Zoom in" title="Zoom in (+)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M11 8v6M21 21l-5-5"/></svg></button>
+    </div>
+    <div class="spacer"></div>
+    <div class="group">
+      <button class="btn" id="list" aria-label="Pages" title="Pages"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+      <button class="btn hide-sm" id="full" aria-label="Fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="btn hide-sm" id="helpBtn" aria-label="Keyboard shortcuts" title="Shortcuts (?)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.6 1.3c0 1.7-2.1 2-2.1 3.4M12 17.5h.01"/></svg></button>
+    </div>
+  </div>
+</div>
+<div class="credit" id="credit">IMAGES GENERATED WITH META AI</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Pages" aria-hidden="true">
+  <header><b>EPISODE 1</b><button class="btn" id="closeList" aria-label="Close pages"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <ol id="pageList"></ol>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="endcard" id="endcard">
+  <div class="box">
+    <div class="k">END OF EPISODE 1</div>
+    <h2>RETURN TO ZERO</h2>
+    <p>For once, the voice was quiet. To be continued.</p>
+    <div class="row"><button id="replay">↺ READ AGAIN</button><a href="../index.html">← NEWSZ</a></div>
+  </div>
+</div>
+<div class="help" id="help">
+  <div class="box">
+    <b>SHORTCUTS</b><br>
+    <kbd>Space</kbd>auto-read on / off<br>
+    <kbd>←</kbd><kbd>→</kbd>previous / next page<br>
+    <kbd>↑</kbd><kbd>↓</kbd>scroll · <kbd>Home</kbd><kbd>End</kbd>start / end<br>
+    <kbd>+</kbd><kbd>−</kbd>zoom · <kbd>0</kbd>fit width · double-click to zoom in<br>
+    <kbd>[</kbd><kbd>]</kbd>auto-read speed · <kbd>F</kbd>fullscreen · <kbd>P</kbd>pages
+  </div>
+</div>
+<div class="loader" id="loader"><div class="box"><div class="logo">RETURN <span>TO</span> ZERO</div><div class="bar"><i></i></div></div></div>
+<noscript><div class="fallback" id="nos"></div><style>.loader{display:none}</style><p style="text-align:center">This reader needs JavaScript. The pages are in the <a href="pages/">pages</a> folder.</p></noscript>
+
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
