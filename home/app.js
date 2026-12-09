@@ -824,7 +824,14 @@ function build3D() {
   const v3 = new THREE.Vector3(), tmp = new THREE.Vector3(), goldC = col(GOLD);
   const ZB = -1.9;   // transmissions run on this plane, behind the worlds (the core still draws over everything)
   let t = 0, lastDraw = 0, calm = false;
-  const roll = { w: null, last: null, next: 2.5 };
+  // ----- one seed, drawn once at load: every roll below comes from it, each mechanism on its own stream.
+  // The same seed plays the same show (?seed=N replays one; ?debug shows window.__seed).
+  const SEED = (() => { const m = /[?&]seed=(\d+)/.exec(location.search); return m ? (+m[1] >>> 0) : crypto.getRandomValues(new Uint32Array(1))[0]; })();
+  function rng(k) { let a = (SEED ^ Math.imul(k + 1, 0x9E3779B1)) >>> 0; return () => { a = (a + 0x6D2B79F5) | 0; let x = Math.imul(a ^ (a >>> 15), 1 | a); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
+  const RT = rng(1), RC = rng(2), RE = rng(3);                 // transmissions, core movement, engulf bursts
+  const rr = (r, a, b) => a + r() * (b - a), ri = (r, n) => Math.floor(r() * n);
+  if (location.search.includes('debug')) window.__seed = SEED;
+  const roll = { last: null, next: rr(RT, 2, 4) };
   // the core's own roll: it picks top-left, top-right, bottom-right, bottom-left or centre, moves there
   // pulling the worlds slightly along by their lines, holds, then returns to centre
   const drift = { off: new THREE.Vector3(), tgt: new THREE.Vector3(), next: 9, away: false };
@@ -832,11 +839,11 @@ function build3D() {
   function coreRoll(inCat, dt) {
     if (inCat || reduce) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = Math.max(drift.next, t + 6); }
     else if (t >= drift.next) {
-      if (drift.away) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = t + 12 + Math.random() * 8; }
+      if (drift.away) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = t + rr(RC, 12, 20); }
       else {
-        const [sx, sy] = SPOTS[Math.floor(Math.random() * SPOTS.length)];
-        if (sx) { const reach = 0.3 + Math.random() * 0.22; drift.tgt.set(sx * spread.x * reach, sy * spread.y * reach, 0); drift.away = true; drift.next = t + 3 + 5; }
-        else drift.next = t + 10 + Math.random() * 6;                       // centre: it stays put this time
+        const [sx, sy] = SPOTS[ri(RC, SPOTS.length)];
+        if (sx) { const reach = rr(RC, 0.3, 0.52); drift.tgt.set(sx * spread.x * reach, sy * spread.y * reach, 0); drift.away = true; drift.next = t + 3 + 5; }
+        else drift.next = t + rr(RC, 10, 16);                      // centre: it stays put this time
       }
     }
     drift.off.lerp(drift.tgt, reduce ? 1 : 1 - Math.exp(-dt * 1.3));
@@ -856,7 +863,7 @@ function build3D() {
   }
   // ----- transmissions: the timed roll picks where traffic goes, and a world opens only when it arrives.
   // Most rolls send from the core; some send world to world along an arc, and the receiver replies (ping-pong).
-  const PK = 36;
+  const PK = 64;
   const pkPos = new Float32Array(PK * 3), pkCol = new Float32Array(PK * 3), pkSize = new Float32Array(PK);
   const pkGeo = new THREE.BufferGeometry();
   pkGeo.setAttribute('position', new THREE.BufferAttribute(pkPos, 3)); pkGeo.setAttribute('color', new THREE.BufferAttribute(pkCol, 3)); pkGeo.setAttribute('psize', new THREE.BufferAttribute(pkSize, 1));
@@ -866,7 +873,7 @@ function build3D() {
   const pkC = new THREE.Color();
   const arcs = [0, 1].map(() => { const l = dynLine(40, GOLD, 0); l.frustumCulled = false; l.renderOrder = -2; l.visible = false; scene.add(l); return l; });
   const streams = [], later = [];
-  const HOLD = 5, ctrl = new THREE.Vector3(), pp = new THREE.Vector3();
+  const ctrl = new THREE.Vector3(), pp = new THREE.Vector3();
   function pathPoint(st, u, out) {
     const A = st.from ? st.from.g.position : core.position, B = st.to.g.position;
     if (!st.from) return out.lerpVectors(A, B, u).setZ(ZB);
@@ -876,27 +883,50 @@ function build3D() {
     const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u;
     return out.set(A.x * a + ctrl.x * b + B.x * c, A.y * a + ctrl.y * b + B.y * c, ZB);
   }
-  function send(from, to, replies = 0, leg = 1) { streams.push({ from, to, replies, leg, start: t, n: 9, gap: 0.11, travel: from ? 1.5 : 1.1, arrived: false }); }
+  // a transmission, rolled whole: its size, how many packets, each packet's size and spacing, speed, and how long the world stays open
+  function spec(r, arc, burst) {
+    const mag = burst ? 0.8 : r();
+    const n = burst ? 3 + ri(r, 5) : Math.round(3 + mag * 12 + r() * 3);
+    const base = burst ? 0.3 : 0.2 + mag * 0.3, pk = [];
+    let off = 0;
+    for (let i = 0; i < n; i++) { pk.push({ off, size: base * rr(r, 0.55, 1.6) }); off += burst ? rr(r, 0.035, 0.09) : rr(r, 0.05, 0.24); }
+    const travel = burst ? rr(r, 0.4, 0.65) : (arc ? 1.35 : 1) * rr(r, 0.75, 1.7);
+    return { mag, pk, travel, dur: travel + pk[n - 1].off, hold: burst ? 2 : 2.5 + mag * 4 + r(), wait: rr(r, 1.6, 3.4) };
+  }
+  function launch(from, to, sp, onArrive) { streams.push({ from, to, start: t, arrived: false, onArrive, ...sp }); }
+  // the roll: every 6-10 s. A ping-pong rally is decided in full when it is rolled (65% per extra leg, up to 8).
+  function rollNext() {
+    const n = worlds.length;
+    if (RT() < 0.35) {
+      const ia = ri(RT, n); let ib = ri(RT, n - 1); if (ib >= ia) ib++;
+      const a = worlds[ia], b = worlds[ib];
+      let L = 2; while (L < 8 && RT() < 0.65) L++;
+      const legs = Array.from({ length: L }, () => spec(RT, true, false));
+      const run = (i) => launch(i % 2 ? b : a, i % 2 ? a : b, legs[i], () => { if (i + 1 < L) later.push({ at: t + legs[i].wait, fn: () => run(i + 1) }); });
+      run(0); roll.last = a;
+    } else {
+      const pool = worlds.filter((x) => x !== roll.last); roll.last = pool[ri(RT, pool.length)];
+      launch(null, roll.last, spec(RT, false, false));
+    }
+    roll.next = t + rr(RT, 6, 10);
+    if (window.__seed !== undefined) (window.__rolls || (window.__rolls = [])).push(streams[streams.length - 1].from ? 'pp ' + streams[streams.length - 1].from.id + '>' + streams[streams.length - 1].to.id : 'core>' + roll.last.id + ' n' + streams[streams.length - 1].pk.length);
+  }
   function transmissions(inCat) {
     if (inCat || REVEAL_ALL) { streams.length = 0; later.length = 0; worlds.forEach((w) => (w.openUntil = 0)); return; }
-    for (let i = later.length - 1; i >= 0; i--) if (t >= later[i].at) { later[i].fn(); later.splice(i, 1); }
+    for (let i = later.length - 1; i >= 0; i--) if (t >= later[i].at) { const f = later[i].fn; later.splice(i, 1); f(); }
     for (let i = streams.length - 1; i >= 0; i--) {
       const st = streams[i];
       if (!st.arrived && t - st.start >= st.travel) {
         st.arrived = true;
-        st.to.openUntil = t + st.n * st.gap + HOLD;
-        if (st.from) st.from.openUntil = Math.min(st.from.openUntil, t);          // the sender closes: one world open at a time
-        // ping-pong: the first reply always comes; after that each return has a 65% chance to go again (capped at 8 legs)
-        if (st.from && (st.replies > 0 || (st.leg < 8 && Math.random() < 0.65))) { const a = st.to, b = st.from, lg = st.leg + 1; later.push({ at: t + 2.6, fn: () => send(a, b, 0, lg) }); }
+        st.to.openUntil = Math.max(st.to.openUntil, t + st.dur - st.travel + st.hold);
+        worlds.forEach((w) => { if (w !== st.to) w.openUntil = Math.min(w.openUntil, t); });   // one world open at a time
+        if (st.onArrive) st.onArrive();
       }
-      if (t - st.start > st.travel + st.n * st.gap) streams.splice(i, 1);
+      if (t - st.start > st.dur) streams.splice(i, 1);
     }
-    // the timed roll: when everything is quiet and the timer is up, it picks the next transmission
-    const busy = streams.length || later.length || worlds.some((w) => w.openUntil > t);
-    if (busy) roll.next = Math.max(roll.next, t + 2.4);
-    else if (t >= roll.next && !reduce) {
-      if (Math.random() < 0.35) { const a = worlds[Math.floor(Math.random() * worlds.length)]; let b; do b = worlds[Math.floor(Math.random() * worlds.length)]; while (b === a); send(a, b, 1); roll.last = a; }
-      else { const pool = worlds.filter((x) => x !== roll.last); roll.last = pool[Math.floor(Math.random() * pool.length)]; send(null, roll.last); }
+    if (t >= roll.next && !reduce) {
+      if (eng.w || later.length || streams.some((x) => x.from)) roll.next = t + 0.25;   // a rally or an engulf is still playing
+      else rollNext();
     }
   }
   // ----- engulf: a world the roaming core comes too close to gets rapid transmissions,
@@ -919,7 +949,7 @@ function build3D() {
         worlds.forEach((w) => { if (w !== best) w.openUntil = Math.min(w.openUntil, t); });
       }
     } else if (closeness(eng.w) > NEAR_OUT) eng.w = null;       // the core drifted away: let go
-    if (eng.w && t >= eng.next) { streams.push({ from: null, to: eng.w, replies: 0, leg: 1, start: t, n: 5, gap: 0.06, travel: 0.5, arrived: false }); eng.next = t + 0.28; }
+    if (eng.w && t >= eng.next) { launch(null, eng.w, spec(RE, false, true)); eng.next = t + rr(RE, 0.18, 0.42); }
     // the outlines travel out from the core, grow around the world, and come back when released
     eng.amt += ((eng.w ? 1 : 0) - eng.amt) * (reduce ? 1 : 1 - Math.exp(-dt * 2.6));
     if (eng.w) { eng.at.copy(eng.w.g.position); eng.r = eng.w.g.scale.x; }
@@ -941,16 +971,16 @@ function build3D() {
         const l = arcs[ai++], p = l.geometry.attributes.position;
         for (let i = 0; i < 40; i++) { pathPoint(st, i / 39, pp); p.setXYZ(i, pp.x, pp.y, pp.z); }
         p.needsUpdate = true; l.visible = true;
-        const age = t - st.start, life = st.travel + st.n * st.gap;
-        l.material.opacity = 0.75 * Math.min(1, age * 4, (life - age) * 2);
+        const age = t - st.start;
+        l.material.opacity = (0.4 + 0.45 * st.mag) * Math.min(1, age * 4, (st.dur - age) * 2);
         l.material.color.copy(fc).lerp(st.to.c3, 0.5);
       }
-      for (let j = 0; j < st.n && k < PK; j++) {
-        const u = (t - st.start - j * st.gap) / st.travel;
+      for (let j = 0; j < st.pk.length && k < PK; j++) {
+        const u = (t - st.start - st.pk[j].off) / st.travel;
         if (u < 0 || u > 1) continue;
         pathPoint(st, u, pp); pkPos[k * 3] = pp.x; pkPos[k * 3 + 1] = pp.y; pkPos[k * 3 + 2] = pp.z;
         pkC.copy(fc).lerp(st.to.c3, u); pkCol[k * 3] = pkC.r; pkCol[k * 3 + 1] = pkC.g; pkCol[k * 3 + 2] = pkC.b;
-        pkSize[k] = 0.28 + 0.22 * Math.sin(Math.PI * u); k++;
+        pkSize[k] = st.pk[j].size * (0.6 + 0.4 * Math.sin(Math.PI * u)); k++;
       }
     }
     pkGeo.setDrawRange(0, k); pkPts.visible = k > 0;
@@ -1013,7 +1043,8 @@ function build3D() {
       place(w.label, tmp.set(w.home.x + drift.off.x * PULL, w.home.y + drift.off.y * PULL - 1.75 * ls, w.g.position.z), !inCat);
       // links from the core
       const lp = w.link.geometry.attributes.position; lp.setXYZ(0, core.position.x, core.position.y, ZB); lp.setXYZ(1, w.g.position.x, w.g.position.y, ZB); lp.needsUpdate = true;
-      w.traf += ((streams.some((x) => !x.from && x.to === w) ? 1 : 0) - w.traf) * kf;      // high traffic lights the line
+      let tg = 0; for (const x of streams) if (!x.from && x.to === w) tg = Math.max(tg, 0.45 + 0.55 * x.mag);
+      w.traf += (tg - w.traf) * kf;                                               // traffic lights the line, brighter for bigger transmissions
       w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.2 + 0.6 * w.traf;
       w.link.material.color.copy(goldC).lerp(w.c3, w.traf * 0.8);
       w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)).setZ(ZB); w.pulse.material.opacity = inCat ? 0 : 0.45;
