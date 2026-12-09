@@ -122,7 +122,54 @@ function renderPanel(newCat) {
   if (newCat && !mobileQ.matches) $('back').focus({ preventScroll: true });
 }
 $('back').onclick = () => go(null);
-$('homeLink').onclick = (e) => { e.preventDefault(); go(null); };
+// ---------- the title: tapping it pings the network
+// A charge runs through the letters from both ends to the middle, over the core, then the core broadcasts to every world.
+const homeLink = $('homeLink');
+const letters = [...homeLink.textContent].map((ch) => { const s = document.createElement('span'); s.className = 'ch'; s.textContent = ch; s.setAttribute('aria-hidden', 'true'); return s; });
+homeLink.textContent = ''; letters.forEach((s) => homeLink.append(s)); homeLink.classList.add('split');
+let waving = false;
+function chargeTitle() {
+  if (waving) return; waving = true;
+  const mid = (letters.length - 1) / 2, step = reduce ? 0 : 70;
+  letters.forEach((s, i) => s.animate(reduce
+    ? [{ filter: 'brightness(1)' }, { filter: 'brightness(1.6)' }, { filter: 'brightness(1)' }]
+    : [{ transform: 'none', filter: 'brightness(1)' }, { transform: 'translateY(-.12em) scale(1.07)', filter: 'brightness(1.9)', offset: 0.35 }, { transform: 'none', filter: 'brightness(1)' }],
+    { duration: reduce ? 500 : 650, delay: (mid - Math.abs(i - mid)) * step, easing: 'cubic-bezier(.2,.8,.2,1)' }));
+  setTimeout(() => { waving = false; }, 900);
+}
+homeLink.onclick = (e) => {
+  e.preventDefault();
+  const fromCat = !!route.cat;
+  go(null); chargeTitle();
+  if (world3d && world3d.ping) setTimeout(() => world3d.ping(), fromCat ? 950 : 430);   // the charge reaches the middle, then drops into the core
+};
+
+// ---------- the tagline: one phrase at a time, arriving as a scrambled signal that decodes left to right
+(() => {
+  const tag = document.querySelector('.brand .tagline'); if (!tag) return;
+  const full = tag.textContent.replace(/\s+/g, ' ').trim();
+  const PHRASES = full.split(' · ').map((x) => x.trim()).filter(Boolean);
+  if (reduce || PHRASES.length < 2) return;                          // reduced motion: the static line stays
+  tag.innerHTML = '';
+  const sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = full;
+  const rot = document.createElement('span'); rot.className = 'rot'; rot.setAttribute('aria-hidden', 'true');
+  tag.append(sr, rot);
+  const GLYPHS = '01<>/\\[]{}#*+=~:';
+  let k = 0;
+  function show(text) {
+    let r = 0;
+    const iv = setInterval(() => {
+      if (document.hidden) return;
+      let out = text.slice(0, r).replace(/&/g, '&amp;').replace(/</g, '&lt;'), noise = '';
+      for (let i = r; i < text.length; i++) noise += text[i] === ' ' ? ' ' : GLYPHS[(Math.random() * GLYPHS.length) | 0];
+      rot.innerHTML = out + (noise ? '<i>' + noise.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</i>' : '');
+      if (r >= text.length) { clearInterval(iv); setTimeout(next, 3400); }
+      r += text.length > 12 ? 1 : 0.5;
+    }, 45);
+  }
+  function next() { show(PHRASES[k]); k = (k + 1) % PHRASES.length; }
+  next();
+})();
 
 // ---------- search
 const pal = $('palette'), q = $('q'), results = $('results');
@@ -918,6 +965,7 @@ function build3D() {
       const st = streams[i];
       if (!st.arrived && t - st.start >= st.travel) {
         st.arrived = true;
+        if (st.ping) { st.to.hov = 1.5; if (st.onArrive) st.onArrive(); continue; }   // a ping only makes the world flare
         st.to.openUntil = Math.max(st.to.openUntil, t + st.dur - st.travel + st.hold);
         if (!st.burst) worlds.forEach((w) => { if (w !== st.to && w !== eng.w) w.openUntil = Math.min(w.openUntil, t); });   // one at a time, except alongside an engulf
         if (st.onArrive) st.onArrive();
@@ -1077,5 +1125,14 @@ function build3D() {
   layout();
   if (location.search.includes('debug')) Object.assign(window, { __scene: scene, __renderer: renderer, __THREE: THREE });
   requestAnimationFrame(loop);
-  return { onRoute() { aim(false); calm = false; }, loadComic };
+  // the title's ping: the core pulses and broadcasts one burst to all six worlds at once (own seeded stream, so the roll is undisturbed)
+  const RP = rng(4);
+  function ping() {
+    if (reduce || REVEAL_ALL || (route.cat && route.cat.world)) return;
+    if (streams.filter((x) => x.ping).length > 12) return;            // a burst is still out: don't pile up
+    core.scale.setScalar(core.scale.x * 1.28);                       // the pulse; it settles back on its own
+    worlds.forEach((w) => { const sp = spec(RP, false, true); sp.travel = 0.55 + RP() * 0.15; sp.dur = sp.travel + sp.pk[sp.pk.length - 1].off; launch(null, w, { ...sp, mag: 0.75, ping: true }); });
+    calm = false;
+  }
+  return { onRoute() { aim(false); calm = false; }, loadComic, ping };
 }
