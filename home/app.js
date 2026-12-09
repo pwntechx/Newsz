@@ -680,7 +680,7 @@ function build3D() {
       s.wrap = wrap; s.em = em;
       return { s, wrap, em, i, scl: 0.3 };
     });
-    w.link = line([new THREE.Vector3(), new THREE.Vector3()], GOLD, 0.16); scene.add(w.link);
+    w.link = line([new THREE.Vector3(), new THREE.Vector3()], GOLD, 0.16); w.link.frustumCulled = false; scene.add(w.link);
     w.pulse = glow(GOLD, 0.5, 0.8); scene.add(w.pulse); w.c3 = c; w.openUntil = 0; w.traf = 0;
   });
 
@@ -701,13 +701,14 @@ function build3D() {
 
   // ----- layout and camera
   let vw = 1, vh = 1, mobile = false, ws = 1;
+  const spread = new THREE.Vector2(7, 3.6);
   const camPos = new THREE.Vector3(0, 0, 30), camLook = new THREE.Vector3(), tPos = new THREE.Vector3(), tLook = new THREE.Vector3();
   function layout() {
     vw = innerWidth; vh = innerHeight; mobile = mobileQ.matches;
     renderer.setSize(vw, vh, false); camera.aspect = vw / vh; camera.updateProjectionMatrix();
     const a = vw / vh, portrait = a < 0.9;
     const rx = portrait ? 2.75 : Math.min(7.4, 4.3 * a), ry = portrait ? 4.9 : 3.6;
-    ws = portrait ? 0.66 : 1;
+    ws = portrait ? 0.66 : 1; spread.x = rx; spread.y = ry;
     worlds.forEach((w, i) => { const ang = Math.PI / 2 - i * TAU / worlds.length; w.home.set(Math.cos(ang) * rx, Math.sin(ang) * ry, 0); });
     const fv = portrait ? 0.68 : 0.6;
     homeDist = Math.max((ry + 1.9 * ws) / (TAN * fv), (rx + 1.7 * ws) / (TAN * a * 0.95));
@@ -772,6 +773,23 @@ function build3D() {
   const v3 = new THREE.Vector3(), tmp = new THREE.Vector3(), goldC = col(GOLD);
   let t = 0, lastDraw = 0, calm = false;
   const roll = { w: null, last: null, next: 2.5 };
+  // the core's own roll: it picks top-left, top-right, bottom-right, bottom-left or centre, moves there
+  // pulling the worlds slightly along by their lines, holds, then returns to centre
+  const drift = { off: new THREE.Vector3(), tgt: new THREE.Vector3(), next: 9, away: false };
+  const PULL = 0.16, SPOTS = [[-1, 1], [1, 1], [1, -1], [-1, -1], [0, 0]];
+  function coreRoll(inCat, dt) {
+    if (inCat || reduce) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = Math.max(drift.next, t + 6); }
+    else if (t >= drift.next) {
+      if (drift.away) { drift.tgt.set(0, 0, 0); drift.away = false; drift.next = t + 12 + Math.random() * 8; }
+      else {
+        const [sx, sy] = SPOTS[Math.floor(Math.random() * SPOTS.length)];
+        if (sx) { drift.tgt.set(sx * spread.x * 0.42, sy * spread.y * 0.42, 0); drift.away = true; drift.next = t + 3 + 5; }
+        else drift.next = t + 10 + Math.random() * 6;                       // centre: it stays put this time
+      }
+    }
+    drift.off.lerp(drift.tgt, reduce ? 1 : 1 - Math.exp(-dt * 1.3));
+    core.position.copy(drift.off);
+  }
   const REVEAL_ALL = location.search.includes('revealall');   // review aid: every scene open at once
   function setVis(el, vis) { if (el._vis !== vis) { el._vis = vis; el.style.opacity = vis ? '' : 0; el.style.pointerEvents = vis ? '' : 'none'; } }
   function place(el, pos, show) {
@@ -800,7 +818,7 @@ function build3D() {
     const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u;
     return out.set(A.x * a + ctrl.x * b + B.x * c, A.y * a + ctrl.y * b + B.y * c, A.z * a + ctrl.z * b + B.z * c);
   }
-  function send(from, to, replies = 0) { streams.push({ from, to, replies, start: t, n: 9, gap: 0.11, travel: from ? 1.5 : 1.1, arrived: false }); }
+  function send(from, to, replies = 0, leg = 1) { streams.push({ from, to, replies, leg, start: t, n: 9, gap: 0.11, travel: from ? 1.5 : 1.1, arrived: false }); }
   function transmissions(inCat) {
     if (inCat || REVEAL_ALL) { streams.length = 0; later.length = 0; worlds.forEach((w) => (w.openUntil = 0)); return; }
     for (let i = later.length - 1; i >= 0; i--) if (t >= later[i].at) { later[i].fn(); later.splice(i, 1); }
@@ -810,7 +828,8 @@ function build3D() {
         st.arrived = true;
         st.to.openUntil = t + st.n * st.gap + HOLD;
         if (st.from) st.from.openUntil = Math.min(st.from.openUntil, t);          // the sender closes: one world open at a time
-        if (st.replies > 0) { const a = st.to, b = st.from, r = st.replies - 1; later.push({ at: t + 2.6, fn: () => send(a, b, r) }); }
+        // ping-pong: the first reply always comes; after that each return has a 65% chance to go again (capped at 8 legs)
+        if (st.from && (st.replies > 0 || (st.leg < 8 && Math.random() < 0.65))) { const a = st.to, b = st.from, lg = st.leg + 1; later.push({ at: t + 2.6, fn: () => send(a, b, 0, lg) }); }
       }
       if (t - st.start > st.travel + st.n * st.gap) streams.splice(i, 1);
     }
@@ -859,11 +878,12 @@ function build3D() {
     stars.rotation.y = t * 0.004; dust.rotation.y = t * 0.012; dust.position.y = Math.sin(t * 0.1) * 0.3;
     const inCat = route.cat && route.cat.world ? route.cat : null;
     transmissions(inCat);
+    coreRoll(inCat, dt);
     worlds.forEach((w, wi) => {
       const active = w === inCat;
       w.hov += ((hover === w ? 1 : 0) - w.hov) * kf;
       const eR = w.rev * w.rev * (3 - 2 * w.rev);                              // how far this world's scene is revealed
-      w.g.position.lerp(tmp.copy(w.home).setZ(1.2 * eR), kf);                   // the revealed world steps forward…
+      w.g.position.lerp(tmp.copy(w.home).addScaledVector(drift.off, PULL).setZ(1.2 * eR), kf);   // pulled slightly with the core                   // the revealed world steps forward…
       const gs = active ? 1 : inCat ? 0.001 : ws * (1 + w.hov * 0.12) * (1 + 0.55 * eR); w.g.scale.lerp(tmp.setScalar(gs), kf);   // …and grows; in a category the others step aside
       w.g.visible = w.g.scale.x > 0.01;
       // sphere by default; the illustrated scene when its turn in the roll comes (or on hover)
@@ -896,9 +916,9 @@ function build3D() {
       });
       // map label under the world
       const ls = w.g.scale.x / (1 + 0.55 * eR);                                   // labels stay put while a world grows
-      place(w.label, tmp.set(w.home.x, w.home.y - 1.75 * ls, w.g.position.z), !inCat);
+      place(w.label, tmp.set(w.home.x + drift.off.x * PULL, w.home.y + drift.off.y * PULL - 1.75 * ls, w.g.position.z), !inCat);
       // links from the core
-      const lp = w.link.geometry.attributes.position; lp.setXYZ(1, w.g.position.x, w.g.position.y, w.g.position.z); lp.needsUpdate = true;
+      const lp = w.link.geometry.attributes.position; lp.setXYZ(0, core.position.x, core.position.y, core.position.z); lp.setXYZ(1, w.g.position.x, w.g.position.y, w.g.position.z); lp.needsUpdate = true;
       w.traf += ((streams.some((x) => !x.from && x.to === w) ? 1 : 0) - w.traf) * kf;      // high traffic lights the line
       w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.2 + 0.6 * w.traf;
       w.link.material.color.copy(goldC).lerp(w.c3, w.traf * 0.8);
