@@ -44,8 +44,8 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer;}
 .codex-title{font-family:'Cinzel Decorative',cursive; font-weight:900; letter-spacing:.15em; text-transform:uppercase; line-height:1.2; text-decoration:none; display:inline-block;
   background:linear-gradient(to bottom,#000 0%,var(--gold-deep) 30%,var(--gold-shimmer) 48%,var(--gold-shimmer) 52%,var(--gold-deep) 70%,#000 100%);
   background-size:100% 250%; background-position:center 0%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
-  animation:codexPulse 8s cubic-bezier(.45,.05,.2,.95) infinite; filter:drop-shadow(0 0 15px rgba(191,149,63,.25));}
-@keyframes codexPulse{0%,100%{background-position:center 0%;}50%{background-position:center 100%;}}
+  animation:codexPulse 4s steps(60) infinite alternate; filter:drop-shadow(0 0 15px rgba(191,149,63,.25));}
+@keyframes codexPulse{0%{background-position:center 0%;}100%{background-position:center 100%;}}
 .tagline{font-family:var(--mono); font-size:.6rem; letter-spacing:.22em; color:var(--dim); text-wrap:balance; padding:0 16px;}
 
 /* ---------- cards (unchanged recipe) */
@@ -118,7 +118,7 @@ html.app .hub{display:block;}
 .dock{left:50%; bottom:calc(18px + env(safe-area-inset-bottom)); transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:10px; transition:opacity .45s, transform .45s; width:max-content; max-width:96vw;}
 [data-view="cat"] .dock{opacity:0; transform:translate(-50%,20px); pointer-events:none;}
 .dock .row{display:flex; gap:2px; flex-wrap:wrap; justify-content:center;}
-.dock .cb{display:flex; align-items:center; gap:8px; padding:10px 14px; background:rgba(17,17,17,.72); border:1px solid var(--border); font-family:var(--mono); font-size:.56rem; letter-spacing:.18em; color:var(--soft); transition:border-color .2s, color .2s, background .2s; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);}
+.dock .cb{display:flex; align-items:center; gap:8px; padding:10px 14px; background:rgba(17,17,17,.86); border:1px solid var(--border); font-family:var(--mono); font-size:.56rem; letter-spacing:.18em; color:var(--soft); transition:border-color .2s, color .2s, background .2s;}
 .dock .cb::before{content:''; width:6px; height:6px; transform:rotate(45deg); background:var(--c); box-shadow:0 0 8px var(--c);}
 .dock .cb:hover,.dock .cb.hot{color:var(--text); border-color:var(--c); background:rgba(20,20,20,.9);}
 .dock .cb em{font-style:normal; color:var(--dim);}
@@ -130,8 +130,8 @@ html.app .hub{display:block;}
 .latest a:hover{border-color:var(--bright-gold);}
 
 /* category panel */
-.panel{top:0; right:0; bottom:0; width:min(560px,46vw); display:flex; flex-direction:column; background:linear-gradient(90deg, rgba(9,9,9,.55), rgba(9,9,9,.94) 18%); border-left:1px solid var(--border);
-  transform:translateX(104%); transition:transform .6s cubic-bezier(.2,.8,.2,1); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);}
+.panel{top:0; right:0; bottom:0; width:min(560px,46vw); display:flex; flex-direction:column; background:linear-gradient(90deg, rgba(9,9,9,.7), rgba(9,9,9,.96) 18%); border-left:1px solid var(--border);
+  transform:translateX(104%); transition:transform .6s cubic-bezier(.2,.8,.2,1);}
 [data-view="cat"] .panel{transform:none;}
 .panel .head{padding:calc(22px + env(safe-area-inset-top)) 26px 0 30px;}
 .panel .crumbs{display:flex; align-items:center; gap:12px; font-family:var(--mono); font-size:.55rem; letter-spacing:.2em; color:var(--dim);}
@@ -161,7 +161,7 @@ html.app .hub{display:block;}
 [data-view="cat"] .hint{opacity:1;}
 
 /* search palette */
-.palette{position:fixed; inset:0; z-index:20; display:none; background:rgba(0,0,0,.6); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); padding:12vh 16px 16px;}
+.palette{position:fixed; inset:0; z-index:20; display:none; background:rgba(0,0,0,.78); padding:12vh 16px 16px;}
 .palette.open{display:block;}
 .palette .box{max-width:640px; margin:0 auto; background:#0e0e0e; border:1px solid var(--border-lit); box-shadow:0 30px 80px rgba(0,0,0,.6);}
 .palette input{width:100%; background:none; border:0; border-bottom:1px solid var(--border); padding:18px 20px; color:var(--text); font-family:var(--mono); font-size:.85rem; letter-spacing:.06em; outline:none;}

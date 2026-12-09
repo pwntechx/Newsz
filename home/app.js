@@ -181,6 +181,7 @@ addEventListener('keydown', (e) => {
 let hover = null;
 function setHover(c) {
   if (route.cat) c = null;
+  if (c?.id === 'creative') world3d?.loadComic();      // fetch the comic art only when someone heads that way
   hover = c;
   worlds.forEach((w) => { w.label?.classList.toggle('hot', w === c); w.dockBtn?.classList.toggle('hot', w === c); });
   if (c) hoverIdx = worlds.indexOf(c);
@@ -217,7 +218,19 @@ function build3D() {
   const glowTex = canvasTex(128, 128, (g, w) => { const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.25, 'rgba(255,255,255,.45)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, w, w); });
   const dotTex = canvasTex(64, 64, (g, w) => { const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.45, 'rgba(255,255,255,.9)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, w, w); });
   const col = (c) => new THREE.Color(c);
-  const std = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.5, metalness: 0.25, emissive: c, emissiveIntensity: 0.22, flatShading: true, ...o });
+  // Phong instead of PBR: the same faceted, lit look for a fraction of the per-pixel cost.
+  // Materials are shared by look, so dozens of meshes use a handful of materials.
+  const matCache = new Map();
+  const std = (c, o = {}) => {
+    const key = new THREE.Color(c).getHex() + JSON.stringify(o, (k, v) => (v && v.isColor ? v.getHex() : v));
+    let m = matCache.get(key);
+    if (!m) {
+      const { metal, ...rest } = o;
+      m = new THREE.MeshPhongMaterial({ color: c, emissive: c, emissiveIntensity: 0.22, flatShading: true, shininess: metal ? 90 : 28, specular: metal ? 0x9a9a9a : 0x2a2a2a, ...rest });
+      matCache.set(key, m);
+    }
+    return m;
+  };
   const basic = (c, o = {}) => new THREE.MeshBasicMaterial({ color: c, transparent: true, ...o });
   const additive = (c, op) => basic(c, { opacity: op, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
   const lineMat = (c, op = 0.8) => new THREE.LineBasicMaterial({ color: c, transparent: true, opacity: op });
@@ -243,8 +256,8 @@ function build3D() {
       return { g: G(plate), tick(t) { const a = t * 1.5; sweep.rotation.z = a; blips.forEach((b) => { const d = fract((a + 0.9 - b.userData.a) / TAU) * TAU; const k = Math.max(0.12, 1 - d / 3); b.children[1].material.opacity = k; b.scale.setScalar(0.7 + k * 0.6); }); } };
     },
     entangle(c) {
-      const A = G(new THREE.Mesh(new THREE.SphereGeometry(0.17, 20, 14), std(c, { flatShading: false })), glow(c, 0.9, 0.7));
-      const B = G(new THREE.Mesh(new THREE.SphereGeometry(0.17, 20, 14), std(GOLD, { flatShading: false })), glow(GOLD, 0.9, 0.7));
+      const A = G(new THREE.Mesh(new THREE.SphereGeometry(0.17, 20, 14), std(c, { flatShading: false })), glow(c, 0.8, 0.7));
+      const B = G(new THREE.Mesh(new THREE.SphereGeometry(0.17, 20, 14), std(GOLD, { flatShading: false })), glow(GOLD, 0.8, 0.7));
       const link = dynLine(2, 0xffffff, 0.5);
       const ring = new THREE.Mesh(new THREE.TorusGeometry(0.66, 0.006, 6, 96), basic(c, { opacity: 0.45 })); ring.rotation.x = 1.2;
       const wave = dynLine(90, GOLD, 0.6); wave.position.z = -0.25;
@@ -271,7 +284,7 @@ function build3D() {
     space(c) {
       const base = col(c);
       const bands = canvasTex(256, 128, (g, w, h) => { for (let y = 0; y < h; y += 4) { const k = 0.55 + 0.45 * Math.sin(y * 0.21) * Math.cos(y * 0.057); const cc = base.clone().multiplyScalar(0.45 + 0.55 * k); g.fillStyle = `#${cc.getHexString()}`; g.fillRect(0, y, w, 4); } });
-      const planet = new THREE.Mesh(new THREE.SphereGeometry(0.5, 40, 28), new THREE.MeshStandardMaterial({ map: bands, roughness: 0.85, metalness: 0.05, emissive: c, emissiveIntensity: 0.08 }));
+      const planet = new THREE.Mesh(new THREE.SphereGeometry(0.5, 40, 28), new THREE.MeshPhongMaterial({ map: bands, shininess: 8, specular: 0x111111, emissive: c, emissiveIntensity: 0.08 }));
       const ring = G(new THREE.Mesh(new THREE.RingGeometry(0.7, 0.98, 96), basic(c, { opacity: 0.3, side: THREE.DoubleSide, depthWrite: false })),
         new THREE.Mesh(new THREE.RingGeometry(0.74, 0.755, 96), basic(GOLD, { opacity: 0.7, side: THREE.DoubleSide })));
       ring.rotation.set(-1.25, 0.28, 0);
@@ -292,15 +305,21 @@ function build3D() {
       return { g: w, tick(t) { g.rotation.y = t * 0.6; } };
     },
     lattice(c) {
-      const g = new THREE.Group(), cubes = [], segs = [], geo = new THREE.BoxGeometry(0.13, 0.13, 0.13);
+      const g = new THREE.Group(), cells = [], segs = [];
+      const inst = new THREE.InstancedMesh(new THREE.BoxGeometry(0.13, 0.13, 0.13), std(0xffffff, { emissive: col(c), emissiveIntensity: 0.25 }), 27);
       for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) for (let z = -1; z <= 1; z++) {
-        const m = new THREE.Mesh(geo, std(c)); m.position.set(x * 0.46, y * 0.46, z * 0.46); m.userData.k = x + y + z; g.add(m); cubes.push(m);
-        if (x < 1) segs.push(m.position.clone(), new THREE.Vector3((x + 1) * 0.46, y * 0.46, z * 0.46));
-        if (y < 1) segs.push(m.position.clone(), new THREE.Vector3(x * 0.46, (y + 1) * 0.46, z * 0.46));
-        if (z < 1) segs.push(m.position.clone(), new THREE.Vector3(x * 0.46, y * 0.46, (z + 1) * 0.46));
+        const p = new THREE.Vector3(x * 0.46, y * 0.46, z * 0.46); cells.push({ p, k: x + y + z });
+        if (x < 1) segs.push(p, new THREE.Vector3((x + 1) * 0.46, y * 0.46, z * 0.46));
+        if (y < 1) segs.push(p, new THREE.Vector3(x * 0.46, (y + 1) * 0.46, z * 0.46));
+        if (z < 1) segs.push(p, new THREE.Vector3(x * 0.46, y * 0.46, (z + 1) * 0.46));
       }
-      g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(segs), lineMat(GOLD, 0.3)));
-      return { g: G(g), tick(t) { g.rotation.set(0.5 + t * 0.12, t * 0.25, 0); cubes.forEach((m) => { const k = Math.max(0, Math.sin(t * 2.2 - m.userData.k * 1.1)); m.scale.setScalar(1 + k * 0.8); m.material.emissiveIntensity = 0.2 + k * 0.6; }); } };
+      g.add(inst, new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(segs), lineMat(GOLD, 0.3)));
+      const M = new THREE.Matrix4(), S = new THREE.Vector3(), Q = new THREE.Quaternion(), base = col(c), lit = col(c).lerp(col(0xffffff), 0.6), cc = new THREE.Color();
+      return { g: G(g), tick(t) {
+        g.rotation.set(0.5 + t * 0.12, t * 0.25, 0);
+        cells.forEach((e, i) => { const k = Math.max(0, Math.sin(t * 2.2 - e.k * 1.1)); inst.setMatrixAt(i, M.compose(e.p, Q, S.setScalar(1 + k * 0.8))); inst.setColorAt(i, cc.copy(base).lerp(lit, k)); });
+        inst.instanceMatrix.needsUpdate = true; inst.instanceColor.needsUpdate = true;
+      } };
     },
     pulse(c) {
       const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.42, 1), std(c));
@@ -320,7 +339,7 @@ function build3D() {
       const p = geo.attributes.position;
       for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), edge = Math.max(0, 1 - Math.max(Math.abs(x), Math.abs(z)) / 0.75); p.setY(i, (0.16 * Math.sin(x * 4.2) * Math.cos(z * 3.6) + 0.07 * Math.sin(x * 9 + z * 7) + 0.05) * Math.pow(edge, 0.4)); }
       geo.computeVertexNormals();
-      const land = new THREE.Mesh(geo, std(c, { emissiveIntensity: 0.12, roughness: 0.8 }));
+      const land = new THREE.Mesh(geo, std(c, { emissiveIntensity: 0.12 }));
       const water = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), basic(0x4a9eff, { opacity: 0.32, depthWrite: false })); water.rotation.x = -Math.PI / 2; water.position.y = 0.02;
       const hut = G(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.09, 0.12), std(GOLD)), glow(GOLD, 0.4, 0.6)); hut.position.set(0.18, 0.22, -0.12);
       const g = G(land, water, hut); g.rotation.y = Math.PI / 4;
@@ -328,15 +347,21 @@ function build3D() {
       return { g: w, tick(t) { g.rotation.y = Math.PI / 4 + t * 0.15; water.position.y = 0.02 + Math.sin(t * 0.8) * 0.015; } };
     },
     city(c) {
-      const g = new THREE.Group(), towers = [], geo = new THREE.BoxGeometry(1, 1, 1);
-      const base = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.03, 1.5), std(0x1a1a1a, { emissive: 0x000000 })); g.add(base);
+      const g = new THREE.Group(), towers = [];
+      const base = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.03, 1.5), std(0x1a1a1a, { emissive: col(0x000000) })); g.add(base);
+      const inst = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), std(0xffffff, { emissive: col(c), emissiveIntensity: 0.18 }), 36);
       for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) {
         const d = Math.hypot(i - 2.5, j - 2.5), h = 0.12 + (1 - d / 3.6) * 0.7 * (0.5 + rnd() * 0.5);
-        const m = new THREE.Mesh(geo, std(col(c).multiplyScalar(0.55 + rnd() * 0.45))); m.scale.set(0.17, h, 0.17); m.position.set((i - 2.5) * 0.23, h / 2, (j - 2.5) * 0.23);
-        m.userData = { h, ph: rnd() * TAU }; g.add(m); towers.push(m);
+        inst.setColorAt(towers.length, col(c).multiplyScalar(0.55 + rnd() * 0.45));
+        towers.push({ x: (i - 2.5) * 0.23, z: (j - 2.5) * 0.23, h, ph: rnd() * TAU });
       }
-      g.position.y = -0.3; const w = G(g); w.rotation.x = 0.5;
-      return { g: w, tick(t) { g.rotation.y = t * 0.18; towers.forEach((m) => { const h = m.userData.h * (0.8 + 0.2 * Math.sin(t * 0.7 + m.userData.ph)); m.scale.y = h; m.position.y = h / 2; }); } };
+      g.add(inst); g.position.y = -0.3; const w = G(g); w.rotation.x = 0.5;
+      const M = new THREE.Matrix4(), P = new THREE.Vector3(), S = new THREE.Vector3(), Q = new THREE.Quaternion();
+      return { g: w, tick(t) {
+        g.rotation.y = t * 0.18;
+        towers.forEach((e, i) => { const h = e.h * (0.8 + 0.2 * Math.sin(t * 0.7 + e.ph)); inst.setMatrixAt(i, M.compose(P.set(e.x, h / 2, e.z), Q, S.set(0.17, h, 0.17))); });
+        inst.instanceMatrix.needsUpdate = true;
+      } };
     },
     solids(c) {
       const tet = edges(new THREE.TetrahedronGeometry(0.42), GOLD, 0.9), oct = edges(new THREE.OctahedronGeometry(0.66), c, 0.7), ico = edges(new THREE.IcosahedronGeometry(0.95), GOLD, 0.35);
@@ -353,14 +378,17 @@ function build3D() {
       return { g: G(g), tick(t) { g.rotation.y = t * 0.25; g.rotation.x = Math.sin(t * 0.3) * 0.2; pulses.forEach((s) => s.position.lerpVectors(s.userData.a, s.userData.b, fract(t * 0.5 + s.userData.o))); } };
     },
     ufo(c) {
-      const disc = new THREE.Mesh(new THREE.SphereGeometry(0.66, 40, 14), std(col(0x9aa0a8).lerp(col(c), 0.25), { metalness: 0.7, roughness: 0.3, emissiveIntensity: 0.05, flatShading: false })); disc.scale.y = 0.2;
+      const disc = new THREE.Mesh(new THREE.SphereGeometry(0.66, 40, 14), std(col(0x9aa0a8).lerp(col(c), 0.25), { metal: true, emissiveIntensity: 0.05, flatShading: false })); disc.scale.y = 0.2;
       const dome = new THREE.Mesh(new THREE.SphereGeometry(0.27, 24, 12, 0, TAU, 0, Math.PI / 2), basic(c, { opacity: 0.55 })); dome.position.y = 0.08;
-      const lights = []; for (let i = 0; i < 12; i++) { const a = i / 12 * TAU, m = new THREE.Mesh(new THREE.SphereGeometry(0.03, 6, 4), basic(c)); m.position.set(Math.cos(a) * 0.6, -0.02, Math.sin(a) * 0.6); lights.push(m); }
+      const lg = new THREE.BufferGeometry(), lp = [], lcol = new Float32Array(36);
+      for (let i = 0; i < 12; i++) { const a = i / 12 * TAU; lp.push(Math.cos(a) * 0.6, -0.02, Math.sin(a) * 0.6); }
+      lg.setAttribute('position', new THREE.Float32BufferAttribute(lp, 3)); lg.setAttribute('color', new THREE.BufferAttribute(lcol, 3));
+      const lm = pointsMat(0xffffff, 0.09, 1); lm.vertexColors = true; const lights = new THREE.Points(lg, lm), lc = col(c);
       const beam = new THREE.Mesh(new THREE.ConeGeometry(0.55, 1.15, 40, 1, true), additive(c, 0.13)); beam.position.y = -0.6;
-      const craft = G(disc, dome, ...lights);
+      const craft = G(disc, dome, lights);
       const g = G(beam, craft, glow(c, 1.4, 0.25)); g.position.y = 0.3;
       const w = G(g); w.rotation.x = 0.25;
-      return { g: w, tick(t) { craft.rotation.y = t * 0.6; g.position.y = 0.3 + Math.sin(t * 1.1) * 0.06; lights.forEach((m, i) => (m.material.opacity = 0.3 + 0.7 * Math.max(0, Math.sin(t * 3 - i * 0.52)))); beam.material.opacity = 0.1 + 0.05 * Math.sin(t * 2); } };
+      return { g: w, tick(t) { craft.rotation.y = t * 0.6; g.position.y = 0.3 + Math.sin(t * 1.1) * 0.06; for (let i = 0; i < 12; i++) { const k = 0.25 + 0.75 * Math.max(0, Math.sin(t * 3 - i * 0.52)); lcol[i * 3] = lc.r * k; lcol[i * 3 + 1] = lc.g * k; lcol[i * 3 + 2] = lc.b * k; } lg.attributes.color.needsUpdate = true; beam.material.opacity = 0.1 + 0.05 * Math.sin(t * 2); } };
     },
     vortex(c) {
       const n = 700, pts = dynPoints(n, pointsMat(c, 0.05, 0.85)), u0 = Float32Array.from({ length: n }, () => rnd()), sp = Float32Array.from({ length: n }, () => 0.7 + rnd() * 0.6);
@@ -384,7 +412,7 @@ function build3D() {
       const sea = new THREE.PlaneGeometry(1.8, 1.8, 22, 22); sea.rotateX(-Math.PI / 2);
       const waves = new THREE.Mesh(sea, basic(c, { opacity: 0.35, wireframe: true }));
       const panels = new THREE.Group(), pg = new THREE.BoxGeometry(0.36, 0.02, 0.24);
-      for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { const m = new THREE.Mesh(pg, std(0x18233a, { emissive: c, emissiveIntensity: 0.18, metalness: 0.6 })); m.add(edges(pg, GOLD, 0.6)); m.position.set((i - 1) * 0.44, 0.22, (j - 0.5) * 0.4); m.rotation.x = -0.45; panels.add(m); }
+      for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { const m = new THREE.Mesh(pg, std(0x18233a, { emissive: col(c), emissiveIntensity: 0.18, metal: true })); m.add(edges(pg, GOLD, 0.6)); m.position.set((i - 1) * 0.44, 0.22, (j - 0.5) * 0.4); m.rotation.x = -0.45; panels.add(m); }
       const sunG = glow(GOLD, 1.0, 0.9); sunG.position.set(0.55, 0.85, -0.5);
       const g = G(waves, panels, sunG); g.position.y = -0.15; const w = G(g); w.rotation.x = 0.4;
       return { g: w, tick(t) {
@@ -405,9 +433,10 @@ function build3D() {
       const paper = 0xe9e2cf;
       const lines = canvasTex(128, 176, (g, w, h) => { g.fillStyle = '#ece5d2'; g.fillRect(0, 0, w, h); g.fillStyle = '#b7ad95'; for (let y = 14; y < h - 10; y += 9) g.fillRect(12, y, (w - 24) * (0.6 + 0.4 * Math.abs(Math.sin(y * 1.7))), 2.5); });
       const pageGeo = new THREE.PlaneGeometry(0.6, 0.84); pageGeo.rotateX(-Math.PI / 2);
-      const half = (x) => { const blk = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.06, 0.84), std(paper, { emissive: 0x000000, flatShading: false })); blk.position.set(x, 0, 0); const top = new THREE.Mesh(pageGeo, new THREE.MeshStandardMaterial({ map: lines, roughness: 0.9 })); top.position.y = 0.031; blk.add(top); return blk; };
+      const pageMat = new THREE.MeshLambertMaterial({ map: lines }), flipMat = new THREE.MeshLambertMaterial({ map: lines, side: THREE.DoubleSide });
+      const half = (x) => { const blk = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.06, 0.84), std(paper, { emissive: 0x000000, flatShading: false })); blk.position.set(x, 0, 0); const top = new THREE.Mesh(pageGeo, pageMat); top.position.y = 0.031; blk.add(top); return blk; };
       const cover = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.03, 0.92), std(c)); cover.position.y = -0.045;
-      const flips = [0, 0.5].map(() => { const pg = pageGeo.clone(); pg.translate(0.3, 0, 0); const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ map: lines, side: THREE.DoubleSide, roughness: 0.9 })); const pivot = G(m); pivot.position.y = 0.035; return pivot; });
+      const flips = [0, 0.5].map(() => { const pg = pageGeo.clone(); pg.translate(0.3, 0, 0); const m = new THREE.Mesh(pg, flipMat); const pivot = G(m); pivot.position.y = 0.035; return pivot; });
       const g = G(cover, half(-0.31), half(0.31), ...flips, glow(GOLD, 1.6, 0.18)); const w = G(g); w.rotation.x = 0.95;
       return { g: w, tick(t) { g.rotation.y = Math.sin(t * 0.35) * 0.25; flips.forEach((p, i) => { const f = fract(t * 0.22 + i * 0.5), e = f < 0.6 ? 0.5 - 0.5 * Math.cos(f / 0.6 * Math.PI) : 1; p.rotation.z = e * Math.PI * 0.98; p.visible = f < 0.62; }); } };
     },
@@ -447,14 +476,14 @@ function build3D() {
   const dust = new THREE.Points(dustG, pointsMat(GOLD, 0.06, 0.45)); scene.add(dust);
 
   // ----- the Codex core
-  const coreEm = E.solids(GOLD); const core = G(coreEm.g, glow(GOLD, 7, 0.32)); core.scale.setScalar(1.55); scene.add(core);
+  const coreEm = E.solids(GOLD); const core = G(coreEm.g, glow(GOLD, 4.6, 0.4)); core.scale.setScalar(1.55); scene.add(core);
 
   // ----- worlds
   const picks = [];
   const invisible = new THREE.MeshBasicMaterial({ visible: false });
   worlds.forEach((w) => {
     const c = col(w.color);
-    const orb = G(new THREE.Mesh(new THREE.IcosahedronGeometry(0.82, 1), std(c, { emissiveIntensity: 0.3 })), edges(new THREE.IcosahedronGeometry(1.0, 1), c, 0.35), glow(c, 4.2, 0.32));
+    const orb = G(new THREE.Mesh(new THREE.IcosahedronGeometry(0.82, 1), std(c, { emissiveIntensity: 0.3 })), edges(new THREE.IcosahedronGeometry(1.0, 1), c, 0.35), glow(c, 3.2, 0.38));
     const ring = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.008, 6, 120), basic(c, { opacity: 0.45 })); ring.rotation.x = 1.25; orb.add(ring);
     const group = G(orb); group.userData.world = w; scene.add(group);
     const hit = new THREE.Mesh(new THREE.SphereGeometry(1.8, 12, 8), invisible); hit.userData.world = w; group.add(hit); picks.push(hit);
@@ -475,9 +504,11 @@ function build3D() {
     if (comicLoaded) return; comicLoaded = true;
     const s = cats.find((c) => c.id === 'creative')?.subs.find((x) => x.emblem === 'comic');
     if (!s) return;
-    const loader = new THREE.TextureLoader();
-    ['01', '06', '25'].forEach((p, i) => loader.load(`returntozero/pages/${p}.jpg`, (t) => {
-      t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+    const loader = new THREE.ImageLoader();
+    ['01', '06', '25'].forEach((p, i) => loader.load(`returntozero/pages/${p}.jpg`, (img) => {
+      // the emblem shows a page about 200 px tall, so a 256x512 copy is all the GPU needs (vs 1120x2240 + mipmaps)
+      const cv = document.createElement('canvas'); cv.width = 256; cv.height = 512; cv.getContext('2d').drawImage(img, 0, 0, 256, 512);
+      const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
       const m = s.em.pages[[1, 0, 2][i]]; m.material.map = t; m.material.color.set(0xffffff); m.material.needsUpdate = true;
     }));
   }
@@ -530,14 +561,19 @@ function build3D() {
     }
     return null;
   }
+  let pendingPick = null;
   canvas.addEventListener('pointermove', (e) => {
     mx = (e.clientX / vw - 0.5) * 2; my = -(e.clientY / vh - 0.5) * 2; aim(false);
-    if (e.pointerType !== 'mouse') return;
-    const p = pick(e.clientX, e.clientY);
+    if (e.pointerType === 'mouse') pendingPick = { x: e.clientX, y: e.clientY };
+  });
+  function hoverPick() {
+    if (!pendingPick) return;
+    const p = pick(pendingPick.x, pendingPick.y); pendingPick = null;
     if (!route.cat) { if ((p?.world || null) !== hover) setHover(p?.world || null); }
     hoverSat = p?.sub || null;
-    canvas.style.cursor = p ? 'pointer' : 'default';
-  });
+    const cur = p ? 'pointer' : 'default'; if (canvas.style.cursor !== cur) canvas.style.cursor = cur;
+    if (p?.world?.id === 'creative') loadComic();
+  }
   canvas.addEventListener('pointerleave', () => { if (!route.cat) setHover(null); hoverSat = null; });
   canvas.addEventListener('click', (e) => {
     const p = pick(e.clientX, e.clientY);
@@ -549,15 +585,19 @@ function build3D() {
   // ----- frame loop (30 fps when settled, full rate while flying; stops with the tab)
   const v3 = new THREE.Vector3(), tmp = new THREE.Vector3();
   let t = 0, lastDraw = 0, calm = false;
+  function setVis(el, vis) { if (el._vis !== vis) { el._vis = vis; el.style.opacity = vis ? '' : 0; el.style.pointerEvents = vis ? '' : 'none'; } }
   function place(el, pos, show) {
-    if (!show) { el.style.opacity = 0; el.style.pointerEvents = 'none'; return; }
+    if (!show) { setVis(el, false); return; }
     v3.copy(pos).project(camera);
     const vis = v3.z < 1 && Math.abs(v3.x) < 1.2 && Math.abs(v3.y) < 1.2;
-    el.style.transform = `translate(${((v3.x + 1) / 2 * vw).toFixed(1)}px, ${((1 - v3.y) / 2 * vh).toFixed(1)}px) translate(-50%, 0)`;
-    el.style.opacity = vis ? '' : 0; el.style.pointerEvents = vis ? '' : 'none';
+    setVis(el, vis);
+    if (!vis) return;
+    const x = Math.round((v3.x + 1) / 2 * vw * 2) / 2, y = Math.round((1 - v3.y) / 2 * vh * 2) / 2;
+    if (el._x !== x || el._y !== y) { el._x = x; el._y = y; el.style.transform = `translate(${x}px, ${y}px) translate(-50%, 0)`; }
   }
   function step(dt) {
     if (!reduce) t += dt;
+    hoverPick();
     const k = reduce ? 1 : 1 - Math.exp(-dt * 3.2), kf = reduce ? 1 : 1 - Math.exp(-dt * 7);
     camPos.lerp(tPos, k); camLook.lerp(tLook, k);
     camera.position.copy(camPos); camera.lookAt(camLook);
@@ -576,8 +616,8 @@ function build3D() {
       w.g.visible = w.g.scale.x > 0.01;
       w.orb.rotation.y = t * 0.12 + wi; w.ring.rotation.z = t * 0.2;
       const os = active ? 0.001 : 1; w.orb.scale.lerp(tmp.setScalar(os), kf); w.orb.visible = w.orb.scale.x > 0.02;
-      w.orb.children[2].material.opacity = 0.25 + w.hov * 0.3;
-      const n = w.sats.length, others = w.sats.filter((x) => x.s !== route.sub);
+      w.orb.children[2].material.opacity = 0.32 + w.hov * 0.3;
+      const n = w.sats.length, others = active ? w.sats.filter((x) => x.s !== route.sub) : null;
       w.sats.forEach((st) => {
         let target, sc;
         if (!active) { const a = t * 0.3 + st.i * TAU / n + wi; target = tmp.set(Math.cos(a) * 1.75, Math.sin(a) * 0.55, Math.sin(a) * 1.1); sc = 0.3 + w.hov * 0.05; }
@@ -590,22 +630,24 @@ function build3D() {
         const visible = w.g.scale.x * st.scl > 0.05 && (active || calm || !inCat);
         if (visible) st.em.tick(t + st.i * 3.1);
         // subject labels: only inside the open world
-        if (active) { st.wrap.getWorldPosition(v3); v3.y -= st.scl * (st.s === route.sub ? 1.15 : 1.05); place(st.s.label, v3.clone(), true); st.s.label.classList.toggle('act', st.s === route.sub); }
+        if (active) { st.wrap.getWorldPosition(v3); v3.y -= st.scl * (st.s === route.sub ? 1.15 : 1.05); place(st.s.label, v3, true); st.s.label.classList.toggle('act', st.s === route.sub); }
         else place(st.s.label, null, false);
       });
       // map label under the world
-      place(w.label, tmp.copy(w.g.position).add(v3.set(0, -1.75 * w.g.scale.x, 0)).clone(), !inCat);
+      place(w.label, tmp.set(w.g.position.x, w.g.position.y - 1.75 * w.g.scale.x, w.g.position.z), !inCat);
       // links from the core
       const lp = w.link.geometry.attributes.position; lp.setXYZ(1, w.g.position.x, w.g.position.y, w.g.position.z); lp.needsUpdate = true;
       w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.25;
       w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)); w.pulse.material.opacity = inCat ? 0 : 0.7;
     });
-    satLayer.classList.toggle('on', !!inCat);
+    if (satLayer._on !== !!inCat) { satLayer._on = !!inCat; satLayer.classList.toggle('on', !!inCat); }
   }
   // adaptive resolution: a slow average lowers the internal resolution, a fast one raises it again
-  let avg = 33, judged = 0;
+  let avg = 33, judged = 0, background = !document.hasFocus();
+  addEventListener('blur', () => (background = true));
+  addEventListener('focus', () => (background = false));
   function adapt(gap, now) {
-    if (gap > 400) return;                                   // tab switches and stalls say nothing about the GPU
+    if (gap > 400 || background) return;                     // stalls and background throttling say nothing about the GPU
     avg += (gap - avg) * 0.05;
     if (now - judged < 1500) return;
     if (avg > 50 && scale > 0.5) { scale = Math.max(0.5, scale - 0.15); renderer.setPixelRatio(scale); renderer.setSize(vw, vh, false); judged = now; }
@@ -614,17 +656,19 @@ function build3D() {
   function loop(now) {
     requestAnimationFrame(loop);
     const gap = now - lastDraw;
-    if (calm && gap < (reduce ? 250 : 31)) return;
+    if (pal.classList.contains('open')) return;                          // the search box covers the scene
+    if (calm && gap < (reduce ? 250 : background ? 100 : 31)) return;   // 30 fps settled, 10 fps when another window has focus
     if (lastDraw) adapt(gap, now);
     lastDraw = now;
+    const t0 = performance.now();
     step(Math.min(0.1, gap / 1000));
+    const t1 = performance.now();
     renderer.render(scene, camera);
+    if (window.__scene) { const P = window.__perf || (window.__perf = { step: 0, render: 0, n: 0 }); P.step += t1 - t0; P.render += performance.now() - t1; P.n++; P.calls = renderer.info.render.calls; P.mem = renderer.info.memory; }
     if (window.__scene) { window.__frames = (window.__frames || 0) + 1; window.__q = { scale, avg: Math.round(avg), soft }; }
   }
   layout();
   if (location.search.includes('debug')) Object.assign(window, { __scene: scene, __renderer: renderer, __THREE: THREE });
   requestAnimationFrame(loop);
-  // warm the comic art after the page has settled, so the manhwa emblem is ready
-  setTimeout(() => { if (!document.hidden) loadComic(); }, 6000);
   return { onRoute() { aim(false); calm = false; }, loadComic };
 }
