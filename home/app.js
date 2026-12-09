@@ -681,7 +681,7 @@ function build3D() {
       return { s, wrap, em, i, scl: 0.3 };
     });
     w.link = line([new THREE.Vector3(), new THREE.Vector3()], GOLD, 0.16); scene.add(w.link);
-    w.pulse = glow(GOLD, 0.5, 0.8); scene.add(w.pulse);
+    w.pulse = glow(GOLD, 0.5, 0.8); scene.add(w.pulse); w.c3 = c; w.openUntil = 0; w.traf = 0;
   });
 
   // ----- comic pages: real art from Return to Zero, loaded only when someone heads there
@@ -769,7 +769,7 @@ function build3D() {
   mobileQ.addEventListener?.('change', layout);
 
   // ----- frame loop (30 fps when settled, full rate while flying; stops with the tab)
-  const v3 = new THREE.Vector3(), tmp = new THREE.Vector3();
+  const v3 = new THREE.Vector3(), tmp = new THREE.Vector3(), goldC = col(GOLD);
   let t = 0, lastDraw = 0, calm = false;
   const roll = { w: null, last: null, next: 2.5 };
   const REVEAL_ALL = location.search.includes('revealall');   // review aid: every scene open at once
@@ -783,6 +783,68 @@ function build3D() {
     const x = Math.round((v3.x + 1) / 2 * vw * 2) / 2, y = Math.round((1 - v3.y) / 2 * vh * 2) / 2;
     if (el._x !== x || el._y !== y) { el._x = x; el._y = y; el.style.transform = `translate(${x}px, ${y}px) translate(-50%, 0)`; }
   }
+  // ----- transmissions: the timed roll picks where traffic goes, and a world opens only when it arrives.
+  // Most rolls send from the core; some send world to world along an arc, and the receiver replies (ping-pong).
+  const PK = 36, packets = [];
+  for (let i = 0; i < PK; i++) { const sp = glow(GOLD, 0.45, 0.95); sp.visible = false; scene.add(sp); packets.push(sp); }
+  const arcs = [0, 1].map(() => { const l = dynLine(40, GOLD, 0); l.frustumCulled = false; l.visible = false; scene.add(l); return l; });
+  const streams = [], later = [];
+  const HOLD = 5, ctrl = new THREE.Vector3(), pp = new THREE.Vector3();
+  function pathPoint(st, u, out) {
+    const A = st.from ? st.from.g.position : core.position, B = st.to.g.position;
+    if (!st.from) return out.lerpVectors(A, B, u);
+    ctrl.addVectors(A, B).multiplyScalar(0.5);
+    const len = ctrl.length();
+    if (len > 0.5) ctrl.multiplyScalar(1 + 2.6 / len); else ctrl.set(A.y - B.y, B.x - A.x, 0).normalize().multiplyScalar(3);
+    ctrl.z += 1.5;
+    const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u;
+    return out.set(A.x * a + ctrl.x * b + B.x * c, A.y * a + ctrl.y * b + B.y * c, A.z * a + ctrl.z * b + B.z * c);
+  }
+  function send(from, to, replies = 0) { streams.push({ from, to, replies, start: t, n: 9, gap: 0.11, travel: from ? 1.5 : 1.1, arrived: false }); }
+  function transmissions(inCat) {
+    if (inCat || REVEAL_ALL) { streams.length = 0; later.length = 0; worlds.forEach((w) => (w.openUntil = 0)); return; }
+    for (let i = later.length - 1; i >= 0; i--) if (t >= later[i].at) { later[i].fn(); later.splice(i, 1); }
+    for (let i = streams.length - 1; i >= 0; i--) {
+      const st = streams[i];
+      if (!st.arrived && t - st.start >= st.travel) {
+        st.arrived = true;
+        st.to.openUntil = t + st.n * st.gap + HOLD;
+        if (st.from) st.from.openUntil = Math.min(st.from.openUntil, t);          // the sender closes: one world open at a time
+        if (st.replies > 0) { const a = st.to, b = st.from, r = st.replies - 1; later.push({ at: t + 2.6, fn: () => send(a, b, r) }); }
+      }
+      if (t - st.start > st.travel + st.n * st.gap) streams.splice(i, 1);
+    }
+    // the timed roll: when everything is quiet and the timer is up, it picks the next transmission
+    const busy = streams.length || later.length || worlds.some((w) => w.openUntil > t);
+    if (busy) roll.next = Math.max(roll.next, t + 2.4);
+    else if (t >= roll.next && !reduce) {
+      if (Math.random() < 0.35) { const a = worlds[Math.floor(Math.random() * worlds.length)]; let b; do b = worlds[Math.floor(Math.random() * worlds.length)]; while (b === a); send(a, b, 1); roll.last = a; }
+      else { const pool = worlds.filter((x) => x !== roll.last); roll.last = pool[Math.floor(Math.random() * pool.length)]; send(null, roll.last); }
+    }
+  }
+  function drawTraffic() {
+    let k = 0, ai = 0;
+    for (const st of streams) {
+      const fc = st.from ? st.from.c3 : goldC;
+      if (st.from && ai < arcs.length) {
+        const l = arcs[ai++], p = l.geometry.attributes.position;
+        for (let i = 0; i < 40; i++) { pathPoint(st, i / 39, pp); p.setXYZ(i, pp.x, pp.y, pp.z); }
+        p.needsUpdate = true; l.visible = true;
+        const age = t - st.start, life = st.travel + st.n * st.gap;
+        l.material.opacity = 0.75 * Math.min(1, age * 4, (life - age) * 2);
+        l.material.color.copy(fc).lerp(st.to.c3, 0.5);
+      }
+      for (let j = 0; j < st.n && k < PK; j++) {
+        const u = (t - st.start - j * st.gap) / st.travel;
+        if (u < 0 || u > 1) continue;
+        const sp = packets[k++]; sp.visible = true; pathPoint(st, u, sp.position);
+        sp.material.color.copy(fc).lerp(st.to.c3, u); sp.scale.setScalar(0.28 + 0.22 * Math.sin(Math.PI * u));
+      }
+    }
+    for (; k < PK; k++) packets[k].visible = false;
+    for (; ai < arcs.length; ai++) arcs[ai].visible = false;
+  }
+
   function step(dt) {
     if (!reduce) t += dt;
     hoverPick();
@@ -796,10 +858,7 @@ function build3D() {
     core.scale.lerp(tmp.setScalar(inWorld ? 0.001 : 1.55), reduce ? 1 : 1 - Math.exp(-dt * 7)); core.visible = core.scale.x > 0.02;
     stars.rotation.y = t * 0.004; dust.rotation.y = t * 0.012; dust.position.y = Math.sin(t * 0.1) * 0.3;
     const inCat = route.cat && route.cat.world ? route.cat : null;
-    if (!inCat && !reduce && t >= roll.next) {
-      if (roll.w) { roll.last = roll.w; roll.w = null; roll.next = t + 2.4; }
-      else { const pool = worlds.filter((x) => x !== roll.last); roll.w = pool[Math.floor(Math.random() * pool.length)]; roll.next = t + 6; }
-    }
+    transmissions(inCat);
     worlds.forEach((w, wi) => {
       const active = w === inCat;
       w.hov += ((hover === w ? 1 : 0) - w.hov) * kf;
@@ -809,7 +868,7 @@ function build3D() {
       w.g.visible = w.g.scale.x > 0.01;
       // sphere by default; the illustrated scene when its turn in the roll comes (or on hover)
       w.sphere.rotation.y = t * 0.12 + wi;
-      const want = inCat ? 0 : REVEAL_ALL ? 1 : hover ? (hover === w ? 1 : 0) : (roll.w === w ? 1 : 0);
+      const want = inCat ? 0 : REVEAL_ALL ? 1 : (w.openUntil > t ? 1 : 0);      // open only while a transmission holds it
       w.rev += (want - w.rev) * (reduce ? 1 : 1 - Math.exp(-dt * 4.5));
       const e = w.rev * w.rev * (3 - 2 * w.rev), pop = e + Math.sin(e * Math.PI) * 0.08;
       w.sphere.scale.setScalar(Math.max(0.001, 1 - e)); w.sphere.visible = e < 0.98;
@@ -836,12 +895,16 @@ function build3D() {
         else place(st.s.label, null, false);
       });
       // map label under the world
-      place(w.label, tmp.set(w.g.position.x, w.g.position.y - 1.75 * w.g.scale.x, w.g.position.z), !inCat);
+      const ls = w.g.scale.x / (1 + 0.55 * eR);                                   // labels stay put while a world grows
+      place(w.label, tmp.set(w.home.x, w.home.y - 1.75 * ls, w.g.position.z), !inCat);
       // links from the core
       const lp = w.link.geometry.attributes.position; lp.setXYZ(1, w.g.position.x, w.g.position.y, w.g.position.z); lp.needsUpdate = true;
-      w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.25;
-      w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)); w.pulse.material.opacity = inCat ? 0 : 0.7;
+      w.traf += ((streams.some((x) => !x.from && x.to === w) ? 1 : 0) - w.traf) * kf;      // high traffic lights the line
+      w.link.material.opacity = inCat ? 0.05 : 0.14 + w.hov * 0.2 + 0.6 * w.traf;
+      w.link.material.color.copy(goldC).lerp(w.c3, w.traf * 0.8);
+      w.pulse.position.lerpVectors(core.position, w.g.position, fract(t * 0.18 + wi / worlds.length)); w.pulse.material.opacity = inCat ? 0 : 0.45;
     });
+    drawTraffic();
     if (satLayer._on !== !!inCat) { satLayer._on = !!inCat; satLayer.classList.toggle('on', !!inCat); }
   }
   // adaptive resolution: a slow average lowers the internal resolution, a fast one raises it again
