@@ -494,7 +494,7 @@ footer {
 </footer>
 
 <script>
-const CORS = 'https://corsproxy.io/?';
+const FEED_BASE = 'https://raw.githubusercontent.com/pwntechx/Newsz/feeds/';   // refreshed every 30 min by .github/workflows/feeds.yml
 
 
 
@@ -564,7 +564,7 @@ function timeAgo(dateStr) {
 async function fetchChannel(channel) {
   try {
     const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channel.id}`;
-    const res = await fetch(CORS + encodeURIComponent(url), { signal: AbortSignal.timeout(8000) });
+    const res = await fetch(FEED_BASE + url.replace(/[^a-z0-9]+/gi, '_') + '.xml', { signal: AbortSignal.timeout(8000) });
     const text = await res.text();
     const parser = new DOMParser();
     const xml = parser.parseFromString(text, 'text/xml');

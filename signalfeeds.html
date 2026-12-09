@@ -512,10 +512,10 @@ footer {
 
 <script>
 const COUNT = 12;
-const CORS_PROXY = 'https://corsproxy.io/?';
+const FEED_BASE = 'https://raw.githubusercontent.com/pwntechx/Newsz/feeds/';   // refreshed every 30 min by .github/workflows/feeds.yml
 
 async function fetchRSS(url) {
-  const res = await fetch(CORS_PROXY + encodeURIComponent(url), {
+  const res = await fetch(FEED_BASE + url.replace(/[^a-z0-9]+/gi, '_') + '.xml', {
     signal: AbortSignal.timeout(8000)
   });
   const text = await res.text();
