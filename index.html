@@ -48,7 +48,7 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer;}
 @keyframes codexPulse{0%{background-position:center 0%;}100%{background-position:center 100%;}}
 .tagline{font-family:var(--mono); font-size:.6rem; letter-spacing:.22em; color:var(--dim); text-wrap:balance; padding:0 16px;}
 /* the title split into letters for the tap charge: each letter carries the same gold recipe */
-.codex-title.split{background:none; animation:none; -webkit-text-fill-color:initial;}
+.codex-title.split{background:none; animation:none; -webkit-text-fill-color:initial; white-space:nowrap;}   /* the letters are separate boxes: never let a line break fall between them */
 .codex-title.split .ch{display:inline-block; background:linear-gradient(to bottom,#000 0%,var(--gold-deep) 30%,var(--gold-shimmer) 48%,var(--gold-shimmer) 52%,var(--gold-deep) 70%,#000 100%);
   background-size:100% 250%; background-position:center 0%; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; animation:codexPulse 4s steps(60) infinite alternate;}
 .brand .tagline .rot{display:inline-block; min-height:1.3em; white-space:pre;}
