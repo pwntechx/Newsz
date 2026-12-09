@@ -476,6 +476,54 @@ function build3D() {
     g.position.y = -0.46; return g;
   }
   function screenTex(c, draw) { return canvasTex(256, 160, (g, w, h) => { g.fillStyle = '#0a0f08'; g.fillRect(0, 0, w, h); g.strokeStyle = c; g.fillStyle = c; draw(g, w, h); }); }
+  // Bake a scene's still parts into one toon fill and one outline (2 draws instead of dozens).
+  // What moves or changes colour is found by running the scene's own tick at several times, and is left alone.
+  function bakeStatic(root, d) {
+    const snap = new Map(), moved = new Set();
+    const key = (o) => (o.material && o.material.color ? o.material.color.getHex() + ':' + o.material.opacity : '') + (o.visible ? 'v' : 'h');
+    root.updateMatrixWorld(true);
+    root.traverse((o) => snap.set(o, [o.matrixWorld.clone(), key(o)]));
+    for (const tt of [0.37, 1.9, 3.3, 6.1, 11.7, 17.3]) {
+      d.tick(tt); root.updateMatrixWorld(true);
+      root.traverse((o) => { const s0 = snap.get(o); if (!s0 || !s0[0].equals(o.matrixWorld) || s0[1] !== key(o)) moved.add(o); });
+    }
+    const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), rel = new THREE.Matrix4();
+    const shown = (o) => { for (let a = o; a; a = a.parent) { if (!a.visible) return false; if (a === root) return true; } return true; };
+    const fillOk = (o) => o.isMesh && !o.isInstancedMesh && o.material && o.material.isMeshToonMaterial && !o.material.map && !o.material.transparent;
+    const lineOk = (o) => o.isLineSegments && o.material && o.material.isLineBasicMaterial && !o.material.vertexColors;
+    const fills = [], lines = [];
+    root.traverse((o) => {
+      if (moved.has(o) || !shown(o)) return;
+      if (lineOk(o)) lines.push(o);
+      else if (fillOk(o)) { let ok = true; o.traverse((c) => { if (c !== o && (!lineOk(c) || moved.has(c))) ok = false; }); if (ok) fills.push(o); }
+    });
+    if (fills.length + lines.length < 4) return;
+    const P = [], N = [], C = [], LP = [], LC = [];
+    for (const o of fills) {
+      const g = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
+      g.applyMatrix4(rel.multiplyMatrices(inv, o.matrixWorld));
+      const p = g.attributes.position, n = g.attributes.normal, c = o.material.color;
+      for (let i = 0; i < p.count; i++) { P.push(p.getX(i), p.getY(i), p.getZ(i)); N.push(n.getX(i), n.getY(i), n.getZ(i)); C.push(c.r, c.g, c.b); }
+    }
+    for (const o of lines) {
+      const g = o.geometry.clone(); g.applyMatrix4(rel.multiplyMatrices(inv, o.matrixWorld));
+      const p = g.attributes.position, c = o.material.color, a = o.material.opacity;
+      for (let i = 0; i < p.count; i++) { LP.push(p.getX(i), p.getY(i), p.getZ(i)); LC.push(c.r, c.g, c.b, a); }
+    }
+    // remove the originals (outline children of baked fills go with them)
+    for (const o of lines) o.parent && o.parent.remove(o);
+    for (const o of fills) o.parent && o.parent.remove(o);
+    if (P.length) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3));
+      root.add(new THREE.Mesh(g, new THREE.MeshToonMaterial({ color: 0xffffff, vertexColors: true, gradientMap: toonRamp })));
+    }
+    if (LP.length) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(LP, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(LC, 4));
+      root.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true })));
+    }
+  }
   const DIORAMA = {
     science(c) {
       const g = new THREE.Group();
@@ -666,6 +714,7 @@ function build3D() {
     const ring = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.008, 6, 120), basic(c, { opacity: 0.45 })); ring.rotation.x = 1.25; sphere.add(ring);
     const d = DIORAMA[w.id](w.color);
     const stage = G(d.g, platform(w.color));
+    bakeStatic(stage, d);
     const frame = G(new THREE.Mesh(new THREE.CircleGeometry(1.08, 72), basic(0x0c0c11, { opacity: 0.92, depthWrite: false })),
                     new THREE.Mesh(new THREE.RingGeometry(1.08, 1.115, 96), basic(c, { opacity: 0.95 })),
                     new THREE.Mesh(new THREE.RingGeometry(1.16, 1.168, 96), basic(c, { opacity: 0.35 })));
@@ -807,8 +856,14 @@ function build3D() {
   }
   // ----- transmissions: the timed roll picks where traffic goes, and a world opens only when it arrives.
   // Most rolls send from the core; some send world to world along an arc, and the receiver replies (ping-pong).
-  const PK = 36, packets = [];
-  for (let i = 0; i < PK; i++) { const sp = glow(GOLD, 0.45, 0.95); sp.renderOrder = -2; sp.visible = false; scene.add(sp); packets.push(sp); }
+  const PK = 36;
+  const pkPos = new Float32Array(PK * 3), pkCol = new Float32Array(PK * 3), pkSize = new Float32Array(PK);
+  const pkGeo = new THREE.BufferGeometry();
+  pkGeo.setAttribute('position', new THREE.BufferAttribute(pkPos, 3)); pkGeo.setAttribute('color', new THREE.BufferAttribute(pkCol, 3)); pkGeo.setAttribute('psize', new THREE.BufferAttribute(pkSize, 1));
+  const pkMat = new THREE.PointsMaterial({ size: 1 / TAN, map: glowTex, vertexColors: true, transparent: true, opacity: 0.95, blending: THREE.AdditiveBlending, depthWrite: false });
+  pkMat.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace('uniform float size;', 'uniform float size;\nattribute float psize;').replace('gl_PointSize = size;', 'gl_PointSize = size * psize;'); };
+  const pkPts = new THREE.Points(pkGeo, pkMat); pkPts.frustumCulled = false; pkPts.renderOrder = -2; pkGeo.setDrawRange(0, 0); scene.add(pkPts);
+  const pkC = new THREE.Color();
   const arcs = [0, 1].map(() => { const l = dynLine(40, GOLD, 0); l.frustumCulled = false; l.renderOrder = -2; l.visible = false; scene.add(l); return l; });
   const streams = [], later = [];
   const HOLD = 5, ctrl = new THREE.Vector3(), pp = new THREE.Vector3();
@@ -893,11 +948,13 @@ function build3D() {
       for (let j = 0; j < st.n && k < PK; j++) {
         const u = (t - st.start - j * st.gap) / st.travel;
         if (u < 0 || u > 1) continue;
-        const sp = packets[k++]; sp.visible = true; pathPoint(st, u, sp.position);
-        sp.material.color.copy(fc).lerp(st.to.c3, u); sp.scale.setScalar(0.28 + 0.22 * Math.sin(Math.PI * u));
+        pathPoint(st, u, pp); pkPos[k * 3] = pp.x; pkPos[k * 3 + 1] = pp.y; pkPos[k * 3 + 2] = pp.z;
+        pkC.copy(fc).lerp(st.to.c3, u); pkCol[k * 3] = pkC.r; pkCol[k * 3 + 1] = pkC.g; pkCol[k * 3 + 2] = pkC.b;
+        pkSize[k] = 0.28 + 0.22 * Math.sin(Math.PI * u); k++;
       }
     }
-    for (; k < PK; k++) packets[k].visible = false;
+    pkGeo.setDrawRange(0, k); pkPts.visible = k > 0;
+    if (k) { pkGeo.attributes.position.needsUpdate = pkGeo.attributes.color.needsUpdate = pkGeo.attributes.psize.needsUpdate = true; }
     for (; ai < arcs.length; ai++) arcs[ai].visible = false;
   }
 
