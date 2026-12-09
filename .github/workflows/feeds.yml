@@ -1,0 +1,33 @@
+# Refresh the feeds shown by signalfeeds.html and youtube_feed.html.
+# The pages read the saved XML from the `feeds` branch via raw.githubusercontent.com,
+# so no CORS proxy is needed. The feed lists live in the pages themselves.
+name: Refresh feeds
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [signalfeeds.html, youtube_feed.html, .github/scripts/fetch_feeds.py]
+permissions:
+  contents: write
+concurrency: feeds
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start from the last good copies
+        run: |
+          mkdir out
+          if git fetch -q --depth=1 origin feeds; then git archive FETCH_HEAD | tar -x -C out; fi
+      - name: Fetch
+        run: python3 .github/scripts/fetch_feeds.py out
+      - name: Publish to the feeds branch (one commit, no history)
+        run: |
+          cd out
+          git init -q -b feeds
+          git add -A
+          git -c user.name='github-actions[bot]' -c user.email='41898299+github-actions[bot]@users.noreply.github.com' commit -q -m "Feeds $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds
