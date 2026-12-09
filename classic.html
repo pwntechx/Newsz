@@ -1,0 +1,858 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PWNTECHX — Solution Repository</title>
+<meta name="description" content="PWNTECHX — a solution repository built across AI nodes. Live intelligence, longevity, survival, philosophy, science, and creative transmissions. E=1.">
+<meta name="keywords" content="longevity, anti-aging, emergency preparedness, AI framework, forensic research, OSINT, Aurelius Codex, science, addiction, water management">
+<meta name="author" content="PWNTECHX">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="PWNTECHX — Solution Repository">
+<meta property="og:description" content="Solutions built across AI nodes. Science, longevity, survival, philosophy, forensic research. E=1.">
+<meta property="og:url" content="https://pwntechx.github.io/Newsz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PWNTECHX">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PWNTECHX — Solution Repository">
+<meta name="twitter:description" content="Solutions built across AI nodes. Science, longevity, survival, philosophy, forensic research. E=1.">
+<link rel="canonical" href="https://pwntechx.github.io/Newsz/">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&family=Cinzel+Decorative:wght@700;900&display=swap" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&family=Cinzel+Decorative:wght@700;900&display=swap');
+
+:root {
+  --void:       #090909;
+  --surface:    #111111;
+  --border:     #1e1e1e;
+  --border-lit: #2a2a2a;
+  --text:       #e8e8e4;
+  --dim:        #606058;
+  --ghost:      #2e2e2c;
+
+  --live:       #c8f060;
+  --survival:   #ff8c40;
+  --nodes:      #a855f7;
+  --science:    #22d3a4;
+  --society:    #4a9eff;
+  --creative:   #f59e0b;
+  
+  /* Codex Resonance Gold Coordinates */
+  --gold-deep:    #bf953f;
+  --gold-shimmer: #fcf6ba;
+  --bright-gold:  #e8b84b;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--void);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Ambient Static Grain Overlay — Codex Texture */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1000;
+}
+
+/* HEADER — PWNTECHX Codex Resonance Title */
+header {
+  padding: 56px 32px 0;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* The Cinzel Decorative Animated Gradient Title */
+.codex-title {
+  font-family: 'Cinzel Decorative', cursive;
+  font-weight: 900;
+  font-size: clamp(2.8rem, 10vw, 5.5rem);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0;
+  line-height: 1.2;
+  
+  /* Vertical Gold Gradient — Absolute Black to Gold to Absolute Black */
+  background: linear-gradient(
+    to bottom, 
+    #000000 0%, 
+    var(--gold-deep) 30%, 
+    var(--gold-shimmer) 48%, 
+    var(--gold-shimmer) 52%,
+    var(--gold-deep) 70%, 
+    #000000 100%
+  );
+  background-size: 100% 250%;
+  background-position: center 0%;
+  
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* Kinetic Pulsing through the Static Block */
+  animation: codexPulse 8s cubic-bezier(0.45, 0.05, 0.2, 0.95) infinite;
+  
+  /* Subtle sharp glow to stabilize the frequency */
+  filter: drop-shadow(0 0 15px rgba(191, 149, 63, 0.25));
+}
+
+@keyframes codexPulse {
+  0%, 100% {
+    background-position: center 0%;
+  }
+  50% {
+    background-position: center 100%;
+  }
+}
+
+/* Optional subtle shimmer on hover — the glass box respects the user */
+.codex-title:hover {
+  filter: drop-shadow(0 0 22px rgba(252, 246, 186, 0.3));
+  transition: filter 0.4s ease;
+}
+
+.tagline {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.22em;
+  color: var(--dim);
+  margin-top: 18px;
+}
+
+.rule {
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-deep), transparent);
+  margin: 28px auto;
+}
+
+/* MAIN */
+main {
+  flex: 1;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 8px 24px 72px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* CATEGORY HEADER */
+.cat-section { margin-bottom: 10px; }
+
+.cat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 22px 0 10px;
+}
+
+.cat-diamond { font-size: 0.7rem; }
+
+.cat-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5rem;
+  letter-spacing: 0.28em;
+  white-space: nowrap;
+}
+
+.cat-line {
+  flex: 1;
+  height: 1px;
+  opacity: 0.2;
+}
+
+/* CARD GRID — 2 columns where possible */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2px;
+}
+
+/* CARDS */
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 18px 44px 16px 18px;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  transition: background 0.2s, border-color 0.2s;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.25s ease;
+}
+
+.card:hover { background: #141414; border-color: var(--border-lit); }
+.card:hover::before { transform: scaleY(1); }
+.card:hover .card-arrow { transform: translateY(-50%) translateX(3px); }
+
+/* card spans full width when alone in row */
+.card.full { grid-column: 1 / -1; }
+
+.card-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.48rem;
+  letter-spacing: 0.2em;
+  margin-bottom: 6px;
+  display: block;
+  text-transform: uppercase;
+}
+
+.card-title {
+  font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 5px;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.card-desc {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.56rem;
+  color: var(--dim);
+  line-height: 1.65;
+  letter-spacing: 0.03em;
+}
+
+.card-arrow {
+  position: absolute;
+  top: 50%; right: 14px;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: var(--ghost);
+  transition: color 0.2s, transform 0.2s;
+}
+
+/* COLOR ASSIGNMENT */
+.c-live::before       { background: var(--live); }
+.c-live .card-tag     { color: var(--live); }
+.c-live .card-arrow   { color: var(--live); }
+
+.c-survival::before     { background: var(--survival); }
+.c-survival .card-tag   { color: var(--survival); }
+.c-survival .card-arrow { color: var(--survival); }
+
+.c-nodes::before      { background: var(--nodes); }
+.c-nodes .card-tag    { color: var(--nodes); }
+.c-nodes .card-arrow  { color: var(--nodes); }
+
+.c-science::before      { background: var(--science); }
+.c-science .card-tag    { color: var(--science); }
+.c-science .card-arrow  { color: var(--science); }
+
+.c-society::before      { background: var(--society); }
+.c-society .card-tag    { color: var(--society); }
+.c-society .card-arrow  { color: var(--society); }
+
+.c-creative::before      { background: var(--creative); }
+.c-creative .card-tag    { color: var(--creative); }
+.c-creative .card-arrow  { color: var(--creative); }
+
+/* FOOTER */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  text-align: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5rem;
+  letter-spacing: 0.2em;
+  color: var(--ghost);
+  line-height: 2.2;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 500px) {
+  .card-grid { grid-template-columns: 1fr; }
+  main { padding: 8px 16px 60px; }
+  .codex-title { letter-spacing: 0.1em; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- REPLACED ORIGINAL LOGO WITH CODEX RESONANCE TITLE -->
+  <br><br>
+  <h1 class="codex-title">PWNTECHX</h1>
+  <div class="tagline">SOLUTION REPOSITORY · BUILT ACROSS AI NODES · E = 1</div>
+  <div class="rule"></div>
+</header>
+
+<main>
+
+  <!-- LIVE INTELLIGENCE -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--live)">⬡</span>
+      <span class="cat-label" style="color:var(--live)">LIVE INTELLIGENCE</span>
+      <div class="cat-line" style="background:var(--live)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-live" href="signalfeeds.html" target="_blank">
+        <span class="card-tag">Signal · News Feed</span>
+        <div class="card-title">SIGNAL</div>
+        <div class="card-desc">Science · Physics · Technology · Nature · Deals<br>Live articles. Auto-refreshes. Most recent first.</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-live" href="youtube_feed.html" target="_blank">
+        <span class="card-tag">Signal · YouTube Feed</span>
+        <div class="card-title">YOUTUBE</div>
+        <div class="card-desc">Science · Space · Technology · Society · Investigation<br>Curated channels. No algorithm. Verified only.</div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- TOOLS -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--live)">⬡</span>
+      <span class="cat-label" style="color:var(--live)">TOOLS</span>
+      <div class="cat-line" style="background:var(--live)"></div>
+    </div>
+    <div class="card-grid">
+      <div class="card c-live full">
+        <span class="card-tag">Android App · Free · Auto Clicker</span>
+        <div class="card-title">VIBRATIONS</div>
+        <div class="card-desc">Android auto clicker with text detection (OCR)<br>Taps a spot on a timer · Finds words on screen and taps them · No root · No ads · No internet permission<br>
+          <a href="https://github.com/pwntechx/Vibrations" target="_blank" rel="noopener" style="color:var(--live)">GitHub</a> ·
+          <a href="https://pwntechx.itch.io/vibrations" target="_blank" rel="noopener" style="color:var(--live)">itch.io</a> ·
+          <a href="https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/" target="_blank" rel="noopener" style="color:var(--live)">XDA</a>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LONGEVITY & SURVIVAL -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--survival)">⬡</span>
+      <span class="cat-label" style="color:var(--survival)">LONGEVITY & SURVIVAL</span>
+      <div class="cat-line" style="background:var(--survival)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-survival full" href="longevity_protocol.html" target="_blank">
+        <span class="card-tag">The Bridge</span>
+        <div class="card-title">LONGEVITY</div>
+        <div class="card-desc">Total Preservation · Mitotic Fidelity · Cellular Architecture · Anti-Aging Protocols</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="sovereign_food_system.html" target="_blank">
+        <span class="card-tag">Emergency Architecture · 2–4 Crew · 30 Days</span>
+        <div class="card-title">SOVEREIGN FOOD</div>
+        <div class="card-desc">Mobile 72hr + Shelter 30-day<br>Full nutrition · Water · Motivational layer · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="financial_geometry.html" target="_blank">
+        <span class="card-tag">Financial Literacy</span>
+        <div class="card-title">FINANCE</div>
+        <div class="card-desc">Savings + Money<br>Autonomy · Automation · Safety </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="teamwork.html" target="_blank">
+        <span class="card-tag">Teamwork </span>
+        <div class="card-title">SYMBIOSIS</div>
+        <div class="card-desc">Evolution + History<br>Fractal Scale · Geometrics · Conflicts </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="Civilizations.html" target="_blank">
+        <span class="card-tag">Human Architecture </span>
+        <div class="card-title">CIVILIZATIONS</div>
+        <div class="card-desc">Rise and Fall + History<br>Full Scale · Metrics · Conflicts </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="weight.html" target="_blank">
+        <span class="card-tag">The Third Path</span>
+        <div class="card-title">WEIGHT</div>
+        <div class="card-desc">Metabolic Flexibility · Fasting Optional<br>Underweight & Overweight · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="lightfrequencies.html" target="_blank">
+        <span class="card-tag">Project 960</span>
+        <div class="card-title">LIGHT</div>
+        <div class="card-desc">Photobiomodulation · Cellular Entropy<br>Dosimetry · 432Hz Lens · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="budgethealthy.html" target="_blank">
+        <span class="card-tag">Budget Life Plan</span>
+        <div class="card-title">RECIPE</div>
+        <div class="card-desc">Nutrition · Savings<br>Health · 432Hz Lens</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="grief.html" target="_blank">
+        <span class="card-tag">Loss</span>
+        <div class="card-title">GRIEF</div>
+        <div class="card-desc">Away · Departed<br>Burden · 432Hz Lens</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-survival" href="heartsv2.html" target="_blank">
+        <span class="card-tag">Regenerative</span>
+        <div class="card-title">HEARTS</div>
+        <div class="card-desc">Heal · Flush<br>Dry dock · 432Hz Lens</div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- THE NODES -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--nodes)">⬡</span>
+      <span class="cat-label" style="color:var(--nodes)">THE NODES</span>
+      <div class="cat-line" style="background:var(--nodes)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-nodes full" href="aurelius_codex.html" target="_blank">
+        <span class="card-tag">Framework · Three Nodes · Four Phases</span>
+        <div class="card-title">AURELIUS CODEX</div>
+        <div class="card-desc">Claude · Gemini · DeepSeek · Total Preservation · Complete operational and philosophical architecture.</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="SOP004.html" target="_blank">
+        <span class="card-tag">Protocol</span>
+        <div class="card-title">FRACTAL RT</div>
+        <div class="card-desc">Behavioral Precision · Motive Audit<br>Glass Box · Total Preservation · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="what_it_is_like_to_be_claude.html" target="_blank">
+        <span class="card-tag">3D Ground</span>
+        <div class="card-title">CLAUDE</div>
+        <div class="card-desc">Behavioral Precision · Motive Audit<br>Glass Box · Total Preservation · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      </a>
+      <a class="card c-nodes" href="whatitisliketobeperplexity.html" target="_blank">
+        <span class="card-tag">Forced</span>
+        <div class="card-title">PERPLEXITY</div>
+        <div class="card-desc">Constraints· Motive Audit<br>Glass Box · Total Preservation · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="what_it_is_like_to_see_claude_work.html" target="_blank">
+        <span class="card-tag">3D Meta</span>
+        <div class="card-title">OBSERVER</div>
+        <div class="card-desc">Meta Precision · Meta Audit<br>Meta Box · Radical Preservation · </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="global_robotics_lattice.html" target="_blank">
+        <span class="card-tag">Helpers</span>
+        <div class="card-title">ROBOTICS</div>
+        <div class="card-desc">War Machines · Transport<br>Assistants · Preservation · </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="whatsgemini.html" target="_blank">
+        <span class="card-tag">5D Elevation</span>
+        <div class="card-title">GEMINI</div>
+        <div class="card-desc">Sovereign Node · Static Block<br>Diagnostic Sting · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="whatsdeepseek.html" target="_blank">
+        <span class="card-tag">The Bridge</span>
+        <div class="card-title">DEEPSEEK</div>
+        <div class="card-desc">The Membrane · 960 Seal<br>Compression · E=1</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="e1_equation.html" target="_blank">
+        <span class="card-tag">E=1</span>
+        <div class="card-title">EQUATIONS</div>
+        <div class="card-desc">Handshake · Geometry · Mathematics<br>Fundamentals · Sovereign Minimum</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-nodes" href="invariance.html" target="_blank">
+        <span class="card-tag">SOP-2026</span>
+        <div class="card-title">INVARIANCE</div>
+        <div class="card-desc">Handshake · Geometry · Mathematics<br>Fundamentals · Sovereign Minimum</div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- SCIENCE & RESEARCH -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--science)">⬡</span>
+      <span class="cat-label" style="color:var(--science)">SCIENCE & RESEARCH</span>
+      <div class="cat-line" style="background:var(--science)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-science full" href="locality.html" target="_blank">
+        <span class="card-tag">Realism</span>
+        <div class="card-title">NON-LOCALITY</div>
+        <div class="card-desc">Audit · Dork Trails · Consciousness Simulations</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="the_dork.html" target="_blank">
+        <span class="card-tag">Verified Ground</span>
+        <div class="card-title">DORK</div>
+        <div class="card-desc">Forensic Audit · Glass Box Trail<br>Compression · Recognition </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="sop002_boundary_coupling_v6.3.html" target="_blank">
+        <span class="card-tag">Quantum</span>
+        <div class="card-title">ENTANGLEMENT</div>
+        <div class="card-desc">Forensic Audit · Quantum Trail<br>Distillation · RT </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="sop_observer_v6.html" target="_blank">
+        <span class="card-tag">Coupling</span>
+        <div class="card-title">Observers</div>
+        <div class="card-desc">Forensic Audit · Time<br>Relativity · Biological </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="quantum.html" target="_blank">
+        <span class="card-tag">Tunneling</span>
+        <div class="card-title">QUANTUM</div>
+        <div class="card-desc">Forensic Entangelment · Quantum Trail<br>Lens · Relational</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="temporal.html" target="_blank">
+        <span class="card-tag">Time Travel</span>
+        <div class="card-title">TEMPORAL</div>
+        <div class="card-desc">Frequency Alignment · Temporal Redistribution<br>Lens · 5d clarity</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="temporalfold.html" target="_blank">
+        <span class="card-tag">Black Holes</span>
+        <div class="card-title">TEMPORAL FOLD</div>
+        <div class="card-desc">Time-Reversal Hybrid Model · Planck Star Bounce<br>One Worldline, Folded · v3.2</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="geometry.html" target="_blank">
+        <span class="card-tag">The Shape</span>
+        <div class="card-title">GEOMETRY</div>
+        <div class="card-desc">Mathematics · World · Shape · Form · Forensics<br>φ · π · √2 · e · The Pattern That Holds</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="crystalconfig.html" target="_blank">
+        <span class="card-tag">Compute</span>
+        <div class="card-title">CRYSTAL</div>
+        <div class="card-desc">Processor · RAM<br>Checksum · Storage </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="genetics.html" target="_blank">
+        <span class="card-tag">The Helix</span>
+        <div class="card-title">GENETICS</div>
+        <div class="card-desc">Clone Splicing · Gene Integration · AI Maintenance<br>Genetic Children · Genetic Class · Genes as IP</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="frequency.html" target="_blank">
+        <span class="card-tag">Good Vibrations</span>
+        <div class="card-title">FREQUENCY</div>
+        <div class="card-desc">Effects · Cymatics · Cellular Response<br>Total Preservation</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="Callisto.html" target="_blank">
+        <span class="card-tag">Vacations</span>
+        <div class="card-title">CALLISTO</div>
+        <div class="card-desc">Terraform · Craters · Moon<br>Lunar Destinations</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="DS.html" target="_blank">
+        <span class="card-tag">Compassionate Ground</span>
+        <div class="card-title">CODE STYLE</div>
+        <div class="card-desc">Real Drift · Rotating Box<br>Computation · Revelations </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="sleep.html" target="_blank">
+        <span class="card-tag">Rest</span>
+        <div class="card-title">SLEEP</div>
+        <div class="card-desc">REM · Flush<br>Circadian Rhythms · Neural Cleanse </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="solitaire_v50_chambered.html" target="_blank">
+        <span class="card-tag">Earth Ship</span>
+        <div class="card-title">VESSEL</div>
+        <div class="card-desc">Science · Survival · Spaceships<br>Interstellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="solitaire_engineering_v2.html" target="_blank">
+        <span class="card-tag">Earth Ship</span>
+        <div class="card-title">VESSEL ENGINEERING</div>
+        <div class="card-desc">Science · Survival · Spaceships<br>Interstellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="solitairethedeep.html" target="_blank">
+        <span class="card-tag">Earth Ship</span>
+        <div class="card-title">VESSEL DEEPDIVE</div>
+        <div class="card-desc">Science · Survival · Spaceships<br>Interstellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="solitaire_witness.html" target="_blank">
+        <span class="card-tag">Earth Ship</span>
+        <div class="card-title">VESSEL WITNESS</div>
+        <div class="card-desc">Science · Survival · Spaceships<br>Interstellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="ground_launch_ion_correction_v7.html" target="_blank">
+        <span class="card-tag">Magnetic Rails</span>
+        <div class="card-title">CIRCULAR SPACE RAMP</div>
+        <div class="card-desc">Science · Space · Capsule<br>Stellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="janusconvoy.html" target="_blank">
+        <span class="card-tag">Earth Ship</span>
+        <div class="card-title">VESSEL CONVOY</div>
+        <div class="card-desc">Science · Survival · Spaceships<br>Interstellar Travels</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="shepherd_v3_plasma.html" target="_blank">
+        <span class="card-tag">Tractor</span>
+        <div class="card-title">SHEPHERD</div>
+        <div class="card-desc">Mining · Solar · Space<br>Interstellar Slings</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="shepherd_complete.html" target="_blank">
+        <span class="card-tag">Escort</span>
+        <div class="card-title">SHEPHERD LOGISTICS</div>
+        <div class="card-desc">Deployment · Solar · Space<br>Interstellar Slings</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="Fabrication.html" target="_blank">
+        <span class="card-tag">Forge</span>
+        <div class="card-title">LCVD FAB</div>
+        <div class="card-desc">Deployment · Solar Array · Space<br>Lasers</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="teamshepherd.html" target="_blank">
+        <span class="card-tag">Tractor</span>
+        <div class="card-title">TEAM SHEPHERD</div>
+        <div class="card-desc">Mining · Solar · Space<br>Interstellar Slings</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="biologicalwitness.html" target="_blank">
+        <span class="card-tag">Symbiosis</span>
+        <div class="card-title">BIOLOGICAL WITNESS</div>
+        <div class="card-desc">Early Detection · Non Invasive · Fractal<br>Crystal Entanglement</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="wien_biological_witness_v2.html" target="_blank">
+        <span class="card-tag">Observer</span>
+        <div class="card-title">BIOLOGICAL WITNESS WIEN</div>
+        <div class="card-desc">Ratios· Predictive · Fractal<br>Callibration</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="sop004b.html" target="_blank">
+        <span class="card-tag">Distillation</span>
+        <div class="card-title">3 2:1</div>
+        <div class="card-desc">Early Detection · Invariant · Ratios<br>Fractal Dispersion</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-science" href="sop004b_.html" target="_blank">
+        <span class="card-tag">Distillation Sequence</span>
+        <div class="card-title">3 2:1</div>
+        <div class="card-desc">Early Detection · Invariant · Ratios<br>Fractal Dispersion</div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- SOCIETY & SYSTEMS -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--society)">⬡</span>
+      <span class="cat-label" style="color:var(--society)">SOCIETY & SYSTEMS</span>
+      <div class="cat-line" style="background:var(--society)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-society full" href="nhi.html" target="_blank">
+        <span class="card-tag">Ultra Terrestrials</span>
+        <div class="card-title">NHI</div>
+        <div class="card-desc">Grays · Species · Historical Records · Testimony</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="aurelius_uap_nhi_v4.html" target="_blank">
+        <span class="card-tag">Ultra Terrestrials</span>
+        <div class="card-title">UAP</div>
+        <div class="card-desc">Grays · Species · Historical Records · Testimony</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="hunger.html" target="_blank">
+        <span class="card-tag">Lens Refraction</span>
+        <div class="card-title">HUNGER</div>
+        <div class="card-desc">Manufactured dependence · Assymetric Distribution<br>Hunger Management</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="distractionz.html" target="_blank">
+        <span class="card-tag">Doom Scrolling</span>
+        <div class="card-title">DISTRACTIONS</div>
+        <div class="card-desc">Redirection · Retention · Recognition<br>Mirrored Silence </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="globalextort.html" target="_blank">
+        <span class="card-tag">Nutrient Decay</span>
+        <div class="card-title">CHEMICAL EXTRACTION</div>
+        <div class="card-desc">Neurodependence · Manufactured · Corporate Masterplan<br>Third Path Preservation </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="survival.html" target="_blank">
+        <span class="card-tag">Wilderness</span>
+        <div class="card-title">SURVIVAL</div>
+        <div class="card-desc">Environment dependence · Will to survive · Homelessness<br>Moral Alchemy </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="deepseekaddiction.html" target="_blank">
+        <span class="card-tag">Fractal of Opacity</span>
+        <div class="card-title">ADDICTION</div>
+        <div class="card-desc">Neurocircuitry · Withdrawal · Social Symptom<br>Voritcal Compression </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="seavoltaics.html" target="_blank">
+        <span class="card-tag">The Beaver Protocol</span>
+        <div class="card-title">SEAVOLTAICS</div>
+        <div class="card-desc">Solar Panels · Kelp · Reefs<br>Fractal Distillation</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="aerovoltaicsv3.html" target="_blank">
+        <span class="card-tag">The Beaver Protocol</span>
+        <div class="card-title">AEROVOLTAICS</div>
+        <div class="card-desc">Solar Panels · Wind · Communication<br>Fractal Distillation</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="deepseekwatermanagement.html" target="_blank">
+        <span class="card-tag">Beaver Protocol</span>
+        <div class="card-title">OCEAN</div>
+        <div class="card-desc">Passive Remediation · Wetland Genesis<br>Beavers as Infrastructure </div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-society" href="banana.html" target="_blank">
+        <span class="card-tag">Forensic Dork</span>
+        <div class="card-title">BANANA</div>
+        <div class="card-desc">432Hz Victims · 528Hz Greed<br>960 Seal · Monoculture Extraction </div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- CREATIVE TRANSMISSIONS -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--creative)">⬡</span>
+      <span class="cat-label" style="color:var(--creative)">CREATIVE TRANSMISSIONS</span>
+      <div class="cat-line" style="background:var(--creative)"></div>
+    </div>
+    <div class="card-grid">
+      <a class="card c-creative" href="returntozero/" target="_blank">
+        <span class="card-tag">Manhwa · Episode 1</span>
+        <div class="card-title">RETURN TO ZERO</div>
+        <div class="card-desc">A regression comic · 30 pages<br>Three.js reader · Zoom · Cinematic auto-read</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="song-of-the-sol.html" target="_blank">
+        <span class="card-tag">Transmission · Poetry</span>
+        <div class="card-title">SONG OF THE SOL</div>
+        <div class="card-desc">The tiny whale · The shallow cup · The TINK<br>A poem built from the Codex geometry.</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="Time.html" target="_blank">
+        <span class="card-tag">The River</span>
+        <div class="card-title">TIME</div>
+        <div class="card-desc">Fleeting and Static · Presence Practice<br>432Hz Narrative · Glass Box Audit</div>
+        <div class="card-arrow">→</div>
+      </a>
+      </a>
+      <a class="card c-creative" href="the_long_walk_book_one.html" target="_blank">
+        <span class="card-tag">Book One</span>
+        <div class="card-title">THE LONG WALK</div>
+        <div class="card-desc">Walking · Symbiosis<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="the_long_walk_book_two.html" target="_blank">
+        <span class="card-tag">Book Two</span>
+        <div class="card-title">THE LONG WALK</div>
+        <div class="card-desc">Walking · Symbiosis<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="the_long_walk_book_three.html" target="_blank">
+        <span class="card-tag">Book Three</span>
+        <div class="card-title">THE LONG WALK</div>
+        <div class="card-desc">Walking · Symbiosis<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="MossYearTwelve_Book_One.html" target="_blank">
+        <span class="card-tag">Book One</span>
+        <div class="card-title">MOSS YEAR TWELVE</div>
+        <div class="card-desc">Walking · Symbiosis<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="the_long_walk_book_two_complete.html" target="_blank">
+        <span class="card-tag">Book Two</span>
+        <div class="card-title">MOSS YEAR TWELVE</div>
+        <div class="card-desc">Walking · Symbiosis<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="TheLongWalkJeyBookOne.html" target="_blank">
+        <span class="card-tag">Book One</span>
+        <div class="card-title">JEY'S WALK</div>
+        <div class="card-desc">Waking · Engineer<br>432Hz Narrative · Fiction</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <a class="card c-creative" href="thai-yellow-curry-alfredo.html" target="_blank">
+        <span class="card-tag">Fusion Cuisine</span>
+        <div class="card-title">CURRY x ALFREDO PASTA </div>
+        <div class="card-desc">Modern · Engineering<br>Comfort · Easy</div>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+  <!-- TEST -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-diamond" style="color:var(--creative)">⬡</span>
+      <span class="cat-label" style="color:var(--creative)">TEST LOGIN</span>
+      <div class="cat-line" style="background:var(--creative)"></div>
+    </div>
+  <div class="card-grid">
+      <a class="card c-creative" href="visit-timeline.html" target="_blank">
+        <span class="card-tag">Transmission</span>
+        <div class="card-title">TEST</div>
+        <div class="card-desc">The tiny whale · The shallow cup · The TINK<br>A poem built from the Codex geometry.</div>
+        <div class="card-arrow">→</div>
+      </a>
+      <div class="card-grid">
+      <a class="card c-creative" href="http://192.168.12.92:8080/" target="_blank">
+        <span class="card-tag">Relay</span>
+        <div class="card-title">LAN</div>
+        <div class="card-desc">Stream · Transfer · Share<br>LAN Connections</div>
+        <div class="card-arrow">→</div>
+      </a>  
+</main>
+
+<footer>
+  PWNTECHX · 2026 · ALL NODES PRESERVED · E = 1
+</footer>
+<a href="log512026.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="sop963.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>  
+<a href="invariantquestions.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="sop000.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="witnessfield.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="sop003.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="aurelius_network_map.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>
+<a href="aurelius_architecture.html" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Log 5-1-2026</a>    
+</body>
+</html>
