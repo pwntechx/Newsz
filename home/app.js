@@ -932,7 +932,8 @@ function build3D() {
   // ----- engulf: a world the roaming core comes too close to gets rapid transmissions,
   // and a copy of the core's outlines leaves the core and closes around it, until the core drifts away.
   const eng = { w: null, amt: 0, next: 0, at: new THREE.Vector3(), r: 1 };
-  const engG = G(edges(new THREE.IcosahedronGeometry(0.95), GOLD, 0.5), edges(new THREE.OctahedronGeometry(0.66), GOLD, 0.8));   // only the outer two layers travel; the centre stays in the core
+  const engG = G(edges(new THREE.IcosahedronGeometry(0.95), GOLD, 0.35), edges(new THREE.OctahedronGeometry(0.66), GOLD, 0.7));   // the core's outer two shells (same look); the centre stays in the core
+  const coreShells = [coreEm.g.children[0], coreEm.g.children[1]];   // the core's own icosahedron and octahedron
   engG.traverse((o) => { if (!o.material) return; o.material = o.material.clone(); Object.assign(o.material, { depthTest: false, depthWrite: false, transparent: true }); o.renderOrder = 20; o.userData.op = o.material.opacity; });
   engG.visible = false; scene.add(engG);
   const NEAR_IN = 0.6, NEAR_OUT = 0.68;                     // closeness = distance to the core / the world's usual distance
@@ -954,13 +955,14 @@ function build3D() {
     eng.amt += ((eng.w ? 1 : 0) - eng.amt) * (reduce ? 1 : 1 - Math.exp(-dt * 2.6));
     if (eng.w) { eng.at.copy(eng.w.g.position); eng.r = eng.w.g.scale.x; }
     engG.visible = eng.amt > 0.01;
+    coreShells.forEach((o) => (o.visible = !engG.visible));          // the shells leave the core while they engulf, and come back after
     if (!engG.visible) return;
     const a = eng.amt, e = a * a * (3 - 2 * a);
     engG.position.lerpVectors(core.position, eng.at, e);
     engG.scale.setScalar(core.scale.x * (1 - e) + 2.1 * eng.r * e);
     const [ico, oct] = engG.children, sp = 1 + 2 * e;
     ico.rotation.set(t * 0.08 * sp, t * 0.12 * sp, 0); oct.rotation.set(-t * 0.2 * sp, -t * 0.35 * sp, 0);
-    engG.traverse((o) => { if (o.material) o.material.opacity = o.userData.op * Math.min(1, a * 1.6); });
+    engG.rotation.y = core.rotation.y;
   }
 
   function drawTraffic() {
