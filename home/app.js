@@ -654,6 +654,8 @@ function build3D() {
 
   // ----- the Codex core
   const coreEm = E.solids(GOLD); const core = G(coreEm.g, glow(GOLD, 4.6, 0.4)); core.scale.setScalar(1.55); scene.add(core);
+  // the core is the top layer: every line, packet and arc passes behind it (own material copies, drawn last, no depth test)
+  core.traverse((o) => { if (!o.material) return; o.material = o.material.clone(); Object.assign(o.material, { depthTest: false, depthWrite: false, transparent: true }); o.renderOrder = 20; });
 
   // ----- worlds
   const picks = [];
