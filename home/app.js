@@ -891,7 +891,7 @@ function build3D() {
     let off = 0;
     for (let i = 0; i < n; i++) { pk.push({ off, size: base * rr(r, 0.55, 1.6) }); off += burst ? rr(r, 0.035, 0.09) : rr(r, 0.05, 0.24); }
     const travel = burst ? rr(r, 0.4, 0.65) : (arc ? 1.35 : 1) * rr(r, 0.75, 1.7);
-    return { mag, pk, travel, dur: travel + pk[n - 1].off, hold: burst ? 2 : 2.5 + mag * 4 + r(), wait: rr(r, 1.6, 3.4) };
+    return { burst, mag, pk, travel, dur: travel + pk[n - 1].off, hold: burst ? 2 : 2.5 + mag * 4 + r(), wait: rr(r, 1.6, 3.4) };
   }
   function launch(from, to, sp, onArrive) { streams.push({ from, to, start: t, arrived: false, onArrive, ...sp }); }
   // the roll: every 6-10 s. A ping-pong rally is decided in full when it is rolled (65% per extra leg, up to 8).
@@ -919,7 +919,7 @@ function build3D() {
       if (!st.arrived && t - st.start >= st.travel) {
         st.arrived = true;
         st.to.openUntil = Math.max(st.to.openUntil, t + st.dur - st.travel + st.hold);
-        worlds.forEach((w) => { if (w !== st.to) w.openUntil = Math.min(w.openUntil, t); });   // one world open at a time
+        if (!st.burst) worlds.forEach((w) => { if (w !== st.to && w !== eng.w) w.openUntil = Math.min(w.openUntil, t); });   // one at a time, except alongside an engulf
         if (st.onArrive) st.onArrive();
       }
       if (t - st.start > st.dur) streams.splice(i, 1);
@@ -943,12 +943,7 @@ function build3D() {
     else if (!eng.w) {
       let best = null, bc = NEAR_IN;
       for (const w of worlds) { const c = closeness(w); if (c < bc) { bc = c; best = w; } }
-      if (best) {
-        eng.w = best; eng.next = t;
-        later.length = 0;                                          // the engulf takes over: pending ping-pong is dropped
-        for (let i = streams.length - 1; i >= 0; i--) if (streams[i].to !== best) streams.splice(i, 1);
-        worlds.forEach((w) => { if (w !== best) w.openUntil = Math.min(w.openUntil, t); });
-      }
+      if (best) { eng.w = best; eng.next = t; }   // traffic already in flight carries on: rarely, two worlds are open at once
     } else if (closeness(eng.w) > NEAR_OUT) eng.w = null;       // the core drifted away: let go
     if (eng.w && t >= eng.next) { launch(null, eng.w, spec(RE, false, true)); eng.next = t + rr(RE, 0.18, 0.42); }
     // the outlines travel out from the core, grow around the world, and come back when released
