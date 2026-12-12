@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCYeF244yNGuFefuFKqxIAXw"/>
+ <id>yt:channel:YeF244yNGuFefuFKqxIAXw</id>
+ <yt:channelId>YeF244yNGuFefuFKqxIAXw</yt:channelId>
+ <title>The Royal Institution</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw"/>
+ <author>
+  <name>The Royal Institution</name>
+  <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+ </author>
+ <published>2009-09-16T11:05:59+00:00</published>
+ <entry>
+  <id>yt:video:QccQsa39Tps</id>
+  <yt:videoId>QccQsa39Tps</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>What happens when a ductile material gets very cold? #scienceexperiment #explained</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QccQsa39Tps"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-11T18:00:17+00:00</published>
+  <updated>2026-12-11T18:00:17+00:00</updated>
+  <media:group>
+   <media:title>What happens when a ductile material gets very cold? #scienceexperiment #explained</media:title>
+   <media:content url="https://www.youtube.com/v/QccQsa39Tps?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QccQsa39Tps/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Materials scientist and engineer Anna Ploszajski explores how material science affects our lives through a series of increasingly bizarre experiments in the full video. (Linked to this short!)
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+---
+Anna Ploszajski is a materials scientist, engineer, and writer. 
+---
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="111" average="5.00" min="1" max="5"/>
+    <media:statistics views="4738"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:djTsxHHHJZs</id>
+  <yt:videoId>djTsxHHHJZs</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>The strange mineral that could unlock quantum computing | with Felix Flicker</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=djTsxHHHJZs"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-11T17:00:09+00:00</published>
+  <updated>2026-12-11T21:38:04+00:00</updated>
+  <media:group>
+   <media:title>The strange mineral that could unlock quantum computing | with Felix Flicker</media:title>
+   <media:content url="https://www.youtube.com/v/djTsxHHHJZs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/djTsxHHHJZs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Could a naturally occurring mineral hold the key to building a quantum computer?
+
+The answer might lie in a remarkable crystal called herbertsmithite. Theoretical physicist Felix Flicker explores how this unusual material could help scientists harness the strange properties of the quantum world, and potentially open up a completely new way to build quantum computers.
+
+Today's computers rely on silicon. But what if the next generation of computers could be grown from a crystal?
+__________
+The Ri is an independent charity. Become a channel member to support our content and watch exclusive scientist Q&amp;As: https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/join
+
+Already a member? Watch the Q&amp;A session with Felix here: https://youtu.be/VG6IfJaF9mA
+
+Subscribe for regular science videos: http://bit.ly/RiSubscRibe
+__________
+In this lecture, Felix takes us on a journey from the origins of modern computing to the frontiers of quantum physics. Along the way, discover:
+
+- Why quantum computers could help us tackle problems that are beyond the reach of conventional computers.
+- How quantum superposition and entanglement make the quantum world so strange.
+- What a quantum spin liquid is, and how it could emerge naturally inside a mineral.
+- How tiny, emergent particles called spinons could make quantum computation possible.
+- What recent experiments on herbertsmithite might reveal about the future of quantum computing.
+
+The research is still developing, and herbertsmithite is not yet a working quantum computer. But could this humble-looking crystal help scientists take a major step towards one?
+__________
+Chapters:
+00:00 How to grow a quantum computer
+01:25 A journey through the history of computing
+08:59 Why do we need quantum computers?
+11:07 Do quantum computers exist already?
+12:39 Searching for a new material
+13:24 What makes the quantum world different?
+16:13 A surprising experiment with light
+19:48 Superposition and quantum entanglement
+21:32 The mineral that could change computing
+27:37 What is a quantum spin liquid?
+29:08 The strange particles called spinons
+31:20 How particles could perform quantum calculations
+38:36 Testing the theory in the laboratory
+44:37 A surprising demonstration with metronomes
+52:35 Is there evidence for spinons?
+54:43 What happens next?
+__________
+Filmed at the Royal Institution, 14 November 2026
+
+Felix Flicker is a theoretical physicist exploring the properties of quantum materials and their potential applications.
+___________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="478" average="5.00" min="1" max="5"/>
+    <media:statistics views="31370"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pjXpcZf6dQ4</id>
+  <yt:videoId>pjXpcZf6dQ4</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>Fibonacci maths trick for km to mile conversion #fibonacci #maths #mathhacks</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/pjXpcZf6dQ4"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-10T18:00:16+00:00</published>
+  <updated>2026-12-10T18:00:16+00:00</updated>
+  <media:group>
+   <media:title>Fibonacci maths trick for km to mile conversion #fibonacci #maths #mathhacks</media:title>
+   <media:content url="https://www.youtube.com/v/pjXpcZf6dQ4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pjXpcZf6dQ4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Did you know this about the fibonacci sequence? 
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="159" average="5.00" min="1" max="5"/>
+    <media:statistics views="6177"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hjt8xi0zfQA</id>
+  <yt:videoId>hjt8xi0zfQA</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>Is James Webb forcing us to rethink the early universe? with Maggie Aderin #spectroscopy #thebigbang</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hjt8xi0zfQA"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-08T18:00:36+00:00</published>
+  <updated>2026-12-08T18:00:37+00:00</updated>
+  <media:group>
+   <media:title>Is James Webb forcing us to rethink the early universe? with Maggie Aderin #spectroscopy #thebigbang</media:title>
+   <media:content url="https://www.youtube.com/v/hjt8xi0zfQA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hjt8xi0zfQA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Have you ever wondered how we know that the universe is expanding? Maggie Aderin, who worked on the JWST, explores how we're learning about the early universe today in the full talk (linked to this short).
+
+Subscribe for daily science content : http://bit.ly/RiSubscRibe
+---
+Dame Margaret Ebunoluwa Aderin DBE HonFREng is a British broadcaster, writer, science educator and engineer. She is an honorary research associate of University College London's Department of Physics and Astronomy, and has been the chancellor of the University of Leicester since 1 March 2023.
+---
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="151" average="5.00" min="1" max="5"/>
+    <media:statistics views="4068"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5g-4Kye88Vk</id>
+  <yt:videoId>5g-4Kye88Vk</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>How do gluons and quarks work? #scienceexplained #physics #gluon #quark #proton #science #physics</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5g-4Kye88Vk"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-07T18:00:08+00:00</published>
+  <updated>2026-12-11T01:37:42+00:00</updated>
+  <media:group>
+   <media:title>How do gluons and quarks work? #scienceexplained #physics #gluon #quark #proton #science #physics</media:title>
+   <media:content url="https://www.youtube.com/v/5g-4Kye88Vk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5g-4Kye88Vk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Experimental particle physicist explains quarks, collisions and the ultimate fate of the universe in the full talk. (Linked to this short!)
+---
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+----
+Dr. Kate Shaw is an experimental particle physicist and Associate Professor at the University of Sussex, working on the ATLAS experiment at CERN and the Deep Underground Neutrino Experiment (DUNE) at Fermilab. She also serves as a Staff Scientist at the International Centre for Theoretical Physics (ICTP) in Trieste, Italy, and co-founded/leads the ICTP Physics Without Frontiers program.
+---
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="144" average="5.00" min="1" max="5"/>
+    <media:statistics views="10155"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5pk3BaoZrEI</id>
+  <yt:videoId>5pk3BaoZrEI</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>These worms are 80% of all animals alive today #nematodes #worms #biology #animalscience #science</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5pk3BaoZrEI"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-06T18:00:15+00:00</published>
+  <updated>2026-12-10T10:23:22+00:00</updated>
+  <media:group>
+   <media:title>These worms are 80% of all animals alive today #nematodes #worms #biology #animalscience #science</media:title>
+   <media:content url="https://www.youtube.com/v/5pk3BaoZrEI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5pk3BaoZrEI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Have you ever heard of the most abundant animal alive?
+
+Frank Ashwood explores more about nematodes, tardigrades and these mysterious underrated animals in his full talk. Have you seen it yet?
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="284" average="5.00" min="1" max="5"/>
+    <media:statistics views="10364"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XwN7sMTxU7E</id>
+  <yt:videoId>XwN7sMTxU7E</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>The experiments that built modern chemistry (Part 2) | with Andrew Szydlo</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XwN7sMTxU7E"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-06T17:00:07+00:00</published>
+  <updated>2026-12-10T10:25:17+00:00</updated>
+  <media:group>
+   <media:title>The experiments that built modern chemistry (Part 2) | with Andrew Szydlo</media:title>
+   <media:content url="https://www.youtube.com/v/XwN7sMTxU7E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XwN7sMTxU7E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Split water, create a fountain with ammonia and turn red cabbage into a chemical detective: Andrew Szydlo continues his demo-filled celebration of the chemists who shaped today's world.
+
+In Part 2, discover how chemistry connects fertilisers, flower colours, perfumes, the pH scale and plastics. Along the way: sooty acetylene flames, polymers made before your eyes, a single crystal of silicon and the strange effects of liquid nitrogen.
+
+Become a channel member to unlock exclusive scientist Q&amp;As:
+https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/join
+
+Subscribe for regular science videos: http://bit.ly/RiSubscRibe
+
+Featuring the work of Hofmann, Wurtz, Haber, Karrer, Reppe, Robinson, Ružička, Sørensen, Tsvet, Hodgkin, Czochralski, Olszewski and more.
+
+▶ Watch Part 1: https://youtu.be/l2xhfM7xvnU
+----
+Chapters:
+0:00 Splitting water with electricity
+3:24 Wurtz and the relatives of ammonia
+6:50 Haber and the ammonia fountain
+9:28 Carrot pigments and bromine water
+11:50 Reppe and the chemistry of acetylene
+14:18 Flower pigments, red cabbage and perfume
+17:31 Sørensen and the pH rainbow
+19:56 Making plastics and foam
+25:14 Chromatography and plant colours
+28:35 Dorothy Hodgkin and molecular structure
+30:10 Czochralski and silicon crystals
+32:00 Experiments with liquid nitrogen
+
+This was filmed at the Royal Institution on the 10th October 2026.
+----
+About Andrew Szydlo
+Andrew Szydlo is a chemist and secondary school teacher at Highgate School, well-loved by pupils and Ri attendees alike. When Andrew started giving chemistry lessons to friends some 50 years ago, he would bring a pocket-full of chemicals to illustrate the principles of chemistry. Today, these chemistry lessons have evolved into demonstration lectures which he gives to audiences in a wide variety of locations. During the past 40 years he has given over 500 talks, in addition to teaching chemistry full-time at Highgate School in London. Today he is still based at Highgate School, delivering chemistry lectures to local schools.
+
+#Chemistry #ScienceExperiments #AndrewSzydlo
+----
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="274" average="5.00" min="1" max="5"/>
+    <media:statistics views="24960"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XxlbiHARkGs</id>
+  <yt:videoId>XxlbiHARkGs</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>The placebo effect explained #science</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XxlbiHARkGs"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-05T18:00:33+00:00</published>
+  <updated>2026-12-08T22:18:24+00:00</updated>
+  <media:group>
+   <media:title>The placebo effect explained #science</media:title>
+   <media:content url="https://www.youtube.com/v/XxlbiHARkGs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XxlbiHARkGs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Camilla Nord explains the science behind the how placebo effect works. Have you ever experienced a placebo?
+
+You can find the full talk linked to this clip.
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+__
+Camilla Nord leads the Mental Health Neuroscience Lab at the University of Cambridge. Her research has been featured in the New Statesman, the Daily Mail and the British Journal of Psychiatry, and on the BBC.
+__
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="409" average="5.00" min="1" max="5"/>
+    <media:statistics views="14279"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6sq9ezGrkbE</id>
+  <yt:videoId>6sq9ezGrkbE</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>Can we make fuel out of sunlight? Chemist George Porter explains #science #foryou #chemistry #sun</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6sq9ezGrkbE"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-04T18:00:25+00:00</published>
+  <updated>2026-12-07T22:51:06+00:00</updated>
+  <media:group>
+   <media:title>Can we make fuel out of sunlight? Chemist George Porter explains #science #foryou #chemistry #sun</media:title>
+   <media:content url="https://www.youtube.com/v/6sq9ezGrkbE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6sq9ezGrkbE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fresh from our archives that we couldn't let you forget. This clip is from George Porter's 1976 Christmas Lectures - 50 years ago! 
+
+You can watch the full series of Ri Christmas Lectures on our channel. This particular talk is linked to this Short.
+
+This year our Christmas Lectures are on the topic of time, with physicist Jim Al-Khalili. You can watch them on BBC iPlayer (if you're in the UK) or on our channel in January (if you're outside of the UK)
+
+Subscribe for daily science videos: http://bit.ly/RiSubscRibe
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="262" average="5.00" min="1" max="5"/>
+    <media:statistics views="8295"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:l2xhfM7xvnU</id>
+  <yt:videoId>l2xhfM7xvnU</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>The experiments that built modern chemistry (Part 1) | with Andrew Szydlo</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=l2xhfM7xvnU"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-04T17:00:00+00:00</published>
+  <updated>2026-12-07T22:55:21+00:00</updated>
+  <media:group>
+   <media:title>The experiments that built modern chemistry (Part 1) | with Andrew Szydlo</media:title>
+   <media:content url="https://www.youtube.com/v/l2xhfM7xvnU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/l2xhfM7xvnU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fire, bangs and dramatic colour changes: Andrew Szydlo recreates experiments from the chemists who laid the foundations of modern chemistry.
+
+In Part 1, discover why a thorium oxide mantle glows so brightly, how colour reveals the metals hidden in minerals, and how chemists got to grips with hydrogen and oxygen. Along the way: gold vanishing into mercury, sodium and potassium reacting with water, a fountain driven by gas diffusion, and William Perkin's famous purple dye.
+
+Become a channel member to unlock exclusive scientist Q&amp;As:
+https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/join
+
+Subscribe for regular science videos: http://bit.ly/RiSubscRibe
+
+Featuring the work of Auer, Bergman, Black, Cavendish, Priestley, Scheele, Lavoisier, Berzelius, Bunsen, Davy, Faraday, Graham, Liebig, Mendeleev, Ostwald, Perkin and more.
+
+▶ Watch Part 2 on Sunday. Turn on notifications now: https://www.youtube.com/watch?v=XwN7sMTxU7E
+-----
+Chapters:
+0:00 The brilliant glow of thorium oxide
+1:19 Minerals and the colours of analysis
+4:28 Carbon dioxide and the limewater test
+6:30 Cavendish and hydrogen
+9:58 The discovery of oxygen
+16:07 Dissolving gold in mercury
+17:53 Chemical equilibrium and catalysis
+25:54 Bunsen's flame colours
+28:25 Humphry Davy: sodium and potassium in water
+31:47 Hydrogen balloons and a diffusion fountain
+35:49 Fertilisers, explosives and the periodic table
+42:16 Perkin's purple dye
+
+This was filmed at the Royal Institution on the 10th October 2026.
+-----
+Andrew Szydlo is a chemist and secondary school teacher at Highgate School, well-loved by pupils and Ri attendees alike. When Andrew started giving chemistry lessons to friends some 50 years ago, he would bring a pocket-full of chemicals to illustrate the principles of chemistry. Today, these chemistry lessons have evolved into demonstration lectures which he gives to audiences in a wide variety of locations. During the past 40 years he has given over 500 talks, in addition to teaching chemistry full-time at Highgate School in London. Today he is still based at Highgate School, delivering chemistry lectures to local schools.
+----
+#Chemistry #ScienceExperiments #AndrewSzydlo
+----
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="487" average="5.00" min="1" max="5"/>
+    <media:statistics views="39238"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:H4-O7__U3FA</id>
+  <yt:videoId>H4-O7__U3FA</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>How do stars make light? #scienceexplained #foryou #science #stars</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/H4-O7__U3FA"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-12-03T17:00:25+00:00</published>
+  <updated>2026-12-06T21:04:00+00:00</updated>
+  <media:group>
+   <media:title>How do stars make light? #scienceexplained #foryou #science #stars</media:title>
+   <media:content url="https://www.youtube.com/v/H4-O7__U3FA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/H4-O7__U3FA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>What science topics do you want us to cover next?
+
+Maggie's full talk on the James Webb Space Telescope is available now and linked to this short. Have you watched it yet?
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+
+_________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="222" average="5.00" min="1" max="5"/>
+    <media:statistics views="4857"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UsUDel-aTjo</id>
+  <yt:videoId>UsUDel-aTjo</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>What did the Cassini project find on Enceladus? With the Astronomer Royal #science #saturn #cassini</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UsUDel-aTjo"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-11-29T18:00:22+00:00</published>
+  <updated>2026-12-02T21:34:54+00:00</updated>
+  <media:group>
+   <media:title>What did the Cassini project find on Enceladus? With the Astronomer Royal #science #saturn #cassini</media:title>
+   <media:content url="https://www.youtube.com/v/UsUDel-aTjo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UsUDel-aTjo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The brilliant Michele Dougherty convinced mission control to divert Cassini from its carefully planned route to take a closer look at Enceladus. Here's a clip of some of the evidence she found. 
+
+Watch the full talk (linked to this short) to learn more about Saturn's moons.
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="7365" average="5.00" min="1" max="5"/>
+    <media:statistics views="288137"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:d6P6qRHgnAA</id>
+  <yt:videoId>d6P6qRHgnAA</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>What happens when you play a trumpet through a propane pipe? #scienceexperiment #soundwaves #fire</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/d6P6qRHgnAA"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-11-28T18:00:34+00:00</published>
+  <updated>2026-12-01T22:57:06+00:00</updated>
+  <media:group>
+   <media:title>What happens when you play a trumpet through a propane pipe? #scienceexperiment #soundwaves #fire</media:title>
+   <media:content url="https://www.youtube.com/v/d6P6qRHgnAA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/d6P6qRHgnAA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ever wondered how sound waves influence the world around us? Anna Ploszajski explores material science in a series of cool demonstrations in the full video.
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="541" average="5.00" min="1" max="5"/>
+    <media:statistics views="24403"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cMZ1gKECQNQ</id>
+  <yt:videoId>cMZ1gKECQNQ</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>What is the International Date Line? Scientist explains. #science #internationaldateline #timezones</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/cMZ1gKECQNQ"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-11-27T18:00:01+00:00</published>
+  <updated>2026-11-30T23:27:59+00:00</updated>
+  <media:group>
+   <media:title>What is the International Date Line? Scientist explains. #science #internationaldateline #timezones</media:title>
+   <media:content url="https://www.youtube.com/v/cMZ1gKECQNQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cMZ1gKECQNQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mathematician Vanessa Madu explains what the international date line is, and why crossing it is almost like going back in time. Have you ever flown from Tokyo to California?
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+
+Tune in to the CHRISTMAS LECTURES in December on BBC IPlayer or on YouTube in January if you are outside of the UK. 
+
+This is a science channel. Therefore, any comments relating to 'flat earth' will be removed. Thank you.
+_____________________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="207" average="5.00" min="1" max="5"/>
+    <media:statistics views="6243"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V0ClPrakL1s</id>
+  <yt:videoId>V0ClPrakL1s</yt:videoId>
+  <yt:channelId>UCYeF244yNGuFefuFKqxIAXw</yt:channelId>
+  <title>Is James Webb forcing us to rethink the early universe? | with Maggie Aderin</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=V0ClPrakL1s"/>
+  <author>
+   <name>The Royal Institution</name>
+   <uri>https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw</uri>
+  </author>
+  <published>2026-11-27T17:04:21+00:00</published>
+  <updated>2026-12-03T18:06:46+00:00</updated>
+  <media:group>
+   <media:title>Is James Webb forcing us to rethink the early universe? | with Maggie Aderin</media:title>
+   <media:content url="https://www.youtube.com/v/V0ClPrakL1s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V0ClPrakL1s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Can the James Webb Space Telescope really see the past? Dame Maggie Aderin-Pocock returns to the Ri to explain what Webb is revealing about the early universe, from Saturn's aurorae to galaxies that seem to have formed earlier and faster than expected.
+
+Maggie explains why looking far away means looking back in time, how Webb's infrared vision and folded mirror work, and what NIRSpec, the instrument she worked on, can tell us about distant galaxies. She also covers the new mysteries Webb is throwing up, from little red dots to bright early galaxies, and why that's exactly how science is meant to work.
+
+Along the way she shares her own journey from the Clangers and Star Trek to the Ri's Christmas Lectures available now on our channel: https://www.youtube.com/playlist?list=PLbnrZHfNEDZwUNjim04kX70mVXvR77wzU
+___________
+Become a channel member to watch the Q&amp;A session:
+https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/join
+
+Subscribe for daily science content: http://bit.ly/RiSubscRibe
+__________
+CHAPTERS:
+0:00 Introduction
+2:06 Ancient astronomy: Stonehenge to the astrolabe
+6:53 Copernicus, Galileo, Kepler and Newton
+15:31 What we know now: the Big Bang and an expanding universe
+18:00 James Webb as a time machine: fusion, light and E=mc²
+22:03 Light travel time: the Moon, Sun, Jupiter and Saturn's aurorae
+26:40 Maggie's journey: Star Trek, dyslexia and ADHD
+35:39 Why Webb is an infrared telescope in space
+41:19 Webb's mirror, instruments and orbit at L2
+47:21 NIRSpec and the integral field unit
+49:43 Looking back in time: Pillars of Creation, Cosmic Owl and more
+59:19 Gravitational lenses, redshift and the earliest galaxies
+1:03:16 New mysteries: little red dots and early galaxies
+1:06:32 Cosmic history in a grain of sand
+
+Maggie's book, James Webb's Ancient Cosmos is available to buy here: https://geni.us/fwAFZyg
+__________
+Dame Maggie Aderin PhD is a space scientist whose passion is presenting science and demonstrating that you 'don't need a brain the size of a small planet to understand it'. She is a BAFTA-nominated TV presenter, co-hosting the world's longest-running science television programme The Sky at Night and delivering the 2025 Ri CHRISTMAS LECTURES. Maggie also won the Institute of Physics gold medal for exceptional services to science education and physics communication and was made a Dame in the 2023 New Year's Honours list.
+__________
+This was filmed at the Royal Institution on the 17th of October 2026.
+
+#JamesWebb #Astronomy #Physics #sciencenews
+__________
+The Ri is on Facebook: http://www.facebook.com/royalinstitution
+and TikTok: https://www.tiktok.com/@ri_science
+Listen to the Ri podcast: https://podcasters.spotify.com/pod/show/ri-science-podcast
+Donate to the RI and help us bring you more lectures: https://www.rigb.org/support-us/donate-ri
+Our editorial policy: https://www.rigb.org/editing-ri-talks-and-moderating-comments
+Subscribe for the latest science videos: http://bit.ly/RiNewsletter
+
+Product links on this page may be affiliate links which means it won't cost you any extra but we may earn a small commission if you decide to purchase through the link.</media:description>
+   <media:community>
+    <media:starRating count="1261" average="5.00" min="1" max="5"/>
+    <media:statistics views="104086"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

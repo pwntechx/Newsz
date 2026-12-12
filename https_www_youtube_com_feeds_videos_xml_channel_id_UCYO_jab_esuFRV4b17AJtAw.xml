@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw"/>
+ <id>yt:channel:YO_jab_esuFRV4b17AJtAw</id>
+ <yt:channelId>YO_jab_esuFRV4b17AJtAw</yt:channelId>
+ <title>3Blue1Brown</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw"/>
+ <author>
+  <name>3Blue1Brown</name>
+  <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+ </author>
+ <published>2015-03-03T23:11:55+00:00</published>
+ <entry>
+  <id>yt:video:FRxrnyYaNuc</id>
+  <yt:videoId>FRxrnyYaNuc</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>16 ants on a circle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/FRxrnyYaNuc"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-12-11T14:39:45+00:00</published>
+  <updated>2026-12-12T08:35:56+00:00</updated>
+  <media:group>
+   <media:title>16 ants on a circle</media:title>
+   <media:content url="https://www.youtube.com/v/FRxrnyYaNuc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Part of a series of monthly puzzlers: https://momath.org/mindbenders/</media:description>
+   <media:community>
+    <media:starRating count="4820" average="5.00" min="1" max="5"/>
+    <media:statistics views="213159"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PjoqI7yKpec</id>
+  <yt:videoId>PjoqI7yKpec</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>Unfathomable intricacy arising from simple expressions</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/PjoqI7yKpec"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-12-10T19:22:53+00:00</published>
+  <updated>2026-12-11T07:39:24+00:00</updated>
+  <media:group>
+   <media:title>Unfathomable intricacy arising from simple expressions</media:title>
+   <media:content url="https://www.youtube.com/v/PjoqI7yKpec?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PjoqI7yKpec/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A few musings prompted by staring at my coffee mug while working on a new video.</media:description>
+   <media:community>
+    <media:starRating count="1875" average="5.00" min="1" max="5"/>
+    <media:statistics views="39403"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tJM1wvycAXg</id>
+  <yt:videoId>tJM1wvycAXg</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The music of 3blue1brown</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tJM1wvycAXg"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-12-08T22:26:15+00:00</published>
+  <updated>2026-12-09T15:18:28+00:00</updated>
+  <media:group>
+   <media:title>The music of 3blue1brown</media:title>
+   <media:content url="https://www.youtube.com/v/tJM1wvycAXg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tJM1wvycAXg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Celebrating a 10 year collaboration</media:description>
+   <media:community>
+    <media:starRating count="6591" average="5.00" min="1" max="5"/>
+    <media:statistics views="96939"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jDa0PE8k-5o</id>
+  <yt:videoId>jDa0PE8k-5o</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The three fruits puzzle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/jDa0PE8k-5o"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-11-30T21:30:49+00:00</published>
+  <updated>2026-12-03T22:46:03+00:00</updated>
+  <media:group>
+   <media:title>The three fruits puzzle</media:title>
+   <media:content url="https://www.youtube.com/v/jDa0PE8k-5o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Artwork by Claire Vermillion, animations by Aaron Gostein
+Part of a series of monthly puzzlers: https://momath.org/mindbenders/</media:description>
+   <media:community>
+    <media:starRating count="7496" average="5.00" min="1" max="5"/>
+    <media:statistics views="278798"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zqzk43bSdDI</id>
+  <yt:videoId>zqzk43bSdDI</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>We've been asking: “What if AI solved the Riemann Hypothesis?”</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zqzk43bSdDI"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-11-22T02:02:12+00:00</published>
+  <updated>2026-11-28T18:31:19+00:00</updated>
+  <media:group>
+   <media:title>We've been asking: “What if AI solved the Riemann Hypothesis?”</media:title>
+   <media:content url="https://www.youtube.com/v/zqzk43bSdDI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hypothetical no more
+Announcement by Levent Alpöge: https://alpo.ge/remark.pdf
+
+Comments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home
+
+0:00 - Kevin Buzzard
+0:45 - Ken Ono
+1:14 - Elliot Glazer
+1:28 - Jordan Ellenberg
+2:18 - Leo de Moura
+3:14 - Terence Tao
+5:25 - Daniel Litt
+6:42 - Adam Brown
+8:29 - Alex Kontorovich
+10:24 - Johannes Schmitt
+11:02 - Ankur Moitra
+11:59 - Jared Duker Lichtman
+12:39 - Ken Ono
+
+Correction at 13:20 - Alpöge clarified that the &quot;250,000 pages&quot; estimate was a joke.
+
+------------------
+
+These animations are largely made using a custom Python library, manim.  See the FAQ comments here:
+https://3b1b.co/faq#manim
+
+Music by Vincent Rubinetti.
+https://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown
+https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u
+
+------------------
+
+3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.
+
+Mailing list: https://3blue1brown.substack.com
+Twitter: https://twitter.com/3blue1brown
+Bluesky: https://bsky.app/profile/3blue1brown.com
+Instagram: https://www.instagram.com/3blue1brown
+Reddit: https://www.reddit.com/r/3blue1brown
+Facebook: https://www.facebook.com/3blue1brown
+Patreon: https://patreon.com/3blue1brown
+Website: https://www.3blue1brown.com</media:description>
+   <media:community>
+    <media:starRating count="51489" average="5.00" min="1" max="5"/>
+    <media:statistics views="4001044"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qbsb9DpdZ6s</id>
+  <yt:videoId>qbsb9DpdZ6s</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>This algorithm changed how I think about compression | Compression is Intelligence, part 3</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qbsb9DpdZ6s"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-11-17T16:43:16+00:00</published>
+  <updated>2026-11-30T19:35:37+00:00</updated>
+  <media:group>
+   <media:title>This algorithm changed how I think about compression | Compression is Intelligence, part 3</media:title>
+   <media:content url="https://www.youtube.com/v/qbsb9DpdZ6s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Arithmetic codes and what they reflect about compression &amp; intelligence
+Channel career fair: https://3b1b.com/talent
+New store items: https://3b1b.com/store
+Early views for supporters: https://3b1b.com/support
+
+On Arithmetic Codes:
+
+https://jacobfilipp.com/DrDobbs/articles/DDJ/1991/9102/9102a/9102a.htm
+
+https://www.nayuki.io/page/reference-arithmetic-coding
+
+On Asymmetric numeral systems:
+
+https://arxiv.org/abs/0902.0271
+
+https://demonstrations.wolfram.com/DataCompressionUsingAsymmetricNumeralSystems/
+
+https://arxiv.org/pdf/2201.01741v2
+
+https://arxiv.org/pdf/2510.13867
+
+Ilya Sutskever, An Observation on Generalization
+https://www.youtube.com/watch?v=AKMuA_TVz3A&amp;t=24s
+
+A bit on prequential coding:
+https://yidingjiang.github.io/blog/post/curriculum/
+
+Timestamps:
+0:00 - The absurdity of Shannon’s estimate
+6:27 - From text to real numbers
+16:57 - Is this Shannon’s limit?
+20:26 - Reframing pretraining
+22:41 - Arithmetic codes in action
+27:29 - Reflections on “Compression is Intelligence”
+36:30 - Three ways to support
+
+Secret Enscreen Vlog: https://youtu.be/hoX3IiKXT-M
+
+------------------
+
+These animations are largely made using a custom Python library, manim.  See the FAQ comments here:
+https://3b1b.co/faq#manim
+
+Music by Vincent Rubinetti.
+https://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown
+https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u
+
+------------------
+
+3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.
+
+Mailing list: https://3blue1brown.substack.com
+Twitter: https://twitter.com/3blue1brown
+Bluesky: https://bsky.app/profile/3blue1brown.com
+Instagram: https://www.instagram.com/3blue1brown
+Reddit: https://www.reddit.com/r/3blue1brown
+Facebook: https://www.facebook.com/3blue1brown
+Patreon: https://patreon.com/3blue1brown
+Website: https://www.3blue1brown.com</media:description>
+   <media:community>
+    <media:starRating count="32233" average="5.00" min="1" max="5"/>
+    <media:statistics views="1964715"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0IZcjWtWmDA</id>
+  <yt:videoId>0IZcjWtWmDA</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>Encoding the encyclopedia on a rod</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/0IZcjWtWmDA"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-11-17T16:43:03+00:00</published>
+  <updated>2026-11-29T07:36:12+00:00</updated>
+  <media:group>
+   <media:title>Encoding the encyclopedia on a rod</media:title>
+   <media:content url="https://www.youtube.com/v/0IZcjWtWmDA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0IZcjWtWmDA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Full video: https://youtu.be/qbsb9DpdZ6s</media:description>
+   <media:community>
+    <media:starRating count="60637" average="5.00" min="1" max="5"/>
+    <media:statistics views="930051"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V_uq3v6xK-4</id>
+  <yt:videoId>V_uq3v6xK-4</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The Sphere Intersection Puzzle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/V_uq3v6xK-4"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-10-25T14:30:46+00:00</published>
+  <updated>2026-11-24T22:07:33+00:00</updated>
+  <media:group>
+   <media:title>The Sphere Intersection Puzzle</media:title>
+   <media:content url="https://www.youtube.com/v/V_uq3v6xK-4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V_uq3v6xK-4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Part of a series of monthly puzzles
+Early view of some other solutions:
+https://members.3blue1brown.com/posts/solution-to-10-158885046
+https://members.3blue1brown.com/posts/solution-to-sum-156593740</media:description>
+   <media:community>
+    <media:starRating count="10758" average="5.00" min="1" max="5"/>
+    <media:statistics views="370286"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LKrwhjOI8Nc</id>
+  <yt:videoId>LKrwhjOI8Nc</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>There's never been a better time to go into math</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LKrwhjOI8Nc"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-10-16T16:15:20+00:00</published>
+  <updated>2026-10-20T02:30:01+00:00</updated>
+  <media:group>
+   <media:title>There's never been a better time to go into math</media:title>
+   <media:content url="https://www.youtube.com/v/LKrwhjOI8Nc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LKrwhjOI8Nc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sharing a few thoughts on the future of math
+These videos are funded directly by viewers: https://3b1b.co/support
+An equally valuable form of support is to simply share the videos.
+Home page: https://www.3blue1brown.com
+
+If you want a finger on the pulse of how mathematicians are feeling right now, take a look at this post on Proofs and Prompt: 
+https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/
+
+Timestamps
+0:00 - Math student angst
+3:10 - How does math work?
+11:24 - A proof machine
+25:12 - A conjecture machine
+26:59 - A theory machine
+31:31 - If AI is better at everything
+34:58 - The best time to enter math
+
+Secret Endscreen Vlog: https://youtu.be/4GV1qlv_3qU
+
+------------------
+
+These animations are largely made using a custom Python library, manim.  See the FAQ comments here:
+https://3b1b.co/faq#manim
+
+Music by Vincent Rubinetti.
+https://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown
+https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u
+
+------------------
+
+3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.
+
+Mailing list: https://3blue1brown.substack.com
+Twitter: https://twitter.com/3blue1brown
+Bluesky: https://bsky.app/profile/3blue1brown.com
+Instagram: https://www.instagram.com/3blue1brown
+Reddit: https://www.reddit.com/r/3blue1brown
+Facebook: https://www.facebook.com/3blue1brown
+Patreon: https://patreon.com/3blue1brown
+Website: https://www.3blue1brown.com</media:description>
+   <media:community>
+    <media:starRating count="45985" average="5.00" min="1" max="5"/>
+    <media:statistics views="2963174"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ausLKMojXaY</id>
+  <yt:videoId>ausLKMojXaY</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The Phone Number puzzle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ausLKMojXaY"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-09-25T13:35:02+00:00</published>
+  <updated>2026-11-29T20:32:21+00:00</updated>
+  <media:group>
+   <media:title>The Phone Number puzzle</media:title>
+   <media:content url="https://www.youtube.com/v/ausLKMojXaY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ausLKMojXaY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Part of a monthly series of puzzles: https://momath.org/mindbenders/</media:description>
+   <media:community>
+    <media:starRating count="20182" average="5.00" min="1" max="5"/>
+    <media:statistics views="794593"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bRQEWPA832A</id>
+  <yt:videoId>bRQEWPA832A</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The last IMO problem AI could not solve</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/bRQEWPA832A"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-09-18T17:14:08+00:00</published>
+  <updated>2026-11-30T01:14:37+00:00</updated>
+  <media:group>
+   <media:title>The last IMO problem AI could not solve</media:title>
+   <media:content url="https://www.youtube.com/v/bRQEWPA832A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bRQEWPA832A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Full video: https://youtu.be/Nbwv5wHQoj0</media:description>
+   <media:community>
+    <media:starRating count="26322" average="5.00" min="1" max="5"/>
+    <media:statistics views="787256"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Nbwv5wHQoj0</id>
+  <yt:videoId>Nbwv5wHQoj0</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The last IMO problem AI could not solve</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Nbwv5wHQoj0"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-09-18T17:12:53+00:00</published>
+  <updated>2026-11-26T03:07:49+00:00</updated>
+  <media:group>
+   <media:title>The last IMO problem AI could not solve</media:title>
+   <media:content url="https://www.youtube.com/v/Nbwv5wHQoj0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Nbwv5wHQoj0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A beautiful puzzle that eluded AI, and the intuition it requires.
+Check out our virtual career fair: https://3b1b.co/talent
+See new videos early: https://3b1b.co/support
+An equally valuable form of support is to simply share the videos.
+Home page: https://www.3blue1brown.com
+
+Note for the quote at the end: The person who wrote that wanted me to relay a desired edit to the second paragraph, asking that it instead read, &quot;I believe the value of this question as a mathematical discovery is no less real than that of frontier mathematics, albeit different in nature.&quot;
+
+Guest post I referenced on Terry Tao's blog:
+https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/
+
+Evan Chen also wrote up nice solution notes for this problem, along with all the others on that year's test.
+https://web.evanchen.cc/exams/IMO-2025-notes.pdf
+
+The channel Dedekind Cuts has a video about this solution:
+https://youtu.be/fgXg9CdCDcs
+
+Timestamps:
+0:00 - The one that AI missed
+4:09 - Problem statement
+6:45 - Finding the Optimal Construction
+18:51 - A weak lower bound
+23:45 - 3b1b Talent
+24:41 - Proving the Construction is Optimal
+34:08 - One final conjecture
+39:42 - The Erdos-Szkeres Theorem
+45:56 - Reflections on AI in Math
+
+Secret Endscreen Vlog: https://youtu.be/UbHoWA0X1e8
+
+------------------
+
+These animations are largely made using a custom Python library, manim.  See the FAQ comments here:
+https://3b1b.co/faq#manim
+
+Music by Vincent Rubinetti.
+https://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown
+https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u
+
+------------------
+
+3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.
+
+Mailing list: https://3blue1brown.substack.com
+Twitter: https://twitter.com/3blue1brown
+Bluesky: https://bsky.app/profile/3blue1brown.com
+Instagram: https://www.instagram.com/3blue1brown
+Reddit: https://www.reddit.com/r/3blue1brown
+Facebook: https://www.facebook.com/3blue1brown
+Patreon: https://patreon.com/3blue1brown
+Website: https://www.3blue1brown.com</media:description>
+   <media:community>
+    <media:starRating count="33777" average="5.00" min="1" max="5"/>
+    <media:statistics views="3207547"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:rYyJm1tD3d0</id>
+  <yt:videoId>rYyJm1tD3d0</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The jumping pegs puzzle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/rYyJm1tD3d0"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-08-18T14:54:17+00:00</published>
+  <updated>2026-12-01T03:44:21+00:00</updated>
+  <media:group>
+   <media:title>The jumping pegs puzzle</media:title>
+   <media:content url="https://www.youtube.com/v/rYyJm1tD3d0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/rYyJm1tD3d0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Part of a series of monthly puzzles with MoMath.</media:description>
+   <media:community>
+    <media:starRating count="13341" average="5.00" min="1" max="5"/>
+    <media:statistics views="588126"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6XPlmCDNLNc</id>
+  <yt:videoId>6XPlmCDNLNc</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>The 64 sugar cubes puzzle</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6XPlmCDNLNc"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-07-24T15:05:39+00:00</published>
+  <updated>2026-11-30T19:11:37+00:00</updated>
+  <media:group>
+   <media:title>The 64 sugar cubes puzzle</media:title>
+   <media:content url="https://www.youtube.com/v/6XPlmCDNLNc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6XPlmCDNLNc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>See all monthly puzzles: https://momath.org/mindbenders/</media:description>
+   <media:community>
+    <media:starRating count="9367" average="5.00" min="1" max="5"/>
+    <media:statistics views="357919"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GlYgs6v2YfU</id>
+  <yt:videoId>GlYgs6v2YfU</yt:videoId>
+  <yt:channelId>UCYO_jab_esuFRV4b17AJtAw</yt:channelId>
+  <title>Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=GlYgs6v2YfU"/>
+  <author>
+   <name>3Blue1Brown</name>
+   <uri>https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw</uri>
+  </author>
+  <published>2026-07-16T11:56:04+00:00</published>
+  <updated>2026-11-30T19:35:44+00:00</updated>
+  <media:group>
+   <media:title>Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2</media:title>
+   <media:content url="https://www.youtube.com/v/GlYgs6v2YfU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GlYgs6v2YfU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Where the loss function for training LLMs comes from.
+Job opportunities aligned to this audience: https://3b1b.co/talent
+Early views and other perks for supporters: https://3b1b.co/support
+Home page: https://www.3blue1brown.com
+
+Part 1: https://youtu.be/l6DKRf-fAAM
+
+If you want to learn more about Lagrange Multipliers, I made multiple videos and articles for the topic back in my Khan Academy days: https://www.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives/lagrange-multipliers-and-constrained-optimization/v/constrained-optimization-introduction
+
+Manim animations by Aaron Gostein and Grant Sanderson
+NanoGPT animation by Clayton Rabideau
+3d black-box model by Paul Dancstep
+Chess game and Lagrange Multiplier scenes by Nishad Deulkar
+Music by Vince Rubinetti
+
+Timestamps
+
+0:00 - Language trees and zipping
+3:02 - Recap optimal codes
+5:20 - Defining cross-entropy
+8:26 - Intuition and examples
+12:59 - Application to language trees
+14:55 - Pre-training LLMs
+20:38 - What makes this loss function best?
+26:13 - Distillation
+30:12 - 3b1b Talent
+31:35 - KL Divergence
+
+------------------
+
+These animations are largely made using a custom Python library, manim.  See the FAQ comments here:
+https://3b1b.co/faq#manim
+
+Music by Vincent Rubinetti.
+https://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown
+https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u
+
+------------------
+
+3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.
+
+Mailing list: https://3blue1brown.substack.com
+Twitter: https://twitter.com/3blue1brown
+Bluesky: https://bsky.app/profile/3blue1brown.com
+Instagram: https://www.instagram.com/3blue1brown
+Reddit: https://www.reddit.com/r/3blue1brown
+Facebook: https://www.facebook.com/3blue1brown
+Patreon: https://patreon.com/3blue1brown
+Website: https://www.3blue1brown.com</media:description>
+   <media:community>
+    <media:starRating count="24121" average="5.00" min="1" max="5"/>
+    <media:statistics views="1019796"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

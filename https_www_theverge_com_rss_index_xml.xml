@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">The Verge</title>
+	<subtitle type="text">The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.</subtitle>
+
+	<updated>2026-12-11T23:13:05+00:00</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.theverge.com" />
+	<id>https://www.theverge.com/rss/index.xml</id>
+	<link rel="self" type="application/atom+xml" href="https://www.theverge.com/rss/index.xml" />
+
+	<icon>https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&amp;h=150&amp;crop=1</icon>
+		<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[Google’s SynthID Detector is checking for C2PA metadata now]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" />
+			<id>https://www.theverge.com/?p=1055315</id>
+			<updated>2026-12-11T18:13:05-05:00</updated>
+			<published>2026-12-11T18:13:05-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A promotional screenshot of Google’s SynthID Detector showing C2PA metadata" data-caption="" data-portal-copyright="Image: Google" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Now Google's SynthID Detector can also <a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">spot C2PA content credentials</a>, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.</p>
+<p class="wp-block-paragraph">SynthID is a <a href="https://www.theverge.com/2023/8/29/23849107/synthid-google-deepmind-ai-image-detector">Google-developed watermarking approach</a> that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including <a href="https://www.theverge.com/ai-artificial-intelligence/933442/openai-synthid-content-credentials-c2pa-expansion">OpenAI</a>, Nvidia, Kakao, and Apple. <a href="https://www.theverge.com/2024/8/21/24223932/c2pa-standard-verify-ai-generated-images-content-credentials">C2PA content credentials</a> have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Cameron Faulkner</name>
+			</author>
+			
+			<title type="html"><![CDATA[The best microSD Express card for the Switch 2 is the cheapest one you can find]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy" />
+			<id>https://www.theverge.com/?p=676075</id>
+			<updated>2026-12-11T16:31:25-05:00</updated>
+			<published>2026-12-11T16:30:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Deals" /><category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="Nintendo" /><category scheme="https://www.theverge.com" term="Report" /><category scheme="https://www.theverge.com" term="Roundup" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="An image of the Nintendo Switch 2 sitting in its dock, with its Joy-Con 2 controllers in the included cradle, next to the webcam. In the foreground is a Samsung microSD Express card with a magnifying glass graphic focusing on the “EX” insignia, which indicates that it’s an Express model that’s compatible with the Switch 2." data-caption="Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge" data-portal-copyright="Image: Cameron Faulkner / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge	</figcaption>
+</figure>
+<p class="has-text-align-none wp-block-paragraph">Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are <em>significantly </em>faster. They advertise a 4.4x increase in transfer speeds over regular microSD cards.</p>
+
+<p class="has-text-align-none wp-block-paragraph">That speed boost is necessary to load Switch 2 games with more detailed textures and larger worlds than those that are possible on the original Switch. You may not need to buy one immediately, though, unless you expect to fill the Switch 2’s built-in 256GB SSD quickly.</p>
+
+
+
+
+
+
+
+<p class="has-text-align-none wp-block-paragraph">If you want a microSD Express card, you have many options to choose from, all of which offer the same speed and performance. I suggest getting the most affordable card you can find from a brand you trust, just in case anything goes wrong while the warranty is still valid.</p>
+
+<p class="has-text-align-none wp-block-paragraph">Prices for microSD Express cards have been turbulent since the Switch 2’s launch. Initially, we thought they were rather exorbitant — 1TB of extra storage cost $200 at the time — but then they went down a bit. Sadly, like most storage solutions, they are now more expensive due to the ripple effects of RAMageddon. Larger capacities, like 1TB cards, now retail for around <a href="https://www.gamestop.com/gaming-accessories/memory/nintendo-switch-2/products/gamestop-1tb-express-micro-sd-card-for-nintendo-switch-2/419192.html">$300</a>, at a minimum. The same price increases haven’t applied to all smaller-capacity cards, though. Deals often drop the price of the 256GB and 512GB cards below the price of new Switch 2 games, with 256GB cards occasionally going for around $35.</p>
+
+<p class="has-text-align-none wp-block-paragraph">Either way, if you’re in the market for one of these storage expansion cards, we’ve listed the available options below.</p>
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+<div class="product-block"><h3>Samsung microSD Express Card (256GB)</h3>
+<figure class="product-image"><img width="300" height="169" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/Accessories_Samsung_256_SD_Mario_Brand.avif?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/Nintendo-NSW2SSDE256G-Samsung-MicroSD-Switch-2/dp/B0F3VTCZK8/"> <strike>$59.99</strike> $59 at <strong>Amazon (256GB)</strong></a></li><li><a href="https://www.walmart.com/ip/Samsung-microSD-Express-Card-256GB-for-Nintendo-Switch-2/15930663961?classType=REGULAR"> $59 at <strong>Walmart (256GB)</strong></a></li><li><a href="https://www.bestbuy.com/site/nintendo-samsung-microsd-express-card-256gb/6629533.p?skuId=6629533"> $59.99 at <strong>Best Buy (256GB)</strong></a></li></ul></div>
+
+<div class="product-block"><h3>PNY microSD Express card</h3>
+<figure class="product-image"><img width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/pnymicrosd.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/dp/B0F8PF2D1F/"> <strike>$45.99</strike> $36.99 at <strong>Amazon (128GB)</strong></a></li><li><a href="https://www.bhphotovideo.com/c/product/1898088-REG/pny_p_sdu256p31880exp_ge_256gb_microsd_express_uhs_i.html"> <strike>$59.99</strike> $47.99 at <strong>B&amp;H Photo (256GB)</strong></a></li><li><a href="https://www.amazon.com/PNY-microSD-microSDXC-Compatible-Nintendo/dp/B0FM64FPM5/"> <strike>$119.99</strike> $99.99 at <strong>Amazon (512GB)</strong></a></li></ul></div>
+
+<div class="product-block"><h3>onn microSD Express card</h3>
+<figure class="product-image"><img width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/onnmicrosd.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.walmart.com/ip/ONN-MICRO-SD-EXPRESS/15706752314"> $46.77 at <strong>Walmart (256GB)</strong></a></li><li><a href="https://www.walmart.com/ip/ONN-MICRO-SD-EXPRESS/15708762625"> $84.77 at <strong>Walmart (512GB)</strong></a></li></ul></div>
+
+<div class="product-block"><h3>Sandisk microSD Express card</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/sandiskmicrosdexpress.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/gp/product/B0DFQGVLYF/"> <strike>$73.99</strike> $58.99 at <strong>Amazon (256GB)</strong></a></li><li><a href="https://www.amazon.com/SanDisk-512GB-microSD-Express-SDSQXFN-512G-GN4NN/dp/B0DTQ35NH6"> <strike>$166.99</strike> $139.99 at <strong>Amazon (512GB)</strong></a></li></ul></div>
+
+<div class="product-block"><h3>GameStop microSD Express card</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/gamestopmicrosdexpress.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.gamestop.com/gaming-accessories/memory/nintendo-switch-2/products/gamestop-express-micro-sd-card-for-nintendo-switch-2/20008707.html"> $54.99 at <strong>GameStop (256GB)</strong></a></li><li><a href="https://www.gamestop.com/gaming-accessories/memory/nintendo-switch-2/products/gamestop-512gb-express-micro-sd-card-for-nintendo-switch-2/419191.html"> $149.99 at <strong>GameStop (512GB)</strong></a></li><li><a href="https://www.gamestop.com/gaming-accessories/memory/nintendo-switch-2/products/gamestop-1tb-express-micro-sd-card-for-nintendo-switch-2/419192.html"> $299.99 at <strong>GameStop (1TB)</strong></a></li></ul></div>
+
+<div class="product-block"><h3>Lexar microSD Express card</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/lexarmicrosdexpress.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/dp/B0DYB7ZGR3/"> <strike>$129.99</strike> $69.99 at <strong>Amazon (256GB)</strong></a></li><li><a href="https://www.amazon.com/dp/B0DYBW1MNC?th=1"> <strike>$249.99</strike> $183.99 at <strong>Amazon (512GB)</strong></a></li><li><a href="https://www.amazon.com/dp/B0DYB9TNB4/"> <strike>$449.99</strike> $379.99 at <strong>Amazon (1TB)</strong></a></li></ul></div>
+
+<p class="has-text-align-none wp-block-paragraph"><em><strong>Update, December 11th:</strong> Updated to reflect current pricing trends and availability.</em></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jennifer Pattison Tuohy</name>
+			</author>
+			
+			<title type="html"><![CDATA[Matic is making a robot with arms]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser" />
+			<id>https://www.theverge.com/?p=1055093</id>
+			<updated>2026-12-11T15:51:33-05:00</updated>
+			<published>2026-12-11T15:46:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Robot" /><category scheme="https://www.theverge.com" term="Smart Home" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." An accompanying image reveals the robot is about the size of a [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="Matic, the robot vacuum maker, is planning to launch a new robot next spring.﻿ | Image: Matic Robots" data-portal-copyright="Image: Matic Robots" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Matic, the robot vacuum maker, is planning to launch a new robot next spring.﻿ | Image: Matic Robots	</figcaption>
+</figure>
+<p class="wp-block-paragraph">The company behind <a href="https://www.theverge.com/tech/816645/matic-robot-vacuum-review">my favorite robot vacuum</a> is making a robot housekeeper. A video posted to <a href="https://maticrobots.com/droid">Matic's website </a>and <a href="https://x.com/maticrobots/status/2131121751388201384?a=sb2KYcPGksGyHa2FPvw&amp;s=20">social media</a> teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline "A helping hand." </p>
+<p class="wp-block-paragraph">An accompanying image reveals the robot is about the size of a small child, with an oblong body and long white arms that can navigate your house to tidy up toys and other clutter. Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027.</p>
+<img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image_84bccc.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" alt="" title="" data-has-syndication-rights="1" data-caption="&lt;em&gt;The Droid is a new robot housekeeper from US-based Matic Robots.&lt;/em&gt; | Image: Matic Robots" data-portal-copyright="Image: Matic Robots">
+<p class="wp-block-paragraph">"Droid is the next step towards the autonomous housekeeper that eliminates drudgery of home chores," Mehul Nariyawala, president and co-found …</p>
+<p><a href="https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Ryan Waniata</name>
+			</author>
+			
+			<title type="html"><![CDATA[The Verge’s 2026 holiday gift guide]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026" />
+			<id>https://www.theverge.com/?p=1026041</id>
+			<updated>2026-12-11T15:07:14-05:00</updated>
+			<published>2026-12-11T15:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Gift Guides" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Gift guide products in front of a graphic background." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.</p>
+<p>Open <a href="https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026">this post</a> in the browser to view the embed.</p>
+<p class="wp-block-paragraph">This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: <a href="https://repebble.com/index">minimalist smart rings</a>, <a href="https://www.amazon.com/Play-Doh-Blooms-Petite-Flower-Bouquet/dp/B0GJR6WHW1">Play-Doh flowers</a>, <a href="https://www.amazon.com/Akai-Professional-Standalone-Rechargeable-Microphone/dp/B0GNMZB7GB/">sleek beat machines</a> - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptio …</p>
+<p><a href="https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Cameron Faulkner</name>
+			</author>
+			
+			<title type="html"><![CDATA[Resident Evil Requiem is half off for the first time for a few more hours]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox" />
+			<id>https://www.theverge.com/?p=1054984</id>
+			<updated>2026-12-11T14:28:01-05:00</updated>
+			<published>2026-12-11T15:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Deals" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="PC Gaming" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A screenshot from Resident Evil Requiem." data-caption="" data-portal-copyright="Image: Capcom" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic <em><strong>Resident Evil Requiem</strong></em> now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at <a href="https://www.amazon.com/s?k=resident+evil+requiem&amp;crid=31V5BRI1BDJPE&amp;sprefix=resident%2Caps%2C211&amp;ref=nb_sb_ss_p13n-expert-pd-ops-ranker_2_8">Amazon</a> — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offering the digital version of the game for $39.89 on the <a href="https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEM0000000">PlayStation Store</a>, and so is <a href="https://www.nintendo.com/us/store/products/resident-evil-requiem-switch-2/">Nintendo</a>.</p>
+
+<p class="wp-block-paragraph">Not to be left out, the Steam PC version is a touch cheaper than the already-low price by way of <a href="https://www.newegg.com/capcom-resident-evil-requiem/p/N82E16832233319">Newegg</a>. The auto-applying code (<strong>EPF57257</strong>, just in case) brings it down to $31.99. I recently took advantage of this deal.</p>
+
+
+<div class="product-block"><h3>Resident Evil Requiem</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/5f3f4130-0902-4a6a-9493-d5cf307245dd.jpeg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/Resident-Evil-Requiem-Amazon-Exclusive-Nintendo/dp/B0FY9YW365"> <strike>$69.99</strike> $34.99 at <strong>Amazon (PS5)</strong></a></li><li><a href="https://www.amazon.com/Resident-Evil-Requiem-Amazon-Exclusive-Nintendo/dp/B0FY9YW365/"> <strike>$69.99</strike> $34.99 at <strong>Amazon (Nintendo Switch 2)</strong></a></li></ul></div>
+<p class="wp-block-paragraph"><em>Requiem </em>has an interesting dual protagonist structure that makes it different from previous mainline <em>Resident Evil</em> games, and their respective sections vary up the gameplay and camera perspective, too. The game introduces Grace Ashcroft, an FBI analyst who gets in over her head, to put it lightly, while investigating murders of victims who survived the 1998 Raccoon City Incident, which occurred in <em>Resident Evil 2</em>. It’s awesome that the game dives back into the story that helped put it on the map as a mainstay horror franchise.</p>
+
+<p class="wp-block-paragraph">At the 2026 Game Awards, while <em>Requiem </em>didn’t take home any awards, <a href="https://www.theverge.com/games/1054480/requiem-returns">Capcom announced</a> that there’s new story DLC coming March 19th, 2027. It’s called <em>Echoes of Spencer</em>, and it likely will cost extra, though the publisher hasn’t specified the amount.</p>
+
+<h5 class="wp-block-heading">Read our review of <a href="https://www.theverge.com/entertainment/883947/resident-evil-requiem-review-ps5-xbox-switch-2"><em>Resident Evil Requiem</em></a>.</h5>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy" />
+			<id>https://www.theverge.com/?p=1055143</id>
+			<updated>2026-12-11T14:55:45-05:00</updated>
+			<published>2026-12-11T14:55:45-05:00</published>
+			<category scheme="https://www.theverge.com" term="Electric Bikes" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Rideables" /><category scheme="https://www.theverge.com" term="Transportation" />
+							<summary type="html"><![CDATA[Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin-off raised concerns about "recurring operating losses" and "negative cash flows," and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Image: Harley-Davidson / LiveWire" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Electric motorcycle company LiveWire <a href="https://www.livewire.com/the-pulse/latest-news/livewire-group-commences-voluntary-chapter-11-cases-conduct-court-supervised">announced</a> it has filed for Chapter 11 bankruptcy, after saying <a href="https://www.theverge.com/transportation/1023187/harley-davidson-spin-off-livewire-says-theres-substantial-doubt-it-can-continue">in October</a> there was "substantial doubt" it could continue. At the time, the <a href="https://www.theverge.com/2021/5/10/22428750/harley-davidson-livewire-electric-motorcycle-brand">Harley-Davidson spin-off</a> raised concerns about "recurring operating losses" and "negative cash flows," and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire and its subsidiaries, including its STACYC electric balance bike business, said in a <a href="https://www.livewire.com/the-pulse/latest-news/livewire-group-commences-voluntary-chapter-11-cases-conduct-court-supervised">press release</a> on Thursday that the company now plans to sell "substantially all of LiveWire's assets."</p>
+<p class="wp-block-paragraph">Harley-Davidson has an agreement to buy some of those assets, which could includ …</p>
+<p><a href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Brad Bourque</name>
+			</author>
+			
+			<title type="html"><![CDATA[Amazon’s newest Kindles just received their first big discount]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale" />
+			<id>https://www.theverge.com/?p=1054892</id>
+			<updated>2026-12-11T14:05:53-05:00</updated>
+			<published>2026-12-11T14:05:53-05:00</published>
+			<category scheme="https://www.theverge.com" term="Deals" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="The entry-level Kindle and the larger Kindle Paperwhite stacked on top of one another. | Photo: Amelia Holowaty Krales / The Verge" data-portal-copyright="Photo: Amelia Holowaty Krales / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	The entry-level Kindle and the larger Kindle Paperwhite stacked on top of one another. | Photo: Amelia Holowaty Krales / The Verge	</figcaption>
+</figure>
+<p class="wp-block-paragraph">Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard <strong>Kindle</strong>, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at <a href="https://www.amazon.com/dp/B0FXJ8VZ39/?th=1">Amazon</a> and <a href="https://www.bestbuy.com/product/amazon-kindle-16gb-now-thinner-lighter-and-faster-6-display-2026-graphite/J39TLS9763">Best Buy</a>. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for $159.99 via the same retailers (<a href="https://www.amazon.com/dp/B0FZD5SKRS">Amazon</a>, <a href="https://www.bestbuy.com/product/amazon-kindle-32gb-2026-release-thinner-aluminum-design-6-display-no-ads-2026-alpine-sky/J39TLS9747">Best Buy</a>). We prefer the latter, especially at the lower price point, but if you want to splurge, you can also grab the latest <strong>Kindle Paperwhite</strong> for $30 off at <a href="https://www.amazon.com/dp/B0CTMS2G6S?th=1">Amazon</a>, <a href="https://www.target.com/p/amazon-kindle-paperwhite-16gb-now-thinner-and-lighter-7-34-display-warm-light-graphite/-/A-95011300">Target</a>, and <a href="https://www.bestbuy.com/product/amazon-kindle-paperwhite-16gb-2026-release-thinnest-and-lightest-7-display-warm-light-2026-graphite/J39TLSRCQC/sku/6693462">Best Buy</a>, bringing the starting price down to $169.99.</p>
+<div class="product-block"><h3>Amazon Kindle (2026)</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/kindle1.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/dp/B0FXJ8VZ39/"> <strike>$149.99</strike> $119.99 at <strong>Amazon (with ads)</strong></a></li><li><a href="https://www.bestbuy.com/product/amazon-kindle-16gb-now-thinner-lighter-and-faster-6-display-2026-graphite/J39TLS9763"> <strike>$149.99</strike> $119.99 at <strong>Best Buy (with ads)</strong></a></li><li><a href="https://www.target.com/p/amazon-kindle-16gb-now-thinner-lighter-and-faster-6-34-display-ube/-/A-95011296"> <strike>$149.99</strike> $119.99 at <strong>Target (with ads)</strong></a></li></ul></div><div class="product-block"><h3>Kindle Paperwhite (2026)</h3>
+<figure class="product-image"><img loading="lazy" width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?w=300" class="attachment-medium size-medium" alt="A green e-reader on top of a stack of magazines." /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/dp/B0GHTD6Q5C/"> <strike>$199.99</strike> $169.99 at <strong>Amazon (with ads)</strong></a></li><li><a href="https://www.bestbuy.com/product/amazon-kindle-paperwhite-16gb-2026-release-now-thinner-and-lighter-7-display-warm-light-2026-graphite/J39TLSRCQC/sku/6693462"> <strike>$199.99</strike> $169.99 at <strong>Best Buy (with ads)</strong></a></li><li><a href="https://www.target.com/p/amazon-kindle-paperwhite-16gb-now-thinner-and-lighter-7-34-display-warm-light-graphite/-/A-95011300"> <strike>$199.99</strike> $169.99 at <strong>Target (with ads)</strong></a></li></ul></div>
+<p class="wp-block-paragraph">My colleague David Pierce <a href="https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review">recently spent time with the latest Kindle family</a> and came away impressed by one of the largest generational upgrades in recent memory. Both models are thinner and lighter than their predecessors, with a more refined build quality that’s evident when you sit down to read. Page-turning buttons still require an extra accessory, sadly, and their processor isn’t all that fast, but both are built for years of daily use. </p>
+
+
+
+
+
+<p class="wp-block-paragraph">Though it’s more expensive, the Kindle Paperwhite has a few advantages over the base model. It carries an IPX8 rating, which is enough water and dust protection for reading at the beach (it can even survive a dunk in the pool or tub). The screen features the same 300ppi resolution, but it’s noticeably larger at seven inches, compared to the six-inch display on the base model. The Paperwhite also saw more improvements than the regular Kindle this time around. The power button has moved to the top-right edge where you’re less likely to brush it by accident, and the improved front reading light offers a wider, more natural color temperature range. </p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Emma Roth</name>
+			</author>
+			
+			<title type="html"><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" />
+			<id>https://www.theverge.com/?p=1054987</id>
+			<updated>2026-12-11T16:05:42-05:00</updated>
+			<published>2026-12-11T14:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="OpenAI" />
+							<summary type="html"><![CDATA[OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="An image of the Earth that says “Introducing GPT-6.3 Astra”" data-caption="" data-portal-copyright="Image: OpenAI" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">OpenAI is <a href="https://openai.com/index/introducing-gpt-6-3-astra/">rolling out GPT-6.3 Astra</a>, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra</a> can process this information directly.</p>
+<p class="wp-block-paragraph">The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and  …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Tom Warren</name>
+			</author>
+			
+			<title type="html"><![CDATA[This is Microsoft’s new Windows 11 wallpaper]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper" />
+			<id>https://www.theverge.com/?p=1035358</id>
+			<updated>2026-12-11T13:10:38-05:00</updated>
+			<published>2026-12-11T13:10:38-05:00</published>
+			<category scheme="https://www.theverge.com" term="Microsoft" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Windows" />
+							<summary type="html"><![CDATA[Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Image: Microsoft" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Earlier this month <a href="https://www.theverge.com/tech/1027621/where-is-windows-12-notepad">I revealed</a> that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off <a href="https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/">its new collection</a> of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the Microsoft Store: The <a href="https://apps.microsoft.com/collections/curated/MerchandiserContent/Apps/Primary/WindowTheme/Windows2026WallpaperCollection1210/_Windows2026WallpaperCollection1210?hl=en-us&amp;gl=US">"Dreamscape"</a> themes for consumer PCs, <a href="https://apps.microsoft.com/collections/curated/MerchandiserContent/Apps/Primary/WindowTheme/Windows2026WallpaperCollection1210/_Windows2026WallpaperCollection1210?hl=en-us&amp;gl=US">"Horizons"</a> for commercial "experiences," and wallpapers <a href="https://apps.microsoft.com/collections/curated/MerchandiserContent/Apps/Primary/WindowTheme/DesignedbySurface1210/_DesignedbySurface1210?hl=en-us&amp;gl=US">designed for Surface devices</a>.</p>
+<img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Untitled-Design-3-1-1024x230-1.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" alt="Images of Microsoft&apos;s new Windows 11 wallpapers." title="Images of Microsoft&apos;s new Windows 11 wallpapers." data-has-syndication-rights="1" data-caption="&lt;p&gt;&lt;em&gt;From left to right: a Dreamscape wallpaper, a Horizon wallpaper, and a Surface wallpaper.&lt;/em&gt;&lt;/p&gt; | Image: Microsoft" data-portal-copyright="Image: Microsoft">
+<p class="wp-block-paragraph">Microsoft used Bloom to market Windows 11 heavily during its launch phase, with <a href="https://www.theverge.com/tldr/2021/10/5/22711189/microsoft-windows-11-ice-cream-free-mikey-likes-it-nyc">"Bloomberry" ice cream</a> and the wallpaper gracing the famous Times Square sc …</p>
+<p><a href="https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Andrew Liszewski</name>
+			</author>
+			
+			<title type="html"><![CDATA[Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google" />
+			<id>https://www.theverge.com/?p=1054770</id>
+			<updated>2026-12-11T16:37:57-05:00</updated>
+			<published>2026-12-11T13:09:24-05:00</published>
+			<category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Logitech" /><category scheme="https://www.theverge.com" term="Smart Home" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="The Logitech Harmony Elite remote next to the Harmony Hub." data-caption="" data-portal-copyright="Photo: Chris Ziegler / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Over the past two days the <a href="https://www.reddit.com/r/logitechharmony/" data-type="link" data-id="https://www.reddit.com/r/logitechharmony/">Logitech Harmony subreddit</a> has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on.</p>
+<p class="wp-block-paragraph"><a href="https://status.logitech.com/incidents/fl531xycv6v2">According to a December 9th update</a> shared to a <a href="https://status.logitech.com/">support page on Logitech's website</a> that lists the current status of its various online services, the company had performed "urgent system maintenance" two days ago and was "actively working to restore full service as quickly as possible." However, features like sett …</p>
+<p><a href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+	</feed>
