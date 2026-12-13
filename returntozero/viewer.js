@@ -13,6 +13,8 @@ const SPEEDS = [0.75, 1, 1.5, 2];
 const pad = (i) => String(i + 1).padStart(2, '0');
 const src = (i) => `pages/${pad(i)}.jpg`;
 const pageTop = (i) => i * (PH + GAP);
+// the trailer sits above page 1 as part of the strip: a 16:9 video the strip's width, a label over it and a gap below
+const HEAD = Math.round(PW * 9 / 16) + 60 + 110;
 const $ = (id) => document.getElementById(id);
 const DEBUG = location.search.includes('debug');
 let fpsN = 0;
@@ -54,7 +56,7 @@ const sMin = () => sFit * 0.45, sMax = () => Math.max(sFit * 4, 2.2);
 function clampView(v) {
   v.s = clamp(v.s, sMin(), sMax());
   const halfH = vh / 2 / v.s, halfW = vw / 2 / v.s;
-  const minY = halfH - 64 / v.s, maxY = DOC_H - halfH + 96 / v.s;
+  const minY = halfH - 64 / v.s - HEAD, maxY = DOC_H - halfH + 96 / v.s;
   v.cy = minY > maxY ? DOC_H / 2 : clamp(v.cy, minY, maxY);
   v.cx = PW / 2 <= halfW ? 0 : clamp(v.cx, -PW / 2 + halfW, PW / 2 - halfW);
   return v;
@@ -185,8 +187,21 @@ function draw() {
   renderer.clear();
   renderer.render(bgScene, bgCam);
   renderer.render(scene, camera);
+  placeEmbed();
   afterMove();
 }
+
+// the trailer embed follows the strip: same width, same scroll, same zoom; paused once it leaves the screen
+const embed = $('embed'), tvid = $('trailerVid');
+function placeEmbed() {
+  if (!embed) return;
+  const w = PW * view.s, vt = vh / 2 + (-HEAD + 60 - view.cy) * view.s;        // the video's top edge on screen
+  const top = vt - 44, bottom = vt + w * 9 / 16 + 30;                          // label above it, credit below
+  if (bottom < 0 || top > vh) { embed.style.visibility = 'hidden'; if (!tvid.paused) tvid.pause(); return; }
+  embed.style.visibility = 'visible'; embed.style.width = w + 'px';
+  embed.style.transform = `translate(${vw / 2 + (-PW / 2 - view.cx) * view.s}px, ${top}px)`;
+}
+if (embed) embed.addEventListener('wheel', (e) => { e.preventDefault(); canvas.dispatchEvent(new WheelEvent('wheel', e)); }, { passive: false });
 
 // ---------- after every move: page label, scrubber, textures, saved position
 let currentPage = 0, saveTimer = 0;
@@ -494,6 +509,7 @@ $('full').onclick = toggleFull;
 $('helpBtn').onclick = () => $('help').classList.add('open');
 $('help').onclick = () => $('help').classList.remove('open');
 $('speed').onclick = () => cycleSpeed(1);
+$('trailerBtn').onclick = () => { interrupt(); tweenTo(clampView({ cx: 0, cy: -1e9, s: sFit }), reduceMotion ? 0.01 : 0.9); };
 $('replay').onclick = () => { endcard(false); view.cy = 0; clampView(view); director.i = 0; director.start(false); };
 function cycleSpeed(dir) {
   director.speed = SPEEDS[(SPEEDS.indexOf(director.speed) + dir + SPEEDS.length) % SPEEDS.length];
@@ -557,7 +573,7 @@ addEventListener('resize', () => {
 document.addEventListener('visibilitychange', () => { if (document.hidden && director.playing) director.stop(); });
 
 measure();
-view.s = sFit; view.cy = vh / 2 / view.s - 64 / view.s;
+view.s = sFit; view.cy = vh / 2 / view.s - 64 / view.s - HEAD;    // open at the very top: the trailer, then page 1
 try {
   const saved = JSON.parse(localStorage.getItem('rtz.pos') || 'null');
   if (saved && saved.f > 0.01 && saved.f < 0.985) {

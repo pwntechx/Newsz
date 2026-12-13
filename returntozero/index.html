@@ -119,16 +119,12 @@
     .hide-sm{display:none;}
     .credit{bottom:calc(104px + env(safe-area-inset-bottom));}
   }
-  /* the trailer: shown first on a visit, before the reader; the TRAILER pill brings it back */
-  .trailer{position:fixed; inset:0; z-index:12; display:grid; place-items:center; background:rgba(4,5,9,.94); opacity:0; pointer-events:none; transition:opacity .45s;}
-  .trailer.open{opacity:1; pointer-events:auto;}
-  .trailer .box{width:min(960px,94vw); text-align:center;}
-  .trailer .k{font-family:var(--mono); font-size:11px; letter-spacing:.24em; color:var(--accent); margin-bottom:12px;}
-  .trailer video{display:block; width:100%; aspect-ratio:16/9; background:#000; border:1px solid var(--line-2); border-radius:12px; box-shadow:0 0 70px rgba(109,91,208,.28);}
-  .trailer .row{display:flex; gap:10px; justify-content:center; margin-top:16px; flex-wrap:wrap;}
-  .trailer button{font-family:var(--mono); font-size:12.5px; padding:11px 16px; border-radius:10px; border:1px solid var(--line-2); background:rgba(167,139,250,.08); color:var(--ink); cursor:pointer;}
-  .trailer button.go{background:rgba(167,139,250,.22); color:#fff; border-color:var(--accent);}
-  .trailer .note{margin-top:10px; font-family:var(--mono); font-size:10px; color:var(--faint);}
+  /* the trailer, embedded above page 1: positioned by viewer.js so it scrolls and zooms with the pages */
+  .embed{position:fixed; left:0; top:0; z-index:2; visibility:hidden; will-change:transform;}
+  .embed .k{height:44px; display:flex; align-items:flex-end; justify-content:center; padding-bottom:10px; box-sizing:border-box;
+            font-family:var(--mono); font-size:11px; letter-spacing:.24em; color:var(--accent);}
+  .embed video{display:block; width:100%; aspect-ratio:16/9; background:#000; border:1px solid var(--line-2); border-radius:10px; box-shadow:0 0 60px rgba(109,91,208,.25);}
+  .embed .note{text-align:center; margin-top:8px; font-family:var(--mono); font-size:10px; color:var(--faint);}
   .pill.trl{cursor:pointer; margin-right:8px;}
   @media (prefers-reduced-motion: reduce){ .hud,.drawer,.toast,.endcard{transition:none;} .loader .bar i{animation:none; width:100%;} }
 </style>
@@ -142,7 +138,7 @@
     <div class="series">RETURN <span>TO</span> ZERO</div>
     <div class="page" id="pageLabel" aria-live="polite">EPISODE 1</div>
   </div>
-  <button class="pill trl" id="trailerBtn" aria-label="Watch the trailer">▶ TRAILER</button>
+  <button class="pill trl" id="trailerBtn" aria-label="Scroll up to the trailer">▶ TRAILER</button>
   <span class="pill">EP · 01</span>
 </div>
 
@@ -198,40 +194,16 @@
     <kbd>[</kbd><kbd>]</kbd>auto-read speed · <kbd>F</kbd>fullscreen · <kbd>P</kbd>pages
   </div>
 </div>
-<div class="trailer" id="trailer" role="dialog" aria-modal="true" aria-label="Return to Zero trailer">
-  <div class="box">
-    <div class="k">RETURN TO ZERO · OFFICIAL TRAILER</div>
-    <video id="trailerVid" controls playsinline preload="metadata" poster="trailer/poster.jpg">
-      <source src="trailer/trailer.mp4" type="video/mp4">
-    </video>
-    <div class="row"><button class="go" id="trailerRead">READ EPISODE 1 →</button></div>
-    <div class="note">AI-GENERATED VIDEO</div>
-  </div>
+<div class="embed" id="embed" aria-label="Return to Zero trailer">
+  <div class="k">RETURN TO ZERO · OFFICIAL TRAILER</div>
+  <video id="trailerVid" controls playsinline preload="metadata" poster="trailer/poster.jpg">
+    <source src="trailer/trailer.mp4" type="video/mp4">
+  </video>
+  <div class="note">AI-GENERATED VIDEO</div>
 </div>
 <div class="loader" id="loader"><div class="box"><div class="logo">RETURN <span>TO</span> ZERO</div><div class="bar"><i></i></div></div></div>
 <noscript><div class="fallback" id="nos"></div><style>.loader{display:none}</style><p style="text-align:center">This reader needs JavaScript. The pages are in the <a href="pages/">pages</a> folder.</p></noscript>
 
-<script>
-// The trailer opens once per visit before the reader (not again on reload in the same tab), and from the
-// TRAILER pill any time. While it's open it takes the keyboard, so Space plays the video instead of auto-read.
-(() => {
-  const t = document.getElementById('trailer'), v = document.getElementById('trailerVid');
-  const open = () => { t.classList.add('open'); setTimeout(() => document.getElementById('trailerRead').focus(), 50); };
-  const close = () => { t.classList.remove('open'); v.pause(); document.getElementById('stage').focus(); };
-  document.getElementById('trailerBtn').onclick = open;
-  document.getElementById('trailerRead').onclick = close;
-  t.addEventListener('click', (e) => { if (e.target === t) close(); });
-  v.addEventListener('ended', () => document.getElementById('trailerRead').focus());
-  addEventListener('keydown', (e) => {
-    if (!t.classList.contains('open')) return;
-    if (e.key === 'Escape') close();
-    else if (e.key === ' ' && e.target !== v) { e.preventDefault(); v.paused ? v.play() : v.pause(); }
-    e.stopImmediatePropagation();
-  }, true);
-  let seen = false; try { seen = sessionStorage.getItem('rtzTrailer') === '1'; sessionStorage.setItem('rtzTrailer', '1'); } catch (_) {}
-  if (!seen && !/[?&]read\b/.test(location.search)) open();
-})();
-</script>
 <script type="module" src="viewer.js"></script>
 </body>
 </html>
