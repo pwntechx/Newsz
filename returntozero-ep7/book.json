@@ -1,7 +1,7 @@
 {
   "title": "Return to Zero",
   "subtitle": "Episode 7",
-  "pages": 34,
+  "pages": 35,
   "pageWidth": 1120,
   "pageHeight": 2240,
   "pagePattern": "pages/{n}.jpg",
@@ -40,7 +40,8 @@
     "Episode 7 \u00b7 Page 31",
     "Episode 7 \u00b7 Page 32",
     "Episode 7 \u00b7 Page 33",
-    "Episode 7 \u00b7 Page 34"
+    "Episode 7 \u00b7 Page 34",
+    "Episode 7 \u00b7 Page 35"
   ],
   "trailer": null,
   "trailerPoster": null,
