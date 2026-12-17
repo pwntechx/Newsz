@@ -27,6 +27,7 @@ A shot is `x0,y0,x1,y1[>ex0,ey0,ex1,ey1][@pace][#fx]` in page pixels (pages are 
 | `r` | red pulse | danger, rage, a countdown that matters |
 | `x` | faded memory | flashbacks, blurry sight, stone (Medusa) |
 | `f` | white flash | reveals, power transfers, blinding light |
+| `t` | toxic green pulse | poison, gas, jungle, the AI glove's system alerts |
 
 Tints carry across shots that share the same flag, so a scene stays in one mood.
 
@@ -47,6 +48,17 @@ Tints carry across shots that share the same flag, so a scene stays in one mood.
 - **A mid-page end card:** a slow slide onto the card at `@1.5`; it may sit wider than 680 px.
 - **An episode's last page:** everything slow and cold (`c~`, `@1.4` to `@1.8`), ending on the widest calm shot.
 - **Don't repeat a page's ending shape.** If the last page ended on a bubble then a face, end this one with one sideways slide from the bubble to the face.
+- **A HUD list or system screen:** open tight on its first line at 3.2x, then pull out to the whole screen at `@1.5`. Two 500-wide boxes stay at 2.0x and barely move, so start small.
+- **A system interrupt** (VIRAL LOAD, NO., a warning): `tf!` or `cf!`, fast `@0.8`.
+- **A comedy insult or embarrassing readout:** hold it in red, then a blushing face with `w!`.
+- **A tempter or a demon whispering:** `rd~`, a slow creep in.
+- **Money shown big** (a payout, a BTC charge): gold `g`, and `gf!` on the number that hurts.
+- **A cost that lands as a gut punch** (years, debt): `cd!`.
+- **A choice between two options:** slide sideways from one option to the other.
+- **A field of many items** (mushrooms, a feast): one slow pan at `@1.5` to `@1.6`, `t~` or `w~` by mood.
+- **A warm human scene** (a shared meal, a first connection): `w` throughout, end on the caption with `w~` instead of cold.
+- **A morning-after empty room:** pan from the empty space to the person, `c~`, then the screen or note that explains it.
+- **Black at the side of a shot:** a start box against the page's left or right edge shows black beside the panel. Keep the start box's centre at least 180 px from either edge (widen it inward).
 - **Reading coordinates:** read positions against the grid labels on the pageview, not raw image pixels.
 - **Crowded pages are dense on purpose.** Explore them shot by shot; never simplify them.
 

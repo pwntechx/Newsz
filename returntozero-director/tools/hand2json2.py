@@ -1,5 +1,5 @@
 # usage: hand2json2.py HAND.txt PAGESDIR OUT.json [DBGDIR]
-# line: NN item item ...   item: x0,y0,x1,y1[>ex0,ey0,ex1,ey1][@pace][#fx]  fx: ! shake ~ smooth w warm c cold v violet g gold d dark r red-pulse x faded f flash   (played in written order)
+# line: NN item item ...   item: x0,y0,x1,y1[>ex0,ey0,ex1,ey1][@pace][#fx]  fx: ! shake ~ smooth w warm c cold v violet g gold d dark r red-pulse x faded f flash t toxic-green   (played in written order)
 import sys, json, os
 import numpy as np
 from PIL import Image, ImageDraw

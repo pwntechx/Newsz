@@ -42,7 +42,7 @@ const easeSine = (t) => 0.5 - 0.5 * Math.cos(Math.PI * t);
 // ---------- renderer (or a plain image strip when WebGL is unavailable)
 const canvas = $('stage');
 
-// ---------- scene fx, cued per beat: w warm, c cold, v violet, g gold glow, d dark vignette, r red pulse, x faded memory, f white flash
+// ---------- scene fx, cued per beat: w warm, c cold, v violet, g gold glow, d dark vignette, r red pulse, x faded memory, f white flash, t toxic green
 const FX = (() => {
   const css = document.createElement('style');
   css.textContent = `.fxl{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity 1.2s ease}
@@ -54,11 +54,14 @@ const FX = (() => {
 .fx-r{background:radial-gradient(ellipse at 50% 50%,transparent 35%,rgba(210,0,30,.9) 100%);mix-blend-mode:multiply}
 .fx-r.on{animation:fxpulse 1.1s ease-in-out infinite}
 @keyframes fxpulse{0%,100%{opacity:.3}50%{opacity:.75}}
+.fx-t{background:radial-gradient(ellipse at 50% 60%,rgba(120,255,60,.55),rgba(40,200,40,.35) 60%,rgba(0,60,0,.6) 100%);mix-blend-mode:soft-light}
+.fx-t.on{animation:fxtox 2.4s ease-in-out infinite}
+@keyframes fxtox{0%,100%{opacity:.35}50%{opacity:.6}}
 .fx-f{background:#fff;transition:opacity .55s ease-out}
 #stage{transition:filter 1.2s ease}`;
   document.head.appendChild(css);
-  const lvl = { w: 0.5, c: 0.45, v: 0.45, g: 0.4, d: 0.9, r: 0.5 }, el = {};
-  for (const k of 'wcvgdrf') { const d = document.createElement('div'); d.className = 'fxl fx-' + k; document.body.appendChild(d); el[k] = d; }
+  const lvl = { w: 0.5, c: 0.45, v: 0.45, g: 0.4, d: 0.9, r: 0.5, t: 0.5 }, el = {};
+  for (const k of 'wcvgdrtf') { const d = document.createElement('div'); d.className = 'fxl fx-' + k; document.body.appendChild(d); el[k] = d; }
   return {
     set(fx) {
       fx = fx || '';
