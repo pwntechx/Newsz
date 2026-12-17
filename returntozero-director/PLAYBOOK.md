@@ -39,6 +39,15 @@ Tints carry across shots that share the same flag, so a scene stays in one mood.
 - **A timer or a number:** open on the digits, slide to the person it affects.
 - **A quiet moment:** slow it down (`@1.2` to `@1.4`) and use `~`.
 - **The page's last caption:** the final shot, wide, held longest, usually `~`.
+- **A wordless action page:** fast slides (`@0.8` to `@0.9`) that follow the direction of motion, with `!` on each hit.
+- **A frenzy grid of small panels:** pan sideways across each row at `@0.8`, red pulse `r` on the screams, end on the loudest caption.
+- **A wide scenery panel (a burning town, an army, a sky):** one slow glide `@1.3` to `@1.4` with `~`, so the reader takes it in.
+- **A god or a constellation appears:** open on its eyes or its symbol, slide out slowly (`@1.2` to `@1.3`), `cf~` or `gf~`.
+- **A title drop in dialogue** (like "Still at zero"): hold it longest on the page, `@1.5`, gold `g~`.
+- **A mid-page end card:** a slow slide onto the card at `@1.5`; it may sit wider than 680 px.
+- **An episode's last page:** everything slow and cold (`c~`, `@1.4` to `@1.8`), ending on the widest calm shot.
+- **Don't repeat a page's ending shape.** If the last page ended on a bubble then a face, end this one with one sideways slide from the bubble to the face.
+- **Reading coordinates:** read positions against the grid labels on the pageview, not raw image pixels.
 - **Crowded pages are dense on purpose.** Explore them shot by shot; never simplify them.
 
 ## Tools (tools/)
