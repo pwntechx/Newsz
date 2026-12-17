@@ -274,7 +274,8 @@ const director = {
     this.beats = [];
     for (let p = 0; p < N; p++) {
       const list = (cells[pad(p)] || [[0, 0, PW, PH, 0.1]]).slice().sort((a, b) => a[1] - b[1] || a[0] - b[0]);
-      for (const [x0, y0, x1, y1, text] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text });
+      for (const [x0, y0, x1, y1, text, sl] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text,
+        slide: Array.isArray(sl) ? { x0: sl[0] - PW / 2, x1: sl[2] - PW / 2, y0: pageTop(p) + sl[1], y1: pageTop(p) + sl[3] } : null });
       const lastY = Math.max(...list.map((c) => c[3]));
       if (lastY < PH - 60) this.beats.push({ page: p, x0: -PW / 2, x1: PW / 2, y0: pageTop(p) + Math.max(0, lastY - 240), y1: pageTop(p) + PH, text: 0.12, tail: true });
     }
@@ -287,7 +288,7 @@ const director = {
     for (const b of this.beats) {
       const w = b.x1 - b.x0, h = b.y1 - b.y0;
       const sCell = Math.min(vw * 0.94 / w, vh * 0.9 / h), sW = vw * 0.96 / w;
-      if (b.tail || sCell >= READ || sCell >= sFit * 1.9) { shots.push({ ...b }); continue; }
+      if (b.slide || b.tail || sCell >= READ || sCell >= sFit * 1.9) { shots.push({ ...b }); continue; }   // slide beats are directed shots: never split
       if (sW >= READ) { shots.push({ ...b, minS: READ }); continue; }             // fits across: slow vertical pan
       const sc = Math.min(READ, sFit * 2.4);
       const Vw = vw * 0.96 / sc, Vh = vh * 0.86 / sc;
@@ -303,6 +304,15 @@ const director = {
     this.shots = shots; this.lw = vw; this.lh = vh;
   },
   planFor(b) {
+    if (b.slide && !reduceMotion) {                        // early zoom, then slide: open tight on a detail, then travel to reveal the scene
+      const fit = (r, hi) => clamp(Math.min(vw * 0.94 / (r.x1 - r.x0), vh * 0.9 / (r.y1 - r.y0)), sFit * 0.95, hi);
+      const sA = fit(b, Math.max(sFit * 3.2, 0.9)), sB = fit(b.slide, Math.max(sFit * 2.0, 0.56));
+      const start = { cx: (b.x0 + b.x1) / 2, cy: (b.y0 + b.y1) / 2, s: sA };
+      const end = clampView({ cx: (b.slide.x0 + b.slide.x1) / 2, cy: (b.slide.y0 + b.slide.y1) / 2, s: sB });
+      const travel = Math.hypot(end.cx - start.cx, end.cy - start.cy) * Math.sqrt(sA * end.s);
+      const dur = clamp(2.4 + travel / 240 + b.text * 12, 2.8, 8) / this.speed;
+      return { start, end, dur, pan: true };
+    }
     const w = b.x1 - b.x0, h = b.y1 - b.y0, cx = (b.x0 + b.x1) / 2;
     let s = clamp(Math.min(vw * 0.94 / w, vh * 0.9 / h), Math.max(sFit * 0.95, b.minS || 0), Math.max(sFit * 2.0, b.minS || 0));
     if (h * s > vh * 0.92) {                                // taller than the screen: read it as a slow pan
