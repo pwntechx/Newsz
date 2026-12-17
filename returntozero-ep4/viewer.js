@@ -41,6 +41,37 @@ const easeSine = (t) => 0.5 - 0.5 * Math.cos(Math.PI * t);
 
 // ---------- renderer (or a plain image strip when WebGL is unavailable)
 const canvas = $('stage');
+
+// ---------- scene fx, cued per beat: w warm, c cold, v violet, g gold glow, d dark vignette, r red pulse, x faded memory, f white flash
+const FX = (() => {
+  const css = document.createElement('style');
+  css.textContent = `.fxl{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity 1.2s ease}
+.fx-w{background:rgb(255,150,60);mix-blend-mode:soft-light}
+.fx-c{background:rgb(50,100,255);mix-blend-mode:soft-light}
+.fx-v{background:rgb(150,60,255);mix-blend-mode:soft-light}
+.fx-g{background:radial-gradient(ellipse at 50% 50%,rgba(255,214,120,.9),rgba(255,180,60,.25) 55%,transparent 80%);mix-blend-mode:screen}
+.fx-d{background:radial-gradient(ellipse at 50% 50%,transparent 38%,rgba(0,0,0,.85) 100%)}
+.fx-r{background:radial-gradient(ellipse at 50% 50%,transparent 35%,rgba(210,0,30,.9) 100%);mix-blend-mode:multiply}
+.fx-r.on{animation:fxpulse 1.1s ease-in-out infinite}
+@keyframes fxpulse{0%,100%{opacity:.3}50%{opacity:.75}}
+.fx-f{background:#fff;transition:opacity .55s ease-out}
+#stage{transition:filter 1.2s ease}`;
+  document.head.appendChild(css);
+  const lvl = { w: 0.5, c: 0.45, v: 0.45, g: 0.4, d: 0.9, r: 0.5 }, el = {};
+  for (const k of 'wcvgdrf') { const d = document.createElement('div'); d.className = 'fxl fx-' + k; document.body.appendChild(d); el[k] = d; }
+  return {
+    set(fx) {
+      fx = fx || '';
+      for (const k in lvl) { const on = fx.includes(k); el[k].classList.toggle('on', on && !reduceMotion); el[k].style.opacity = on ? lvl[k] : 0; }
+      canvas.style.filter = fx.includes('x') ? 'saturate(.35) sepia(.25) brightness(.95)' : '';
+    },
+    hit(fx) {
+      if (!fx || !fx.includes('f') || reduceMotion) return;
+      const f = el.f; f.style.transition = 'none'; f.style.opacity = 0.85; void f.offsetWidth; f.style.transition = ''; f.style.opacity = 0;
+    },
+    clear() { this.set(''); }
+  };
+})();
 let renderer;
 try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'low-power' });
@@ -274,7 +305,7 @@ const director = {
     this.beats = [];
     for (let p = 0; p < N; p++) {
       const list = (cells[pad(p)] || [[0, 0, PW, PH, 0.1]]).slice();   // directed order: beats play in the order written
-      for (const [x0, y0, x1, y1, text, sl, pace] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text, pace: pace || 1,
+      for (const [x0, y0, x1, y1, text, sl, pace, fx] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text, pace: pace || 1, fx: fx || '',
         slide: Array.isArray(sl) ? { x0: sl[0] - PW / 2, x1: sl[2] - PW / 2, y0: pageTop(p) + sl[1], y1: pageTop(p) + sl[3] } : null });
       const lastY = Math.max(...list.map((c) => c[3]));
       if (lastY < PH - 60) this.beats.push({ page: p, x0: -PW / 2, x1: PW / 2, y0: pageTop(p) + Math.max(0, lastY - 240), y1: pageTop(p) + PH, text: 0.12, tail: true });
@@ -297,7 +328,7 @@ const director = {
         const cy = rows === 1 ? (b.y0 + b.y1) / 2 : lerp(b.y0 + Vh / 2, b.y1 - Vh / 2, r / (rows - 1));
         for (let c = 0; c < cols; c++) {
           const cx = cols === 1 ? (b.x0 + b.x1) / 2 : lerp(b.x0 + Vw / 2, b.x1 - Vw / 2, c / (cols - 1));
-          shots.push({ page: b.page, x0: cx - Vw / 2, x1: cx + Vw / 2, y0: cy - Vh / 2, y1: cy + Vh / 2, text: b.text / n * 1.6, minS: sc, sub: true, pace: b.pace });
+          shots.push({ page: b.page, x0: cx - Vw / 2, x1: cx + Vw / 2, y0: cy - Vh / 2, y1: cy + Vh / 2, text: b.text / n * 1.6, minS: sc, sub: true, pace: b.pace, fx: b.fx });
         }
       }
     }
@@ -342,7 +373,7 @@ const director = {
   },
   stop(reason) {
     if (!this.playing) return;
-    this.playing = false; setPlayIcon(false); showHud();
+    this.playing = false; setPlayIcon(false); showHud(); FX.clear();
     if (reason) toast(reason);
   },
   beginGlide(first) {
@@ -353,24 +384,31 @@ const director = {
     const prev = this.shots[this.i - 1];
     const newPage = !first && prev && prev.page !== b.page;
     let dur = clamp(0.55 + dist / 1500, 0.6, 1.6) / Math.sqrt(this.speed) * Math.sqrt(b.pace || 1);
+    const smooth = (b.fx || '').includes('~') && !reduceMotion;          // smooth: a longer, softer glide in
+    if (smooth) dur *= 1.6;
     if (newPage && !reduceMotion) dur += 0.3;
     if (reduceMotion) dur = Math.min(dur, 0.5);
-    this.glide = { from: { ...view }, to, t: 0, dur, breath: newPage && !reduceMotion ? 0.12 : 0 };
+    FX.set(b.fx);
+    this.glide = { from: { ...view }, to, t: 0, dur, breath: newPage && !reduceMotion ? 0.12 : 0, ease: smooth ? easeSine : easeInOut };
     this.phase = 'glide';
   },
   step(dt) {
     if (this.phase === 'glide') {
       const g = this.glide; g.t = Math.min(1, g.t + dt / g.dur);
-      const e = easeInOut(g.t);
+      const e = g.ease(g.t);
       view.cx = lerp(g.from.cx, g.to.cx, e); view.cy = lerp(g.from.cy, g.to.cy, e);
       view.s = Math.exp(lerp(Math.log(g.from.s), Math.log(g.to.s), e)) * (1 - g.breath * Math.sin(Math.PI * g.t));
-      if (g.t >= 1) { this.phase = 'hold'; this.t = 0; this.holdFrom = { ...view }; }
+      if (g.t >= 1) { this.phase = 'hold'; this.t = 0; this.holdFrom = { ...view }; this.shakeT = (this.shots[this.i].fx || '').includes('!') && !reduceMotion ? 0 : -1; FX.hit(this.shots[this.i].fx); }
     } else {
       const P = this.plan; this.t = Math.min(1, this.t + dt / P.dur);
       const e = P.pan ? easeSine(this.t) : easeSine(this.t);
       view.cx = lerp(this.holdFrom.cx, P.end.cx, e);
       view.cy = lerp(this.holdFrom.cy, P.end.cy, e);
       view.s = Math.exp(lerp(Math.log(this.holdFrom.s), Math.log(P.end.s), e));
+      if (this.shakeT >= 0 && this.shakeT < 0.7) {                     // impact: a short, decaying camera shake
+        this.shakeT += dt; const k = Math.max(0, 1 - this.shakeT / 0.7), a = 11 * k * k / view.s, w = this.shakeT * 60;
+        view.cx += a * (Math.sin(w * 1.3) + 0.5 * Math.sin(w * 2.9)); view.cy += a * (Math.cos(w * 1.7) + 0.5 * Math.sin(w * 3.7));
+      }
       if (this.t >= 1) {
         if (this.i >= this.shots.length - 1) { this.stop(); endcard(true); return; }
         this.i++; this.beginGlide(false);

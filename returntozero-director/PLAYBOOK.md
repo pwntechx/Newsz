@@ -1,0 +1,52 @@
+# Return to Zero: director's playbook
+
+The reader is a camera. Each page is directed by hand, moment by moment, then every phone frame is checked before it ships. This is a directing job, not a production job.
+
+## The shot list format (shots/epN.txt)
+
+One line per page: `NN shot shot shot ...` in reading order.
+
+A shot is `x0,y0,x1,y1[>ex0,ey0,ex1,ey1][@pace][#fx]` in page pixels (pages are 1120x2240).
+
+- `x0,y0,x1,y1` alone: a hold on that box. Keep holds 650 px wide or less, or the phone splits them.
+- `start>end`: early zoom and slide. The camera opens tight on `start` (a face, a word, a light) and slides out to `end`. Slides are never split. Keep `end` under about 680 px wide so it still reads on a phone.
+- `@pace`: time multiplier. 1.2 to 1.4 for moments that need to breathe, 0.8 to 0.9 for quick beats.
+- `#fx`: effect flags, any combination.
+
+## Effects
+
+| Flag | Effect | Use it for |
+|---|---|---|
+| `!` | camera shake on arrival | punches, shouts, impacts, shock |
+| `~` | smooth, slower glide (sine ease) | quiet scenes, dreams, falling, endings |
+| `w` | warm orange | morning, relief, kindness, Mary |
+| `c` | cold blue | bad luck hour, night, loneliness |
+| `v` | violet | magic, constellations, the demon's power |
+| `g` | gold glow | holy light, the timer hitting zero, gifts |
+| `d` | dark vignette | threat, Hades, the demon, despair |
+| `r` | red pulse | danger, rage, a countdown that matters |
+| `x` | faded memory | flashbacks, blurry sight, stone (Medusa) |
+| `f` | white flash | reveals, power transfers, blinding light |
+
+Tints carry across shots that share the same flag, so a scene stays in one mood.
+
+## Patterns that work
+
+- **A shout or a key line:** open tight on the words, then pull back to whoever said it.
+- **A glow or a power:** open on the light, then pull back to its owner. Add `f!` when it lands.
+- **A face-off:** slide sideways from one side to the other.
+- **A new character:** open on the eyes, slide to the full figure, `f` for big reveals.
+- **A timer or a number:** open on the digits, slide to the person it affects.
+- **A quiet moment:** slow it down (`@1.2` to `@1.4`) and use `~`.
+- **The page's last caption:** the final shot, wide, held longest, usually `~`.
+- **Crowded pages are dense on purpose.** Explore them shot by shot; never simplify them.
+
+## Tools (tools/)
+
+- `pageview.py page.jpg out.jpg`: the page with a labeled 100 px grid, for reading coordinates.
+- `hand2json2.py shots/epN.txt ../returntozero-epN/pages out.json`: turns the shot list into beats.json.
+- `frames.py beats.json pagesdir NN out.jpg`: renders the start and end phone frame of every shot on page NN, with effects simulated. Check every page before shipping.
+- `addfx.py shots/epN.txt "NN:i=fx,..."`: sets effect flags on existing shots.
+- `patch_*.py`: the viewer.js changes that added written order, pacing, slides and effects. Already applied to episodes 2 to 6.
+
+Run Python tools with `python3 -I` (needs Pillow and numpy).
