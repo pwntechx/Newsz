@@ -71,3 +71,15 @@ Tints carry across shots that share the same flag, so a scene stays in one mood.
 - `patch_*.py`: the viewer.js changes that added written order, pacing, slides and effects. Already applied to episodes 2 to 6.
 
 Run Python tools with `python3 -I` (needs Pillow and numpy).
+
+### Patterns added with episode 5
+- Goddess or patron entrance: start on a small symbol (scales, halo) at 3.2x, slow `gf~` pull to the figure at @1.4.
+- A word that stings (an insult, a coined term like "cryptohypocrisy"): start on the word, `gf!` or `rf!`, short pace @0.9.
+- Resolve speech (a hero deciding alone): stack the lines as separate slides, the key word gets `vf!`.
+- Location change to war or fire: warm `w!` on explosions, `wf!` on the first gunfire, shaky.
+- Hooded stranger in rain: `cd~`, slow @1.2 to @1.4; their backstory bubbles turn `xd~`.
+- Trap agreement: the "Yes" bubble plays `rd` (quiet dread), the confirmation HUD that follows plays `rf!`.
+- Debt or loss number: open tight on the red figure, `rf!`, then pull to the full ledger `rd`.
+- Breakdown close-up (tears, collapse): `cd~` at @1.4, the longest hold on the page.
+- Villain laugh (HA HA HA): start on the laugh text, `rd!` fast @0.8, then the gloat line `rd~` slow.
+- Page finale on a dark reveal (monster, surrogate): `rd~` at @1.8, end box no wider than about 800 px so it stays readable.
