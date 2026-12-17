@@ -282,7 +282,7 @@ const director = {
   // Lay the panels out as camera shots for THIS screen. A panel that would be too small to read
   // (lettering under ~10 px) is zoomed to a readable scale and swept in reading order.
   layout() {
-    const READ = 0.15;
+    const READ = 0.56;
     const shots = [];
     for (const b of this.beats) {
       const w = b.x1 - b.x0, h = b.y1 - b.y0;
