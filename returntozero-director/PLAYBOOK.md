@@ -83,3 +83,17 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Breakdown close-up (tears, collapse): `cd~` at @1.4, the longest hold on the page.
 - Villain laugh (HA HA HA): start on the laugh text, `rd!` fast @0.8, then the gloat line `rd~` slow.
 - Page finale on a dark reveal (monster, surrogate): `rd~` at @1.8, end box no wider than about 800 px so it stays readable.
+
+### Patterns added with episode 6
+- Slipwalk teleport: "SLIPWALK ACTIVE" HUD `tf!`, then glide into the swirl `vf~`; "WE ARE SLIPPING" line `v!`.
+- Found item: start tight on the tiny object in the hand `gf!`, then the "1 OF 10" HUD in `g`.
+- Repeated scene (second slipwalk): shorter paces (0.7-0.9) so it reads as routine, not a re-reveal.
+- Hunger/need beat: speech bubble `cd` held, the "GRRR" sound effect `v!`.
+- Spy/disguise montage: caption `w` over the warm crowd, sneak caption `cd~` slow.
+- Theft montage: each "stealing from" caption `v!`/`rf!` fast, then the cleared map `gf~` long.
+- Possession: "DEMON TAKES CONTROL" caption `rd!`, the glowing eye `rf!`; demon caption beats stay in `rd`.
+- Mech absorbing power: melt caption `vf~` long; the eye waking `rf!`; final wide `vd~` at 1.6.
+- Antagonist line in a bubble: `rd~` slow so the threat lands; quick capture order `rf!`.
+- Frozen by a beam: the beam hit `vf!`, then the frozen face `c~` held 1.4 (cold = stopped time).
+- Mind-attack vision grid (4 small panels): one beat per panel, caption start, `rd`/`rd!`, then a wide `rd~` and the lone watcher `cd~` at 1.8.
+- Episode finale on a gate: last beat `vf~` at 1.8 on the portal.
