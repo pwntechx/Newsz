@@ -7,7 +7,8 @@ const BOOK = await fetch('book.json').then((r) => r.json());
 const N = BOOK.pages, PW = BOOK.pageWidth, PH = BOOK.pageHeight, GAP = BOOK.gap ?? 26;
 const DOC_H = N * PH + (N - 1) * GAP;
 const TITLES = Array.from({ length: N }, (_, i) => (BOOK.titles && BOOK.titles[i]) || `Page ${i + 1}`);
-const SPEEDS = [0.75, 1, 1.5, 2];
+const SPEEDS = [0.5, 0.75, 1, 1.5];
+const BASE = 2; // 1x = the old 2x pace; 0.5x = the old 1x
 const pad = (i) => String(i + 1).padStart(BOOK.pad ?? 2, '0');
 const src = (i) => (BOOK.pagePattern || 'pages/{n}.jpg').replace('{n}', pad(i));
 const pageTop = (i) => i * (PH + GAP);
@@ -345,7 +346,7 @@ const director = {
       const start = { cx: (b.x0 + b.x1) / 2, cy: (b.y0 + b.y1) / 2, s: sA };
       const end = clampView({ cx: (b.slide.x0 + b.slide.x1) / 2, cy: (b.slide.y0 + b.slide.y1) / 2, s: sB });
       const travel = Math.hypot(end.cx - start.cx, end.cy - start.cy) * Math.sqrt(sA * end.s);
-      const dur = clamp(2.4 + travel / 240 + b.text * 12, 2.8, 8) / this.speed;
+      const dur = clamp(2.4 + travel / 240 + b.text * 12, 2.8, 8) / (this.speed * BASE);
       return { start, end, dur, pan: true };
     }
     const w = b.x1 - b.x0, h = b.y1 - b.y0, cx = (b.x0 + b.x1) / 2;
@@ -354,12 +355,12 @@ const director = {
       s = clamp(vw * 0.96 / w, Math.max(sFit * 0.95, b.minS || 0), Math.max(sFit * 1.6, b.minS || 0));
       const a = b.y0 + vh / 2 / s - 24 / s, z = Math.max(a, b.y1 - vh / 2 / s + 24 / s);
       const travel = (z - a) * s;                           // screen pixels
-      const dur = (Math.max(3, travel / 62) + b.text * 10) / this.speed;
+      const dur = (Math.max(3, travel / 62) + b.text * 10) / (this.speed * BASE);
       return { start: { cx, cy: a, s }, end: { cx, cy: z, s }, dur, pan: true };
     }
     const cy = (b.y0 + b.y1) / 2;
     const dwell = b.tail ? 1.3 : b.sub ? clamp(1.2 + b.text * 16, 1.4, 5) : clamp(1.5 + b.text * 16 + (h * s / vh) * 1.2, 1.8, 7.5);
-    return { start: { cx, cy, s }, end: { cx, cy: cy + (reduceMotion ? 0 : h * 0.015), s: s * (reduceMotion ? 1 : 1.045) }, dur: dwell / this.speed, pan: false };
+    return { start: { cx, cy, s }, end: { cx, cy: cy + (reduceMotion ? 0 : h * 0.015), s: s * (reduceMotion ? 1 : 1.045) }, dur: dwell / (this.speed * BASE), pan: false };
   },
   start(fromHere = true) {
     if (!this.beats.length) return;
@@ -386,7 +387,7 @@ const director = {
     const dist = Math.hypot((to.cx - view.cx) * view.s, (to.cy - view.cy) * view.s);
     const prev = this.shots[this.i - 1];
     const newPage = !first && prev && prev.page !== b.page;
-    let dur = clamp(0.55 + dist / 1500, 0.6, 1.6) / Math.sqrt(this.speed) * Math.sqrt(b.pace || 1);
+    let dur = clamp(0.55 + dist / 1500, 0.6, 1.6) / Math.sqrt(this.speed * BASE) * Math.sqrt(b.pace || 1);
     const smooth = (b.fx || '').includes('~') && !reduceMotion;          // smooth: a longer, softer glide in
     if (smooth) dur *= 1.6;
     if (newPage && !reduceMotion) dur += 0.3;
