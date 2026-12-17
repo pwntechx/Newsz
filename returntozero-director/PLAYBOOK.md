@@ -99,3 +99,17 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Episode finale on a gate: last beat `vf~` at 1.8 on the portal.
 
 - Auto-read pace: user found 2x right, so BASE = 2 in viewer.js makes 1x equal the old 2x (Dec 17 2026). Set pace per beat with that in mind.
+
+### Patterns added with episode 7
+- Run tools/narrow_ends.py on every shot list before building beats. It keeps start-box centres between 180 and 945 px (no black side strips) and end boxes at most 800 px wide (wider ends show the whole page at 1.0x).
+- Wrong printed page label: tools/fix_page_label.py repaints the label strip in place (ep7 page 20 said NINETEEN). Touch nothing else on the page.
+- Argument between two inner voices (demon vs super intelligence): alternate `rd` for the demon and `t` for the machine, so the reader can tell who speaks without reading the box style.
+- Tender scene (Mary): `wg~` slow, pace 1.2 to 1.4; no shake anywhere on the page.
+- Underworld bargain (Hades): `vd~` slow glides; his offer line held longest.
+- Something locked away (cold storage, sandbox list): `c` or `cd`, held.
+- Morning after (hotel penthouse): `w` warm, gentle pace, so the bill hits harder.
+- The bill and the declined card: `rf!` hard and quick.
+- Desperate self-harm-to-reboot move (toxic mushrooms): the bite `t!`, the toxin HUD `tf`, the demon's "NO." `rf!`.
+- Beam or signal sent: `vf!` on launch, `vf~` on the long shot of the beam.
+- New AI boot (Zero): boot HUD `vf`, the greeting bubble `vf~`, last beat tight on the coin in the eye at 1.4 to 1.5.
+- Episode ending on one word ("Sandboxed."): final beat `rd~` at 1.4, start tight on the word.
