@@ -273,8 +273,8 @@ const director = {
   build(cells) {
     this.beats = [];
     for (let p = 0; p < N; p++) {
-      const list = (cells[pad(p)] || [[0, 0, PW, PH, 0.1]]).slice().sort((a, b) => a[1] - b[1] || a[0] - b[0]);
-      for (const [x0, y0, x1, y1, text, sl] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text,
+      const list = (cells[pad(p)] || [[0, 0, PW, PH, 0.1]]).slice();   // directed order: beats play in the order written
+      for (const [x0, y0, x1, y1, text, sl, pace] of list) this.beats.push({ page: p, x0: x0 - PW / 2, x1: x1 - PW / 2, y0: pageTop(p) + y0, y1: pageTop(p) + y1, text, pace: pace || 1,
         slide: Array.isArray(sl) ? { x0: sl[0] - PW / 2, x1: sl[2] - PW / 2, y0: pageTop(p) + sl[1], y1: pageTop(p) + sl[3] } : null });
       const lastY = Math.max(...list.map((c) => c[3]));
       if (lastY < PH - 60) this.beats.push({ page: p, x0: -PW / 2, x1: PW / 2, y0: pageTop(p) + Math.max(0, lastY - 240), y1: pageTop(p) + PH, text: 0.12, tail: true });
@@ -297,13 +297,14 @@ const director = {
         const cy = rows === 1 ? (b.y0 + b.y1) / 2 : lerp(b.y0 + Vh / 2, b.y1 - Vh / 2, r / (rows - 1));
         for (let c = 0; c < cols; c++) {
           const cx = cols === 1 ? (b.x0 + b.x1) / 2 : lerp(b.x0 + Vw / 2, b.x1 - Vw / 2, c / (cols - 1));
-          shots.push({ page: b.page, x0: cx - Vw / 2, x1: cx + Vw / 2, y0: cy - Vh / 2, y1: cy + Vh / 2, text: b.text / n * 1.6, minS: sc, sub: true });
+          shots.push({ page: b.page, x0: cx - Vw / 2, x1: cx + Vw / 2, y0: cy - Vh / 2, y1: cy + Vh / 2, text: b.text / n * 1.6, minS: sc, sub: true, pace: b.pace });
         }
       }
     }
     this.shots = shots; this.lw = vw; this.lh = vh;
   },
-  planFor(b) {
+  planFor(b) { const P = this.planBase(b); P.dur *= (b.pace || 1); return P; },   // pace: <1 faster (action), >1 slower (quiet)
+  planBase(b) {
     if (b.slide && !reduceMotion) {                        // early zoom, then slide: open tight on a detail, then travel to reveal the scene
       const fit = (r, hi) => clamp(Math.min(vw * 0.94 / (r.x1 - r.x0), vh * 0.9 / (r.y1 - r.y0)), sFit * 0.95, hi);
       const sA = fit(b, Math.max(sFit * 3.2, 0.9)), sB = fit(b.slide, Math.max(sFit * 2.0, 0.56));
@@ -351,7 +352,7 @@ const director = {
     const dist = Math.hypot((to.cx - view.cx) * view.s, (to.cy - view.cy) * view.s);
     const prev = this.shots[this.i - 1];
     const newPage = !first && prev && prev.page !== b.page;
-    let dur = clamp(0.55 + dist / 1500, 0.6, 1.6) / Math.sqrt(this.speed);
+    let dur = clamp(0.55 + dist / 1500, 0.6, 1.6) / Math.sqrt(this.speed) * Math.sqrt(b.pace || 1);
     if (newPage && !reduceMotion) dur += 0.3;
     if (reduceMotion) dur = Math.min(dur, 0.5);
     this.glide = { from: { ...view }, to, t: 0, dur, breath: newPage && !reduceMotion ? 0.12 : 0 };
