@@ -97,3 +97,5 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Frozen by a beam: the beam hit `vf!`, then the frozen face `c~` held 1.4 (cold = stopped time).
 - Mind-attack vision grid (4 small panels): one beat per panel, caption start, `rd`/`rd!`, then a wide `rd~` and the lone watcher `cd~` at 1.8.
 - Episode finale on a gate: last beat `vf~` at 1.8 on the portal.
+
+- Auto-read pace: user found 2x right, so BASE = 2 in viewer.js makes 1x equal the old 2x (Dec 17 2026). Set pace per beat with that in mind.
