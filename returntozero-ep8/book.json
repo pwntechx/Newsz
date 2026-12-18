@@ -1,7 +1,7 @@
 {
   "title": "Return to Zero",
   "subtitle": "Episode 8",
-  "pages": 28,
+  "pages": 30,
   "pageWidth": 1184,
   "pageHeight": 2096,
   "pagePattern": "pages/{n}.jpg",
@@ -39,10 +39,10 @@
   "trailer": null,
   "trailerPoster": null,
   "trailerLabel": "Official trailer",
-  "credit": "Episode 7 · Meta AI",
-  "endText": "End of Episode 7.",
+  "credit": "Episode 8 · Meta AI",
+  "endText": "End of Episode 8.",
   "back": {
-    "href": "https://pwntechx.github.io/Newsz/returntozero-ep6/",
-    "label": "← EPISODE 6"
+    "href": "https://pwntechx.github.io/Newsz/returntozero-ep7/",
+    "label": "← EPISODE 7"
   }
 }

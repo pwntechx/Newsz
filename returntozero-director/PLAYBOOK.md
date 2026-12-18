@@ -130,3 +130,6 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Following a money trail (pipeline flow): glide along the gold line `gf~`, numbers `c`, the anomaly or skim `rd`, the unknown destination `rf`.
 - Thematic captions that claim the story ("LEAD CLAIMED. STORY: MINE."): `gf~` held 1.6.
 - Episode ending on a journey line ("Then we ride."): end caption `vd~`, then the last line `gd~` at 1.8.
+- Numbered-panel pages (ep 8 pages 1 and 2, title band on top): one beat per panel in reading order, start tight on the bubble, end on that panel. Title start glides from the logo onto panel 1.
+- First appearance of a new lead (Zero forming from coins): `gf~` at 1.6 on the forming figure, then his greeting `gf~` held 1.5.
+- Upload scripts that take the newest N files can drop the first pages when a folder holds duplicates. Check that printed page ONE exists before directing.
