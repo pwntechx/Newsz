@@ -113,3 +113,20 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Beam or signal sent: `vf!` on launch, `vf~` on the long shot of the beam.
 - New AI boot (Zero): boot HUD `vf`, the greeting bubble `vf~`, last beat tight on the coin in the eye at 1.4 to 1.5.
 - Episode ending on one word ("Sandboxed."): final beat `rd~` at 1.4, start tight on the word.
+
+### Patterns added with episode 8
+- Check page order by content and printed labels, not by file times. Ep 8's page 4 sat in slot 2 because of file times.
+- Mixed page sizes: resize every page to the largest size (ep 8: 1184x2096), set pageWidth/pageHeight in book.json, and run every tool with `export PW=1184 PH=2096`. The tools default to 1120x2240.
+- Zero as lead: his lines in `g~` held 1.2 to 1.6; the boy in `v`; the demon in `rd`. Zero's control beats ("Not yet", "Enough. The scan stops here.") in `gd~`, never shake. He stays steady while the others shake.
+- Key revelation lines ("the boy is u", "It knows me", "I never left") at `gd~` 1.4 to 1.6.
+- Self-introduction ("I'm Zero"): hold 1.6.
+- Things Zero compiles (food, hot pot, crystals): start on the glowing item, then a wide `gf~` or `vf~` at 1.5 to 1.6.
+- Jump into another world (cartoon world, cloud city): `wf~` arrival at 1.5 to 1.7; that world's people in `w`.
+- Teleport portal `cf!` or `vf!`; beach or vacation arrival `wf~`.
+- Signature scan in three rows: `rf!` unrecognized, `vf!` corruption, `g~` blank.
+- Muted demon captions `cd`.
+- Comedy after a feast (full bellies in the pool): warm `w~`, gentle pace, no shake.
+- Ghostly mentor goodbye (Thor's ethereal form): `vd~` slow, his last lines held 1.4 to 1.5; scan percent captions `cd` short.
+- Following a money trail (pipeline flow): glide along the gold line `gf~`, numbers `c`, the anomaly or skim `rd`, the unknown destination `rf`.
+- Thematic captions that claim the story ("LEAD CLAIMED. STORY: MINE."): `gf~` held 1.6.
+- Episode ending on a journey line ("Then we ride."): end caption `vd~`, then the last line `gd~` at 1.8.

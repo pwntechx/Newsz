@@ -1,11 +1,13 @@
 # Narrow any box wider than MAXW (default 800) to 760 wide, same centre, kept on the page.
 import sys, re
-path = sys.argv[1]; MAXW = int(sys.argv[2]) if len(sys.argv) > 2 else 800
+import os
+PW = int(os.environ.get('PW', 1120)); K = PW / 1120
+path = sys.argv[1]; MAXW = int(sys.argv[2]) if len(sys.argv) > 2 else int(800 * K)
 def fix(m):
     x0, y0, x1, y1 = map(int, m.groups())
     if x1 - x0 <= MAXW: return m.group(0)
-    c = (x0 + x1) / 2; w = 760
-    nx0 = int(max(0, min(1120 - w, c - w / 2)))
+    c = (x0 + x1) / 2; w = int(760 * K)
+    nx0 = int(max(0, min(PW - w, c - w / 2)))
     return f"{nx0},{y0},{nx0 + w},{y1}"
 out = []
 for line in open(path):
@@ -26,7 +28,8 @@ for line in lines:
             a, b = parts[i].split('>', 1)
             x0, y0, x1, y1 = map(int, a.split(','))
             c = (x0 + x1) / 2
-            d = 180 - c if c < 180 else (945 - c if c > 945 else 0)
+            lo, hi = 180 * K, PW - 175 * K
+            d = lo - c if c < lo else (hi - c if c > hi else 0)
             if d: x0, x1 = int(x0 + d), int(x1 + d)
             parts[i] = f"{x0},{y0},{x1},{y1}>" + b
     out.append(' '.join(parts))

@@ -4,7 +4,8 @@ import sys, json, os
 import numpy as np
 from PIL import Image, ImageDraw
 hand, pages, out = sys.argv[1:4]; dbg = sys.argv[4] if len(sys.argv) > 4 else None
-W, H = 1120, 2240
+import os
+W, H = int(os.environ.get("PW", 1120)), int(os.environ.get("PH", 2240))
 def cl(r): x0, y0, x1, y1 = r; return [max(0, min(W, x0)), max(0, min(H, y0)), max(0, min(W, x1)), max(0, min(H, y1))]
 def white(img, r):
     a = np.asarray(img.crop(r).convert('L'))[::4, ::4]; return round(float((a > 228).mean()), 3)

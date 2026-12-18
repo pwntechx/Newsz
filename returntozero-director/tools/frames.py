@@ -4,7 +4,8 @@ import sys, json
 from PIL import Image, ImageDraw
 beats_path, pages_dir, page, out = sys.argv[1:5]
 VW, VH = (int(sys.argv[5]), int(sys.argv[6])) if len(sys.argv) > 6 else (390, 844)
-PW, READ = 1120, 0.56
+import os
+PW, READ = int(os.environ.get("PW", 1120)), 0.56
 sFit = min(VW, 820) / PW
 clamp = lambda v, a, b: max(a, min(b, v))
 lerp = lambda a, b, t: a + (b - a) * t
