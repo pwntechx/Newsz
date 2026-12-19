@@ -135,3 +135,18 @@ Run Python tools with `python3 -I` (needs Pillow and numpy).
 - Upload scripts that take the newest N files can drop the first pages when a folder holds duplicates. Check that printed page ONE exists before directing.
 - **Two pages, one printed number:** when an episode has two story pages with the same printed label, keep both. Name them A and B in book.json titles (reader label and scrubber) and on the art. `tools/ab_label.py` lifts the label glyphs, inpaints the spot, puts them back and renders the letter in the label's own colour ramp (banner style: bold serif; gold numeral style: regular serif, numeral shrunk to fit the ornaments). Check a zoomed crop before pushing.
 - **Publishing checklist:** a new episode isn't published until the Newsz home `index.html` has its card (copy the previous episode's card, change the tag, page count and href). Deployed but unlinked reads as not published.
+
+### Patterns added with episode 9
+- **Upload scripts from other tools:** check `const READ` in viewer.js stays 0.56 (a DeepSeek script set 0.15) and replace placeholder one-beat-per-page beats.json. Ep 9's page order by file time matched the printed labels; still check every label.
+- **A/B on a plain number plate** (ep 9 "PAGE 46" twice): `tools/ab_append.py src out A font x0,y0,x1,y1 thr gap stroke scale` keeps the digits and adds a smaller letter on the same baseline (scale 0.72 fits a tight plate).
+- **Zero's gentle teacher lines** (training, "geometry" lessons): `g~` 1.3 to 1.6; the boy's complaints `c!` short. Zero laughing at the boy `w!`.
+- **Training montage across terrains** (desert, snow, ruins, sky): open each page on Zero standing calm far off, the boy's crawl in `c`; same layout repeated, so keep paces short and the lesson line longest.
+- **Romance or date pages** (Zero and a fan): warm `w` on her hearts and blush, Zero's lines `g~`, her thought bubbles `w~`; the clue line that turns the date into an investigation `gd~` 1.4 to 1.5; cutaways to the sleeping boy `c~`/`cd~`.
+- **Market charts** (crash, -51%): `rf` on the red number; reused chart later in `r`.
+- **Phone-text pages:** start tight on the incoming text, pull to the hand; Zero's reply bubble held 1.4 to 1.5 `g~`.
+- **A reward drop** (+1 ETERNIUM): `vf!` on the crystal, `gf` on the HUD value.
+- **Status granted screens** (VIPX, concierge, vault): welcome text `gf` 1.3, hologram assistant `vf~`, end caption `gf~` 1.6.
+- **Money leak** (gold pouring from a pipe): glide down the stream `gf~`, transaction lists `c`, unknown spender `rf`, hidden figure `rd~`.
+- **A failed past self** ("I'm u if u stayed temporary"): faded `xd~` throughout, last line held 1.8.
+- **Simulation grid** (4x4 failures): pair panels left to right per row with sideways slides at 0.8, red and violet alternating, last panel `vf~` 1.4.
+- **New constellation god** (Adam, golden apple): open on the radiant figure `gf~` 1.3, demand line `rf!`, the offered apple `gf~` 1.4, the threat `rd~`; episode ending caption `gd~` 1.8.
