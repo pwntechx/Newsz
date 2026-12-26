@@ -1,0 +1,1305 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns="http://purl.org/rss/1.0/" xmlns:admin="http://webns.net/mvcb/">
+    <channel rdf:about="http://feeds.nature.com/nature/rss/current">
+        <title>Nature</title>
+        <description>Nature is the foremost international weekly scientific journal in the world and is the flagship journal for Nature Portfolio. It publishes the finest peer-reviewed research in all fields of science and technology on the basis of its originality, importance, interdisciplinary interest, timeliness, accessibility, elegance and surprising conclusions. Nature publishes landmark papers, award winning news, leading comment and expert opinion on important, topical scientific news and events that enable readers to share the latest discoveries in science and evolve the discussion amongst the global scientific community.</description>
+        <link>http://feeds.nature.com/nature/rss/current</link>
+        <admin:generatorAgent rdf:resource="https://www.nature.com/"/>
+        <admin:errorReportsTo rdf:resource="mailto:feedback@nature.com"/>
+        <dc:publisher>Nature Publishing Group</dc:publisher>
+        <dc:language>en</dc:language>
+        <dc:rights>© 2026 Macmillan Publishers Limited, part of Springer Nature. All rights reserved.</dc:rights>
+        <prism:publicationName>Nature</prism:publicationName>
+        
+        
+        <prism:copyright>© 2026 Macmillan Publishers Limited, part of Springer Nature. All rights reserved.</prism:copyright>
+        <prism:rightsAgent>permissions@nature.com</prism:rightsAgent>
+        <image rdf:resource="https://www.nature.com/uploads/product/nature/rss.png"/>
+        <items>
+            <rdf:Seq>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03924-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11569-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11564-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03609-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03946-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04093-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04180-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04157-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03871-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04105-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04096-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03957-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03858-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11573-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04021-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03943-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03863-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03321-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11435-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11487-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11442-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11327-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11469-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11457-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11429-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11460-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11481-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11451-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11420-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11456-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04182-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04185-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04183-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03729-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04184-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03980-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04097-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11555-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04166-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04133-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03968-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11551-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04045-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04177-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03477-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04135-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04164-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11216-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04046-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11410-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04172-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04162-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04091-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04073-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03778-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03912-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04094-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04106-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04144-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04072-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04132-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04168-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04022-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03873-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04053-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03975-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04134-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04158-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03860-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04156-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11536-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04116-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04075-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11526-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-04137-1"/>
+                
+            </rdf:Seq>
+        </items>
+    </channel>
+    <image rdf:about="https://www.nature.com/uploads/product/nature/rss.png">
+        <title>Nature</title>
+        <url>https://www.nature.com/uploads/product/nature/rss.png</url>
+        <link>http://feeds.nature.com/nature/rss/current</link>
+    </image>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03924-0">
+            <title><![CDATA[Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03924-0</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03924-0">doi:10.1038/d41586-026-03924-0</a></p>The team select some of their standout stories from the past 12 months.]]></content:encoded>
+            <dc:title><![CDATA[Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026]]></dc:title>
+            <dc:creator>Benjamin Thompson</dc:creator><dc:creator>Shamini Bundell</dc:creator><dc:creator>Nick Petrić Howe</dc:creator><dc:creator>Dan Fox</dc:creator><dc:creator>Elizabeth Gibney</dc:creator><dc:creator>Maren Hunsberger</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03924-0</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03924-0</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03924-0</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03924-0</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11569-2">
+            <title><![CDATA[Stabilizing low work function by basic phenoxides for organic photovoltaics]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11569-2</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11569-2">doi:10.1038/s41586-026-11569-2</a></p>Stabilizing low work function by basic phenoxides for organic photovoltaics]]></content:encoded>
+            <dc:title><![CDATA[Stabilizing low work function by basic phenoxides for organic photovoltaics]]></dc:title>
+            <dc:creator>Xin Lu</dc:creator><dc:creator>Zhen Liu</dc:creator><dc:creator>Rui Deng</dc:creator><dc:creator>Yuanyuan Wang</dc:creator><dc:creator>Xingjie Liu</dc:creator><dc:creator>Xinlu Liu</dc:creator><dc:creator>Jiadong Long</dc:creator><dc:creator>Ruiyu Tian</dc:creator><dc:creator>Zedong Xiong</dc:creator><dc:creator>Zhaoshi Yu</dc:creator><dc:creator>Yan Shen</dc:creator><dc:creator>Hongwei Han</dc:creator><dc:creator>Yinhua Zhou</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11569-2</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11569-2</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11569-2</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11569-2</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11564-7">
+            <title><![CDATA[Defective human somitogenesis in the absence of <i>HOX</i> genes]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11564-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11564-7">doi:10.1038/s41586-026-11564-7</a></p>Defective human somitogenesis in the absence of <i>HOX</i> genes]]></content:encoded>
+            <dc:title><![CDATA[Defective human somitogenesis in the absence of <i>HOX</i> genes]]></dc:title>
+            <dc:creator>Kongju Zhu</dc:creator><dc:creator>Alejandra Rodríguez-delaRosa</dc:creator><dc:creator>Wenhui Tang</dc:creator><dc:creator>Shuyao Kong</dc:creator><dc:creator>Yuchuan Miao</dc:creator><dc:creator>Margarete Diaz-Cuadros</dc:creator><dc:creator>Olivier Pourquié</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11564-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11564-7</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11564-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11564-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03609-8">
+            <title><![CDATA[Ancient teeth in southern China are from an unresolved hominin lineage]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03609-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03609-8">doi:10.1038/d41586-026-03609-8</a></p>Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.]]></content:encoded>
+            <dc:title><![CDATA[Ancient teeth in southern China are from an unresolved hominin lineage]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03609-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03609-8</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03609-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03609-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03946-8">
+            <title><![CDATA[Robotic telesurgery brings surgical expertise across continents]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03946-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03946-8">doi:10.1038/d41586-026-03946-8</a></p>In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.]]></content:encoded>
+            <dc:title><![CDATA[Robotic telesurgery brings surgical expertise across continents]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03946-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03946-8</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03946-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03946-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04093-w">
+            <title><![CDATA[Improving our historical record]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04093-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04093-w">doi:10.1038/d41586-026-04093-w</a></p>Causal relationships.]]></content:encoded>
+            <dc:title><![CDATA[Improving our historical record]]></dc:title>
+            <dc:creator>Ramiro de Ávila Peres</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04093-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04093-w</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04093-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04093-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04180-y">
+            <title><![CDATA[Climate change is causing more clouds to form at night — amplifying global warming]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04180-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04180-y">doi:10.1038/d41586-026-04180-y</a></p>A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.]]></content:encoded>
+            <dc:title><![CDATA[Climate change is causing more clouds to form at night — amplifying global warming]]></dc:title>
+            <dc:creator>James Dinneen</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04180-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04180-y</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04180-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04180-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04157-x">
+            <title><![CDATA[‘Everybody could become a PI’: Google research chief on how AI is changing science]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04157-x</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04157-x">doi:10.1038/d41586-026-04157-x</a></p>Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.]]></content:encoded>
+            <dc:title><![CDATA[‘Everybody could become a PI’: Google research chief on how AI is changing science]]></dc:title>
+            <dc:creator>James Dinneen</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04157-x</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04157-x</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04157-x</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04157-x</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03871-w">
+            <title><![CDATA[AI can use smartwatch signals to detect high blood pressure]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03871-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03871-w">doi:10.1038/d41586-026-03871-w</a></p>An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based blood-pressure measurements in the doctor’s office.]]></content:encoded>
+            <dc:title><![CDATA[AI can use smartwatch signals to detect high blood pressure]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03871-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03871-w</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03871-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03871-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04105-9">
+            <title><![CDATA[PubPeer to pay moderators as numbers of comments climb]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04105-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04105-9">doi:10.1038/d41586-026-04105-9</a></p>The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.]]></content:encoded>
+            <dc:title><![CDATA[PubPeer to pay moderators as numbers of comments climb]]></dc:title>
+            <dc:creator>Dalmeet Singh Chawla</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04105-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04105-9</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04105-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04105-9</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04096-7">
+            <title><![CDATA[‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04096-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04096-7">doi:10.1038/d41586-026-04096-7</a></p>Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.]]></content:encoded>
+            <dc:title><![CDATA[‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme]]></dc:title>
+            <dc:creator>Sabine Botha</dc:creator><dc:creator>Christina Schmidt</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04096-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04096-7</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04096-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04096-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03957-5">
+            <title><![CDATA[An increasing number of papers are citing articles that don’t exist — and AI is to blame]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03957-5</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03957-5">doi:10.1038/d41586-026-03957-5</a></p>A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.]]></content:encoded>
+            <dc:title><![CDATA[An increasing number of papers are citing articles that don’t exist — and AI is to blame]]></dc:title>
+            <dc:creator>Pascal Cuxac</dc:creator><dc:creator>Léo Gaillard</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03957-5</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03957-5</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03957-5</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03957-5</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03858-7">
+            <title><![CDATA[Toxic TDP-43 protein rewrites the Alzheimer’s script]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03858-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03858-7">doi:10.1038/d41586-026-03858-7</a></p>A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.]]></content:encoded>
+            <dc:title><![CDATA[Toxic TDP-43 protein rewrites the Alzheimer’s script]]></dc:title>
+            <dc:creator>Ana Rita Agra Almeida Quadros</dc:creator><dc:creator>Clotilde Lagier-Tourenne</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03858-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03858-7</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03858-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03858-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11573-6">
+            <title><![CDATA[Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11573-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11573-6">doi:10.1038/s41586-026-11573-6</a></p>Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics]]></dc:title>
+            <dc:creator>Zhoucheng Xu</dc:creator><dc:creator>Xiang Liu</dc:creator><dc:creator>Zhewei Zhang</dc:creator><dc:creator>Kaitao Liang</dc:creator><dc:creator>Yao Li</dc:creator><dc:creator>Yinheng Ren</dc:creator><dc:creator>Zheyu Li</dc:creator><dc:creator>Jie Xu</dc:creator><dc:creator>Shanyue Hou</dc:creator><dc:creator>Hao Tian</dc:creator><dc:creator>Xinru Xu</dc:creator><dc:creator>Han Yang</dc:creator><dc:creator>Haiyang Zhao</dc:creator><dc:creator>Jianfeng Hua</dc:creator><dc:creator>Tie Guo</dc:creator><dc:creator>Dongsheng Ren</dc:creator><dc:creator>Yu Chen</dc:creator><dc:creator>Guangcai Chang</dc:creator><dc:creator>Enbing Bi</dc:creator><dc:creator>Xiaohua Xu</dc:creator><dc:creator>Languang Lu</dc:creator><dc:creator>Aleksandra B. Djurišić</dc:creator><dc:creator>Minggao Ouyang</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11573-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11573-6</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11573-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11573-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04021-y">
+            <title><![CDATA[Lost in the machine: what AI still can’t translate]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04021-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-04021-y">doi:10.1038/d41586-026-04021-y</a></p>Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.]]></content:encoded>
+            <dc:title><![CDATA[Lost in the machine: what AI still can’t translate]]></dc:title>
+            <dc:creator>Jianzhong Xu</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04021-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-04021-y</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04021-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04021-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03943-x">
+            <title><![CDATA[Brain cells that insulate nerves can switch into a damaging state — and back again]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03943-x</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03943-x">doi:10.1038/d41586-026-03943-x</a></p>Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they damage myelin. But the shift is reversible, suggesting future therapies for repairing myelin.]]></content:encoded>
+            <dc:title><![CDATA[Brain cells that insulate nerves can switch into a damaging state — and back again]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03943-x</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03943-x</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03943-x</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03943-x</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03863-w">
+            <title><![CDATA[Poor outcomes in colon cancer when tissue and cell state change together]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03863-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03863-w">doi:10.1038/d41586-026-03863-w</a></p>Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.]]></content:encoded>
+            <dc:title><![CDATA[Poor outcomes in colon cancer when tissue and cell state change together]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03863-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03863-w</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03863-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03863-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03321-7">
+            <title><![CDATA[Scientists keep using the wrong antibodies: three ways to fix the problem]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03321-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/d41586-026-03321-7">doi:10.1038/d41586-026-03321-7</a></p>Using reagents incorrectly wastes time and resources and can misdirect research.]]></content:encoded>
+            <dc:title><![CDATA[Scientists keep using the wrong antibodies: three ways to fix the problem]]></dc:title>
+            <dc:creator>Holly Else</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03321-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/d41586-026-03321-7</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03321-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03321-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11435-1">
+            <title><![CDATA[Rapid neocortical network changes via dendritic plateau-induced plasticity]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11435-1</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11435-1">doi:10.1038/s41586-026-11435-1</a></p>Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.]]></content:encoded>
+            <dc:title><![CDATA[Rapid neocortical network changes via dendritic plateau-induced plasticity]]></dc:title>
+            <dc:creator>Kuo Xiao</dc:creator><dc:creator>Yiding Li</dc:creator><dc:creator>Brennan J. Sullivan</dc:creator><dc:creator>Guanchun Li</dc:creator><dc:creator>Jeffrey C. Magee</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11435-1</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11435-1</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11435-1</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11435-1</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11487-3">
+            <title><![CDATA[Versatile photonic integration of modulation-free stabilized lasers]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11487-3</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11487-3">doi:10.1038/s41586-026-11487-3</a></p>A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.]]></content:encoded>
+            <dc:title><![CDATA[Versatile photonic integration of modulation-free stabilized lasers]]></dc:title>
+            <dc:creator>David A. S. Heim</dc:creator><dc:creator>Kaikai Liu</dc:creator><dc:creator>Kwangwoong Kim</dc:creator><dc:creator>Tzu-Yung Huang</dc:creator><dc:creator>Mohamad Hossein Idjadi</dc:creator><dc:creator>Rahul Chawlani</dc:creator><dc:creator>Karl D. Nelson</dc:creator><dc:creator>Nicolas K. Fontaine</dc:creator><dc:creator>Daniel J. Blumenthal</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11487-3</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11487-3</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11487-3</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11487-3</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11442-2">
+            <title><![CDATA[Structure of active methyl-CoM reductase, Earth’s main methane producer]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11442-2</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11442-2">doi:10.1038/s41586-026-11442-2</a></p>Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.]]></content:encoded>
+            <dc:title><![CDATA[Structure of active methyl-CoM reductase, Earth’s main methane producer]]></dc:title>
+            <dc:creator>Christopher J. Ohmer</dc:creator><dc:creator>Macon J. Abernathy</dc:creator><dc:creator>Darya Marchany-Rivera</dc:creator><dc:creator>David G. Villarreal</dc:creator><dc:creator>Philipp S. Simon</dc:creator><dc:creator>Artem Lyubimov</dc:creator><dc:creator>Asmit Bhowmick</dc:creator><dc:creator>Anjali Patwardhan</dc:creator><dc:creator>Kuntal Chatterjee</dc:creator><dc:creator>Hiroki Makita</dc:creator><dc:creator>Vandana Tiwari</dc:creator><dc:creator>Medhanjali Dasgupta</dc:creator><dc:creator>Stephen M. Keable</dc:creator><dc:creator>David Mittan-Moreau</dc:creator><dc:creator>Daniel W. Paley</dc:creator><dc:creator>Nigel W. Moriarty</dc:creator><dc:creator>Humberto Sanchez</dc:creator><dc:creator>Daniel J. Rosenberg</dc:creator><dc:creator>Leland B. Gee</dc:creator><dc:creator>Roberto Alonso-Mori</dc:creator><dc:creator>Nicholas K. Sauter</dc:creator><dc:creator>Aaron S. Brewster</dc:creator><dc:creator>Uwe Bergmann</dc:creator><dc:creator>Vittal K. Yachandra</dc:creator><dc:creator>Aina E. Cohen</dc:creator><dc:creator>Junko Yano</dc:creator><dc:creator>Jan F. Kern</dc:creator><dc:creator>Ritimukta Sarangi</dc:creator><dc:creator>Stephen W. Ragsdale</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11442-2</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11442-2</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11442-2</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11442-2</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11327-4">
+            <title><![CDATA[Dendritic plateau potentials drive rapid plasticity and learning in the neocortex]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11327-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11327-4">doi:10.1038/s41586-026-11327-4</a></p>Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.]]></content:encoded>
+            <dc:title><![CDATA[Dendritic plateau potentials drive rapid plasticity and learning in the neocortex]]></dc:title>
+            <dc:creator>Courtney E. Yaeger</dc:creator><dc:creator>Raúl Mojica Soto-Albors</dc:creator><dc:creator>Weizhuo Liu</dc:creator><dc:creator>Anna Beltramini</dc:creator><dc:creator>Mark T. Harnett</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11327-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11327-4</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11327-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11327-4</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11469-5">
+            <title><![CDATA[A neural clock underlying an auditory memory]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11469-5</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11469-5">doi:10.1038/s41586-026-11469-5</a></p>A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.]]></content:encoded>
+            <dc:title><![CDATA[A neural clock underlying an auditory memory]]></dc:title>
+            <dc:creator>Andrew H. Bahle</dc:creator><dc:creator>Ila R. Fiete</dc:creator><dc:creator>Michale S. Fee</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11469-5</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11469-5</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11469-5</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11469-5</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11457-9">
+            <title><![CDATA[Large language model use distorts the scientific record with hallucinated citations]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11457-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11457-9">doi:10.1038/s41586-026-11457-9</a></p>An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.]]></content:encoded>
+            <dc:title><![CDATA[Large language model use distorts the scientific record with hallucinated citations]]></dc:title>
+            <dc:creator>Zhenyue Zhao</dc:creator><dc:creator>Yihe Wang</dc:creator><dc:creator>Toby Stuart</dc:creator><dc:creator>Mathijs de Vaan</dc:creator><dc:creator>Paul Ginsparg</dc:creator><dc:creator>Yian Yin</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11457-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11457-9</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11457-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11457-9</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11429-z">
+            <title><![CDATA[Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11429-z</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11429-z">doi:10.1038/s41586-026-11429-z</a></p>Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.]]></content:encoded>
+            <dc:title><![CDATA[Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome]]></dc:title>
+            <dc:creator>Dmitrii Y. Travin</dc:creator><dc:creator>Ritwika S. Basu</dc:creator><dc:creator>Madhura N. Paranjpe</dc:creator><dc:creator>Paul B. Kilgore</dc:creator><dc:creator>Blake H. Neil</dc:creator><dc:creator>Dorota Klepacki</dc:creator><dc:creator>Nana Oblie</dc:creator><dc:creator>Anna I. Zhurakovskaya</dc:creator><dc:creator>Sara M. Dann</dc:creator><dc:creator>Nora Vázquez-Laslop</dc:creator><dc:creator>Ashok K. Chopra</dc:creator><dc:creator>Alexander S. Mankin</dc:creator><dc:creator>Yury S. Polikanov</dc:creator><dc:creator>Matthieu G. Gagnon</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11429-z</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11429-z</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11429-z</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11429-z</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11460-0">
+            <title><![CDATA[T cell responses distinguish oral dysplasia cases that progressed to cancer]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11460-0</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11460-0">doi:10.1038/s41586-026-11460-0</a></p>T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-γ-driven immune signatures are detectable early.]]></content:encoded>
+            <dc:title><![CDATA[T cell responses distinguish oral dysplasia cases that progressed to cancer]]></dc:title>
+            <dc:creator>Jingya Qiu</dc:creator><dc:creator>Zachary C. Stensland</dc:creator><dc:creator>Jane J. H. Lee</dc:creator><dc:creator>Minna K. I. Apostolova</dc:creator><dc:creator>Angeline A. Truong</dc:creator><dc:creator>Connie J. Zhou</dc:creator><dc:creator>Jing-Yi J. Chung</dc:creator><dc:creator>Alexandra T. Bourdillon</dc:creator><dc:creator>Rebecca G. Jaszczak</dc:creator><dc:creator>Camilla Valente</dc:creator><dc:creator>Kimberly Hu</dc:creator><dc:creator>Eliah R. Shamir</dc:creator><dc:creator>Anna Ralser</dc:creator><dc:creator>Alisa Dietl</dc:creator><dc:creator>Sara Misiukiewicz</dc:creator><dc:creator>Aditya Naik</dc:creator><dc:creator>James Meixiong</dc:creator><dc:creator>Rex H. Lee</dc:creator><dc:creator>B. Rhodes Ford</dc:creator><dc:creator>Kyle B. Jones</dc:creator><dc:creator>Phi Le</dc:creator><dc:creator>Patrick K. Ha</dc:creator><dc:creator>Li Zhang</dc:creator><dc:creator>Aaron D. Tward</dc:creator><dc:creator>Richard C. Jordan</dc:creator><dc:creator>Katherine C. Wai</dc:creator><dc:creator>Annemieke van Zante</dc:creator><dc:creator>Nancy M. Joseph</dc:creator><dc:creator>Gabriela K. Fragiadakis</dc:creator><dc:creator>Karin Pelka</dc:creator><dc:creator>Matthew H. Spitzer</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11460-0</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11460-0</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11460-0</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11460-0</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11481-9">
+            <title><![CDATA[Creating spin-squeezed states of molecules trapped in optical tweezers]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11481-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11481-9">doi:10.1038/s41586-026-11481-9</a></p>Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.]]></content:encoded>
+            <dc:title><![CDATA[Creating spin-squeezed states of molecules trapped in optical tweezers]]></dc:title>
+            <dc:creator>Connor M. Holland</dc:creator><dc:creator>Callum L. Welsh</dc:creator><dc:creator>Yukai Lu</dc:creator><dc:creator>David Wellnitz</dc:creator><dc:creator>Xing-Yan Chen</dc:creator><dc:creator>Ana Maria Rey</dc:creator><dc:creator>Lawrence W. Cheuk</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11481-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11481-9</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11481-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11481-9</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11451-1">
+            <title><![CDATA[ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11451-1</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11451-1">doi:10.1038/s41586-026-11451-1</a></p>Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promoting degradation of toxic aggregates and organismal resilience.]]></content:encoded>
+            <dc:title><![CDATA[ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis]]></dc:title>
+            <dc:creator>Avijit Mallick</dc:creator><dc:creator>Theresa Ramalho</dc:creator><dc:creator>Levi Ali</dc:creator><dc:creator>Yunguang Du</dc:creator><dc:creator>Takao Ishidate</dc:creator><dc:creator>Sookyung Kim</dc:creator><dc:creator>Xianpeng Ge</dc:creator><dc:creator>Kai Hu</dc:creator><dc:creator>Yaroslav Markov</dc:creator><dc:creator>Lihua Julie Zhu</dc:creator><dc:creator>Craig C. Mello</dc:creator><dc:creator>Cole M. Haynes</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11451-1</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11451-1</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11451-1</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11451-1</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11420-8">
+            <title><![CDATA[SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11420-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11420-8">doi:10.1038/s41586-026-11420-8</a></p>SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.]]></content:encoded>
+            <dc:title><![CDATA[SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate]]></dc:title>
+            <dc:creator>Rini Ravindran</dc:creator><dc:creator>Benjamin Guérin</dc:creator><dc:creator>Ahmad Mahmood</dc:creator><dc:creator>Sherry See Wai Leung</dc:creator><dc:creator>Haytham M. Wahba</dc:creator><dc:creator>Pierre Dagenais</dc:creator><dc:creator>Kaushal Baid</dc:creator><dc:creator>Sauhard Shrivastava</dc:creator><dc:creator>Arkadeb Bhuinya</dc:creator><dc:creator>Sydney Williams</dc:creator><dc:creator>Alisa Sandolache</dc:creator><dc:creator>Pascale Legault</dc:creator><dc:creator>James G. Omichinski</dc:creator><dc:creator>Arinjay Banerjee</dc:creator><dc:creator>Paul W. Wiseman</dc:creator><dc:creator>Adam G. Hendricks</dc:creator><dc:creator>Stephen W. Michnick</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11420-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11420-8</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11420-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11420-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11456-w">
+            <title><![CDATA[On-chip training and planning with cognitive maps on a memristive chip]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11456-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 23 December 2026; <a href="https://www.nature.com/articles/s41586-026-11456-w">doi:10.1038/s41586-026-11456-w</a></p>A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.]]></content:encoded>
+            <dc:title><![CDATA[On-chip training and planning with cognitive maps on a memristive chip]]></dc:title>
+            <dc:creator>Tong Wang</dc:creator><dc:creator>Wenhao Song</dc:creator><dc:creator>Yukun Yang</dc:creator><dc:creator>Yichun Xu</dc:creator><dc:creator>Zihan Wang</dc:creator><dc:creator>Zixu Wang</dc:creator><dc:creator>Newton Niu</dc:creator><dc:creator>Qing Wu</dc:creator><dc:creator>Joseph Chen</dc:creator><dc:creator>Chun-Yang Tsai</dc:creator><dc:creator>Kuo-Ching Huang</dc:creator><dc:creator>Wen-Ting Chu</dc:creator><dc:creator>Harry Hak-Lay Chuang</dc:creator><dc:creator>Ning Ge</dc:creator><dc:creator>Qiangfei Xia</dc:creator><dc:creator>Miao Hu</dc:creator><dc:creator>Wolfgang Maass</dc:creator><dc:creator>J. Joshua Yang</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11456-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-23; | doi:10.1038/s41586-026-11456-w</dc:source>
+            <dc:date>2026-12-23</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11456-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11456-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04182-w">
+            <title><![CDATA[Job satisfaction trends need a closer look]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04182-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-04182-w">doi:10.1038/d41586-026-04182-w</a></p>Job satisfaction trends need a closer look]]></content:encoded>
+            <dc:title><![CDATA[Job satisfaction trends need a closer look]]></dc:title>
+            <dc:creator>Jingrui Hou</dc:creator><dc:creator>Guangwen Hou</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04182-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-04182-w</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04182-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04182-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04185-7">
+            <title><![CDATA[What is the function of consciousness? The answer could shape AI]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04185-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-04185-7">doi:10.1038/d41586-026-04185-7</a></p>What is the function of consciousness? The answer could shape AI]]></content:encoded>
+            <dc:title><![CDATA[What is the function of consciousness? The answer could shape AI]]></dc:title>
+            <dc:creator>Mikael Lundqvist</dc:creator><dc:creator>Pawel Herman</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04185-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-04185-7</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04185-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04185-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04183-9">
+            <title><![CDATA[Scientific responsibility does not end at publication]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04183-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-04183-9">doi:10.1038/d41586-026-04183-9</a></p>Scientific responsibility does not end at publication]]></content:encoded>
+            <dc:title><![CDATA[Scientific responsibility does not end at publication]]></dc:title>
+            <dc:creator>Zihai Li</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04183-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-04183-9</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04183-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04183-9</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03729-1">
+            <title><![CDATA[Spider bites in the spotlight]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03729-1</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-03729-1">doi:10.1038/d41586-026-03729-1</a></p>Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.]]></content:encoded>
+            <dc:title><![CDATA[Spider bites in the spotlight]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03729-1</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-03729-1</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03729-1</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03729-1</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04184-8">
+            <title><![CDATA[Journals mustn’t penalize authors who use AI for language support]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04184-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-04184-8">doi:10.1038/d41586-026-04184-8</a></p>Journals mustn’t penalize authors who use AI for language support]]></content:encoded>
+            <dc:title><![CDATA[Journals mustn’t penalize authors who use AI for language support]]></dc:title>
+            <dc:creator>Basem E. Keshta</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04184-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-04184-8</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04184-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04184-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03980-6">
+            <title><![CDATA[‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03980-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-03980-6">doi:10.1038/d41586-026-03980-6</a></p>Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.]]></content:encoded>
+            <dc:title><![CDATA[‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03980-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-03980-6</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03980-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03980-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04097-6">
+            <title><![CDATA[Fixing a hole in vertebrate evolution]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04097-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 22 December 2026; <a href="https://www.nature.com/articles/d41586-026-04097-6">doi:10.1038/d41586-026-04097-6</a></p>The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.]]></content:encoded>
+            <dc:title><![CDATA[Fixing a hole in vertebrate evolution]]></dc:title>
+            <dc:creator>Tetsuto Miyashita</dc:creator><dc:creator>Paulina Hanzelova</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04097-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-22; | doi:10.1038/d41586-026-04097-6</dc:source>
+            <dc:date>2026-12-22</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04097-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04097-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11555-8">
+            <title><![CDATA[Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11555-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/s41586-026-11555-8">doi:10.1038/s41586-026-11555-8</a></p>Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes]]></dc:title>
+            <dc:creator>Kwang-Soo Kim</dc:creator><dc:creator>Cory Gardner</dc:creator><dc:creator>Alissa Cullen</dc:creator><dc:creator>Jalin A. Stelzer</dc:creator><dc:creator>Kevin Cho</dc:creator><dc:creator>Ashish Sharma</dc:creator><dc:creator>Mati T. Nemera</dc:creator><dc:creator>Travis Law</dc:creator><dc:creator>Huma Naz</dc:creator><dc:creator>Guoyan Zhao</dc:creator><dc:creator>Harrison W. Gabel</dc:creator><dc:creator>Gary J. Patti</dc:creator><dc:creator>Erik S. Musiek</dc:creator><dc:creator>Tae-Hyuk Ahn</dc:creator><dc:creator>Jason J. Yi</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11555-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/s41586-026-11555-8</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11555-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11555-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04166-w">
+            <title><![CDATA[Rest Ye Merry, Scientists: a song for this year's science news]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04166-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-04166-w">doi:10.1038/d41586-026-04166-w</a></p>A scientific year in review, carol-style.]]></content:encoded>
+            <dc:title><![CDATA[Rest Ye Merry, Scientists: a song for this year's science news]]></dc:title>
+            <dc:creator>Maren Hunsberger</dc:creator><dc:creator>Nick Petrić Howe</dc:creator><dc:creator>Catriona Clarke</dc:creator><dc:creator>Shamini Bundell</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04166-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-04166-w</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04166-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04166-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04133-5">
+            <title><![CDATA[US NSF pushes for fast-track PhDs for science students]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04133-5</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-04133-5">doi:10.1038/d41586-026-04133-5</a></p>The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.]]></content:encoded>
+            <dc:title><![CDATA[US NSF pushes for fast-track PhDs for science students]]></dc:title>
+            <dc:creator>Kaia Glickman</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04133-5</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-04133-5</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04133-5</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04133-5</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03968-2">
+            <title><![CDATA[How to spot the career wins sitting in your inbox]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03968-2</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-03968-2">doi:10.1038/d41586-026-03968-2</a></p>Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.]]></content:encoded>
+            <dc:title><![CDATA[How to spot the career wins sitting in your inbox]]></dc:title>
+            <dc:creator>Claire Hart</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03968-2</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-03968-2</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03968-2</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03968-2</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11551-y">
+            <title><![CDATA[Author Correction: Towards autonomous medical artificial intelligence agents]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11551-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/s41586-026-11551-y">doi:10.1038/s41586-026-11551-y</a></p>Author Correction: Towards autonomous medical artificial intelligence agents]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Towards autonomous medical artificial intelligence agents]]></dc:title>
+            <dc:creator>Dyke Ferber</dc:creator><dc:creator>Lars Hilgers</dc:creator><dc:creator>Christiane Höper</dc:creator><dc:creator>Benedict Kinny-Köster</dc:creator><dc:creator>Jan-Niklas Eckardt</dc:creator><dc:creator>Katharina Egger-Heidrich</dc:creator><dc:creator>Marius Bill</dc:creator><dc:creator>Martin M. K. Schneider</dc:creator><dc:creator>Jan Clusmann</dc:creator><dc:creator>Lejla Kadric</dc:creator><dc:creator>Marcel Oehme</dc:creator><dc:creator>Maximilian Mayrhofer-Schmid</dc:creator><dc:creator>Alexander Oeser</dc:creator><dc:creator>Georg Wölflein</dc:creator><dc:creator>Isabella C. Wiest</dc:creator><dc:creator>Jan Moritz Middeke</dc:creator><dc:creator>A. John Iafrate</dc:creator><dc:creator>Daniel Truhn</dc:creator><dc:creator>Dirk Jäger</dc:creator><dc:creator>Jakob Nikolas Kather</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11551-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/s41586-026-11551-y</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11551-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11551-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04045-4">
+            <title><![CDATA[Artificial general intelligence is coming: taming it will require democratic reforms]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04045-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-04045-4">doi:10.1038/d41586-026-04045-4</a></p>AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.]]></content:encoded>
+            <dc:title><![CDATA[Artificial general intelligence is coming: taming it will require democratic reforms]]></dc:title>
+            <dc:creator>Henry Farrell</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04045-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-04045-4</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04045-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04045-4</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04177-7">
+            <title><![CDATA[Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04177-7</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-04177-7">doi:10.1038/d41586-026-04177-7</a></p>The company has already filed patent applications related to some of its early findings from the initiative.]]></content:encoded>
+            <dc:title><![CDATA[Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny]]></dc:title>
+            <dc:creator>Elie Dolgin</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04177-7</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-04177-7</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04177-7</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04177-7</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03477-2">
+            <title><![CDATA[Microbe mug shots: what drawing cartoons taught me about communicating science]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03477-2</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-03477-2">doi:10.1038/d41586-026-03477-2</a></p>Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.]]></content:encoded>
+            <dc:title><![CDATA[Microbe mug shots: what drawing cartoons taught me about communicating science]]></dc:title>
+            <dc:creator>Marta Tufet Bayona</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03477-2</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-03477-2</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03477-2</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03477-2</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04135-3">
+            <title><![CDATA[Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04135-3</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 21 December 2026; <a href="https://www.nature.com/articles/d41586-026-04135-3">doi:10.1038/d41586-026-04135-3</a></p>Those who participate in trials of cell and gene therapies — especially children — need better protection.]]></content:encoded>
+            <dc:title><![CDATA[Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance]]></dc:title>
+            <dc:creator>Jiayou Shi</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04135-3</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-21; | doi:10.1038/d41586-026-04135-3</dc:source>
+            <dc:date>2026-12-21</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04135-3</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04135-3</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04164-y">
+            <title><![CDATA[100 Years of Attenborough: a festive song by <i>Nature</i>]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04164-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 19 December 2026; <a href="https://www.nature.com/articles/d41586-026-04164-y">doi:10.1038/d41586-026-04164-y</a></p>To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.]]></content:encoded>
+            <dc:title><![CDATA[100 Years of Attenborough: a festive song by <i>Nature</i>]]></dc:title>
+            <dc:creator>Nick Petrić Howe</dc:creator><dc:creator>Maren Hunsberger</dc:creator><dc:creator>Catriona Clarke</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04164-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-19; | doi:10.1038/d41586-026-04164-y</dc:source>
+            <dc:date>2026-12-19</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04164-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04164-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11216-w">
+            <title><![CDATA[Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11216-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/s41586-026-11216-w">doi:10.1038/s41586-026-11216-w</a></p>Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria]]></dc:title>
+            <dc:creator>Olga Martins de Brito</dc:creator><dc:creator>Luca Scorrano</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11216-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/s41586-026-11216-w</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11216-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11216-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04046-3">
+            <title><![CDATA[Magical leaves and dug-up poetry: Books in brief]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04046-3</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04046-3">doi:10.1038/d41586-026-04046-3</a></p>Andrew Robinson reviews five of the best science picks.]]></content:encoded>
+            <dc:title><![CDATA[Magical leaves and dug-up poetry: Books in brief]]></dc:title>
+            <dc:creator>Andrew Robinson</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04046-3</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04046-3</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04046-3</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04046-3</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11410-w">
+            <title><![CDATA[Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11410-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/s41586-026-11410-w">doi:10.1038/s41586-026-11410-w</a></p>Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene]]></dc:title>
+            <dc:creator>Zexu Li</dc:creator><dc:creator>Wenxuan Wang</dc:creator><dc:creator>Fajie Wang</dc:creator><dc:creator>Zaizhe Zhang</dc:creator><dc:creator>Qiu Yang</dc:creator><dc:creator>Kenji Watanabe</dc:creator><dc:creator>Takashi Taniguchi</dc:creator><dc:creator>X. C. Xie</dc:creator><dc:creator>Jie Wang</dc:creator><dc:creator>Kaihui Liu</dc:creator><dc:creator>Zhida Song</dc:creator><dc:creator>Xiaobo Lu</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11410-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/s41586-026-11410-w</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11410-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11410-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04172-y">
+            <title><![CDATA[Briefing Chat: What's in store for AI in 2027?]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04172-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04172-y">doi:10.1038/d41586-026-04172-y</a></p>We hear what scientists at the NeurIPS AI conference think the next year holds.]]></content:encoded>
+            <dc:title><![CDATA[Briefing Chat: What's in store for AI in 2027?]]></dc:title>
+            <dc:creator>Benjamin Thompson</dc:creator><dc:creator>Elizabeth Gibney</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04172-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04172-y</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04172-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04172-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04162-0">
+            <title><![CDATA[A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04162-0</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04162-0">doi:10.1038/d41586-026-04162-0</a></p>Stone tools indicate that a population lived in Arabia for a time — researchers are debating whether they migrated from Africa.]]></content:encoded>
+            <dc:title><![CDATA[A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin]]></dc:title>
+            <dc:creator>Mohammed El-Said</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04162-0</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04162-0</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04162-0</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04162-0</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04091-y">
+            <title><![CDATA[The nostalgia trap]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04091-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04091-y">doi:10.1038/d41586-026-04091-y</a></p>Better by design.]]></content:encoded>
+            <dc:title><![CDATA[The nostalgia trap]]></dc:title>
+            <dc:creator>M. J. Pettit</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04091-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04091-y</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04091-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04091-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04073-0">
+            <title><![CDATA[The setbacks that catapulted these 14 scientists to career success]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04073-0</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04073-0">doi:10.1038/d41586-026-04073-0</a></p>Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.]]></content:encoded>
+            <dc:title><![CDATA[The setbacks that catapulted these 14 scientists to career success]]></dc:title>
+            <dc:creator>Nada Soufi</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04073-0</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04073-0</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04073-0</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04073-0</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03778-6">
+            <title><![CDATA[Developing your grant-proposal playbook]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03778-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-03778-6">doi:10.1038/d41586-026-03778-6</a></p>Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.]]></content:encoded>
+            <dc:title><![CDATA[Developing your grant-proposal playbook]]></dc:title>
+            <dc:creator>N. G. Boeck</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03778-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-03778-6</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03778-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03778-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03912-4">
+            <title><![CDATA[European research funding under threat as ‘runner up’ schemes face budget cuts]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03912-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-03912-4">doi:10.1038/d41586-026-03912-4</a></p>Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.]]></content:encoded>
+            <dc:title><![CDATA[European research funding under threat as ‘runner up’ schemes face budget cuts]]></dc:title>
+            <dc:creator>Elliot Yates</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03912-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-03912-4</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03912-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03912-4</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04094-9">
+            <title><![CDATA[The super El Niño is spurring an ‘unprecedented’ surge of CO<sub>2</sub> in Earth’s atmosphere]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04094-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04094-9">doi:10.1038/d41586-026-04094-9</a></p>Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.]]></content:encoded>
+            <dc:title><![CDATA[The super El Niño is spurring an ‘unprecedented’ surge of CO<sub>2</sub> in Earth’s atmosphere]]></dc:title>
+            <dc:creator>James Dinneen</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04094-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04094-9</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04094-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04094-9</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04106-8">
+            <title><![CDATA[Five AI discoveries from the world’s biggest machine-learning conference]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04106-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04106-8">doi:10.1038/d41586-026-04106-8</a></p>The inclusion of watermarking or random characters can change the accuracy of model outputs.]]></content:encoded>
+            <dc:title><![CDATA[Five AI discoveries from the world’s biggest machine-learning conference]]></dc:title>
+            <dc:creator>Mohana Basu</dc:creator><dc:creator>Elizabeth Gibney</dc:creator><dc:creator>Rachel Fieldhouse</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04106-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04106-8</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04106-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04106-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04144-2">
+            <title><![CDATA[Speed up retractions — or slow down publication]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04144-2</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 18 December 2026; <a href="https://www.nature.com/articles/d41586-026-04144-2">doi:10.1038/d41586-026-04144-2</a></p>Journals are quick to promise rapid publication times. What if they had to do the same for corrections?]]></content:encoded>
+            <dc:title><![CDATA[Speed up retractions — or slow down publication]]></dc:title>
+            <dc:creator>Adam Marcus</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04144-2</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-18; | doi:10.1038/d41586-026-04144-2</dc:source>
+            <dc:date>2026-12-18</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04144-2</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04144-2</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04072-1">
+            <title><![CDATA[Peptide cuts weight and appetite — without side effects of GLP-1 drugs]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04072-1</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04072-1">doi:10.1038/d41586-026-04072-1</a></p>Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.]]></content:encoded>
+            <dc:title><![CDATA[Peptide cuts weight and appetite — without side effects of GLP-1 drugs]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-04072-1</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04072-1</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04072-1</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04072-1</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04132-6">
+            <title><![CDATA[Naked mole rats can breathe through their skin]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04132-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04132-6">doi:10.1038/d41586-026-04132-6</a></p>A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.]]></content:encoded>
+            <dc:title><![CDATA[Naked mole rats can breathe through their skin]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-04132-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04132-6</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04132-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04132-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04168-8">
+            <title><![CDATA[Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04168-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04168-8">doi:10.1038/d41586-026-04168-8</a></p>An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in superconductivity and the morality of creating ‘digital hells’.]]></content:encoded>
+            <dc:title><![CDATA[Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample]]></dc:title>
+            <dc:creator>Jacob Smith</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04168-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04168-8</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04168-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04168-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04022-x">
+            <title><![CDATA[No oxygen? No problem! Simplifying the synthesis of anaerobic proteins]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04022-x</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04022-x">doi:10.1038/d41586-026-04022-x</a></p>Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.]]></content:encoded>
+            <dc:title><![CDATA[No oxygen? No problem! Simplifying the synthesis of anaerobic proteins]]></dc:title>
+            <dc:creator>Amber Dance</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04022-x</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04022-x</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04022-x</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04022-x</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03873-8">
+            <title><![CDATA[What does Jason Arday’s death mean for sociology?]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03873-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-03873-8">doi:10.1038/d41586-026-03873-8</a></p>Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.]]></content:encoded>
+            <dc:title><![CDATA[What does Jason Arday’s death mean for sociology?]]></dc:title>
+            <dc:creator>Christine Ro</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03873-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-03873-8</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03873-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03873-8</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04053-4">
+            <title><![CDATA[Scientists vow to protect academic freedom after far-right win in Germany]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04053-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04053-4">doi:10.1038/d41586-026-04053-4</a></p>Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented.]]></content:encoded>
+            <dc:title><![CDATA[Scientists vow to protect academic freedom after far-right win in Germany]]></dc:title>
+            <dc:creator>Diana Kwon</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04053-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04053-4</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04053-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04053-4</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03975-3">
+            <title><![CDATA[Science in 2027: the discoveries to watch for in the coming year]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03975-3</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-03975-3">doi:10.1038/d41586-026-03975-3</a></p>AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.]]></content:encoded>
+            <dc:title><![CDATA[Science in 2027: the discoveries to watch for in the coming year]]></dc:title>
+            <dc:creator>Miryam Naddaf</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03975-3</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-03975-3</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03975-3</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03975-3</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04134-4">
+            <title><![CDATA[Gene-editing animal study retracted following death of child]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04134-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04134-4">doi:10.1038/d41586-026-04134-4</a></p>The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.]]></content:encoded>
+            <dc:title><![CDATA[Gene-editing animal study retracted following death of child]]></dc:title>
+            <dc:creator>Rachel Fieldhouse</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04134-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04134-4</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04134-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04134-4</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04158-w">
+            <title><![CDATA[This Moon rock could be long-sought piece of lunar mantle]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04158-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04158-w">doi:10.1038/d41586-026-04158-w</a></p>The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.]]></content:encoded>
+            <dc:title><![CDATA[This Moon rock could be long-sought piece of lunar mantle]]></dc:title>
+            <dc:creator>Jonathan O’Callaghan</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04158-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04158-w</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04158-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04158-w</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03860-z">
+            <title><![CDATA[Retinas, robots and rainforests: experts explain a year of remarkable science]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03860-z</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-03860-z">doi:10.1038/d41586-026-03860-z</a></p>Highlights from News & Views published in 2026.]]></content:encoded>
+            <dc:title><![CDATA[Retinas, robots and rainforests: experts explain a year of remarkable science]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03860-z</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-03860-z</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03860-z</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03860-z</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04156-y">
+            <title><![CDATA[Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04156-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04156-y">doi:10.1038/d41586-026-04156-y</a></p>Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.]]></content:encoded>
+            <dc:title><![CDATA[Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them]]></dc:title>
+            <dc:creator>Elie Dolgin</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04156-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04156-y</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04156-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04156-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11536-x">
+            <title><![CDATA[Descriptor-guided coordination engineering for perovskite–CIGS tandems]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11536-x</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/s41586-026-11536-x">doi:10.1038/s41586-026-11536-x</a></p>Descriptor-guided coordination engineering for perovskite–CIGS tandems]]></content:encoded>
+            <dc:title><![CDATA[Descriptor-guided coordination engineering for perovskite–CIGS tandems]]></dc:title>
+            <dc:creator>Zhongyang Zhang</dc:creator><dc:creator>Peng Sun</dc:creator><dc:creator>Jun Li</dc:creator><dc:creator>Hang Shang</dc:creator><dc:creator>Chongyan Lian</dc:creator><dc:creator>Tao Li</dc:creator><dc:creator>Zhenhuang Su</dc:creator><dc:creator>Fengtao Pei</dc:creator><dc:creator>Shiju Lin</dc:creator><dc:creator>Quanhong Han</dc:creator><dc:creator>Zhanshuo Wang</dc:creator><dc:creator>Kewei Su</dc:creator><dc:creator>Jing Wei</dc:creator><dc:creator>Qi Henry Chen</dc:creator><dc:creator>Yue Zhou</dc:creator><dc:creator>Dongxu Lin</dc:creator><dc:creator>Xinmeng Zhuang</dc:creator><dc:creator>Tinglu Song</dc:creator><dc:creator>Guilin Liu</dc:creator><dc:creator>Chunpeng Chai</dc:creator><dc:creator>Christoph Joseph Brabec</dc:creator><dc:creator>Huanping Zhou</dc:creator><dc:creator>Yan Jiang</dc:creator><dc:creator>Qi Chen</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11536-x</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/s41586-026-11536-x</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11536-x</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11536-x</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04116-6">
+            <title><![CDATA[AI flags hundreds of papers with data seemingly created by random number generators]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04116-6</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 17 December 2026; <a href="https://www.nature.com/articles/d41586-026-04116-6">doi:10.1038/d41586-026-04116-6</a></p>Large-scale literature searches powered by artificial intelligence have raised concerns about both the integrity of research and the methods used to audit studies.]]></content:encoded>
+            <dc:title><![CDATA[AI flags hundreds of papers with data seemingly created by random number generators]]></dc:title>
+            <dc:creator>Miryam Naddaf</dc:creator><dc:creator>Dan Garisto</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04116-6</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-17; | doi:10.1038/d41586-026-04116-6</dc:source>
+            <dc:date>2026-12-17</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04116-6</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04116-6</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04075-y">
+            <title><![CDATA[Light from a lonely planet hints at a trio of exomoons]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04075-y</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 16 December 2026; <a href="https://www.nature.com/articles/d41586-026-04075-y">doi:10.1038/d41586-026-04075-y</a></p>Young, star-forming regions might be a good place to detect elusive extrasolar satellites.]]></content:encoded>
+            <dc:title><![CDATA[Light from a lonely planet hints at a trio of exomoons]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-04075-y</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-16; | doi:10.1038/d41586-026-04075-y</dc:source>
+            <dc:date>2026-12-16</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04075-y</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04075-y</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/s41586-026-11526-z">
+            <title><![CDATA[Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11526-z</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 16 December 2026; <a href="https://www.nature.com/articles/s41586-026-11526-z">doi:10.1038/s41586-026-11526-z</a></p>Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>]]></dc:title>
+            <dc:creator>Avi Shragai</dc:creator><dc:creator>Ezekiel Horsley</dc:creator><dc:creator>Subin Kim</dc:creator><dc:creator>Young-June Kim</dc:creator><dc:creator>B. J. Ramshaw</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11526-z</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-16; | doi:10.1038/s41586-026-11526-z</dc:source>
+            <dc:date>2026-12-16</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11526-z</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11526-z</prism:url>
+        </item>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-04137-1">
+            <title><![CDATA[Europe embarks on human spaceflight programme in ‘historic’ move]]></title>
+            <link>https://www.nature.com/articles/d41586-026-04137-1</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 16 December 2026; <a href="https://www.nature.com/articles/d41586-026-04137-1">doi:10.1038/d41586-026-04137-1</a></p>The region depends heavily on NASA to fly astronauts to space — now it has decided to end its reliance on partners.]]></content:encoded>
+            <dc:title><![CDATA[Europe embarks on human spaceflight programme in ‘historic’ move]]></dc:title>
+            <dc:creator>Elizabeth Gibney</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-04137-1</dc:identifier>
+            <dc:source>Nature, Published online: 2026-12-16; | doi:10.1038/d41586-026-04137-1</dc:source>
+            <dc:date>2026-12-16</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-04137-1</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-04137-1</prism:url>
+        </item>
+    
+</rdf:RDF>
