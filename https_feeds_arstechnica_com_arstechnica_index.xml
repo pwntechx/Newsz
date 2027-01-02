@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>Ars Technica</title>
+        <atom:link href="https://arstechnica.com/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Sat, 02 Jan 2027 12:17:43 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>Exotic quantum vortexes can be modeled with soap bubbles</title>
+                <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
+                                    <comments>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 19:01:50 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Physics]]></category>
+		<category><![CDATA[quantum mechanics]]></category>
+		<category><![CDATA[soap bubbles]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</guid>
+
+                                    <description>
+                        <![CDATA[Math describing a soap solution flowing past an obstacle matches quantum behavior.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In quantum fluids, huge numbers of particles share a single quantum state and behave as one, which allows them to flow without any friction. Most of these fluids exist only at temperatures close to absolute zero, and the waves that form in them usually span mere micrometers. In a new Science Advances study from Beijing, Tsinghua University researchers Yu Zhao and Haitao Xu recreated similar waves in something a bit more mundane: a film of water and dish soap running between two nylon wires.</p>
+<p>It turned out the ripples in the soap have the same distinctive shape observed in quantum fluids because, for small waves, both obey nearly the same math. The study authors suggest a relatively inexpensive tabletop experiment could tell physicists what to look for in systems that are much harder to study.</p>
+<h2>A quantum wake</h2>
+<p>The pattern an object leaves as it moves through a fluid depends on how fast waves of different lengths travel in that fluid. In air, all sound waves move at the same speed. When a jet flies faster than that, the waves pile up behind it into a neat cone, which we experience as a sonic boom. In deep water, long waves travel faster than short ones, and that gives boats their feathery, V-shaped wakes.</p><p><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>18</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-500x500.jpg" width="500" height="500" />
+<media:credit>Jena Ardell</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Bacterial debris can reset cells&#039; internal clocks</title>
+                <link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</link>
+                                    <comments>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 17:01:02 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[bacteria]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[circadian clocks]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</guid>
+
+                                    <description>
+                        <![CDATA[Different cells respond differently, and we don't know what mediates the effect.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock. These cellular clocks stay matched to the outside world by taking cues from things like light, temperature, and mealtimes.</p>
+<p>Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found bacteria can also set those cellular clocks. In lab dishes, exposure to bacteria shifted the clocks of mouse cells by as much as 12 hours, even when the bacteria were dead. Human cells, plants, and algae also responded, though less dramatically. The team suggests that microbes, which live inside us and nearly everywhere around us, may be another timekeeping signal that has gone largely unrecognized.</p>
+<h2>A cellular clock</h2>
+<p>The body’s master clock sits in the brain, where it receives information about light from the eyes. It coordinates countless smaller clocks in the liver, lungs, skin, and other tissues. All of these clocks run on a feedback loop. One pair of proteins switches on the genes for two others, called PER and CRY. As PER and CRY build up, they shut down the pair that started the process, which stops their own production. As these proteins gradually break down, the block lifts, and the cycle starts over, roughly once a day.</p><p><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>9</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-500x500.jpg" width="500" height="500" />
+<media:credit>J Studios</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Meet the NSA&#039;s top secret hidden figures: the Queens of Code</title>
+                <link>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/</link>
+                                    <comments>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 16:21:15 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[books]]></category>
+		<category><![CDATA[history of computing]]></category>
+		<category><![CDATA[National Security Agency]]></category>
+		<category><![CDATA[women in computing]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/</guid>
+
+                                    <description>
+                        <![CDATA[Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Ask someone to name a historical female computer scientist and they'll likely point to Ada Lovelace, Grace Hopper, or  <a href="https://arstechnica.com/science/2026/10/r-i-p-margaret-hamilton-whose-code-saved-the-apollo-11-moon-landing/">Margaret Hamilton</a>. Very few people would cite Dottie Toplitzky Blum, Virginia Jenkins Riley, or Nancy Welker, all of whom worked for the US National Security Agency (NSA) as computer programmers during the 1960s, 1970s, and 1980s. They and other unsung heroines at the forefront of computer technology during those decades finally get their due in a recent book, <a href="https://www.amazon.com/Queens-Code-Inspiring-Computing-Technology/dp/0262049473/"><em>Queens of Code: Inspiring True Stories from NSA's Computing Women</em></a>, by Eileen Buckholtz</p>
+<p>Buckholtz is a prolific author, having published more than 40 books for all ages, including co-authoring the <a href="https://www.goodreads.com/series/84268-micro-adventure">Micro Adventure series</a> for children with Ruth Glick. But she also spent 30 years working as a computer scientist for the NSA. Even then, she was interested in writing, but the one thing she couldn't write about was her NSA work. "I thought, I'm really sitting on the best story ever. But I had signed security agreements not to disclose classified material," she told Ars, and breaking them could lead to a prison sentence. "It wasn't an empty threat."</p>
+<p>Buckholtz revisited the idea when Liz Mundy published <a href="https://www.amazon.com/Code-Girls-Untold-American-Breakers/dp/0316352535"><em>Code Girls: The Untold Story of the American Women Code Breakers of World War II</em></a> in 2017, drawing on recently declassified material from that era. A trip to the National Museum of Computing the following year strengthened her resolve. "This beautiful museum was full of stories about all the men who had contributed to computers and computer science, but there were only two women," Buckholtz recalled. "I had worked with over 150 women during the 30 years I was at the NSA, so that didn't sit well with me."</p><p><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>22</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-500x500-1798727981.jpg" width="500" height="500" />
+<media:credit>MIT Press</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Disney rings in the new year with full trailer for Ahsoka S2</title>
+                <link>https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/</link>
+                                    <comments>https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 14:11:07 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[ahsoka]]></category>
+		<category><![CDATA[disney plus]]></category>
+		<category><![CDATA[entertainment]]></category>
+		<category><![CDATA[Lucasfilm]]></category>
+		<category><![CDATA[Star Wars]]></category>
+		<category><![CDATA[streaming television]]></category>
+		<category><![CDATA[Trailers]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/</guid>
+
+                                    <description>
+                        <![CDATA["I had a vision. I saw gods, wars, and the dark side."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/fxsU7IsaJm0?start=0&amp;wmode=transparent"></div></div></div>
+<p>We haven't seen much about the second season of <a href="https://en.wikipedia.org/wiki/Star_Wars%3A_Ahsoka">Ahsoka</a> since the first teaser <a href="https://arstechnica.com/culture/2026/08/visionquest-trailer-kicks-off-disneys-d23-fan-event/">dropped</a> during last summer's D23 fan event. Disney+ chose to ring in the new year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be action-packed.</p>
+<p><strong>(Spoilers for S1 below.)</strong></p>
+<p><a href="https://arstechnica.com/culture/2026/08/visionquest-trailer-kicks-off-disneys-d23-fan-event/">Previously</a>: The Jedi Padawan of Anakin Skywalker, Ahsoka was <a href="https://en.wikipedia.org/wiki/Ahsoka_Tano">introduced</a> as a supporting character in 2008’s animated film <em>Star Wars: The Clone Wars</em> and the subsequent animated series. The character returned in the sequel series <i><a title="Star Wars Rebels" href="https://en.wikipedia.org/wiki/Star_Wars_Rebels">Star Wars Rebels</a></i> (2014–2018) as a member of the Rebel Alliance, operating under the codename Fulcrum, and made numerous other cameo appearances in the extended Star Wars universe. Rosario Dawson’s live-action version made her debut in <em>The Mandalorian</em>‘s second season. She also appeared briefly in <em><a href="https://arstechnica.com/gaming/2022/02/review-the-book-of-boba-fett-is-lots-of-fun-but-its-really-the-mandalorian-2-5/" data-uri="9f2c593fa07ebd8b7cb997a99ac95e0c">The Book of Boba Fett</a>.</em></p><p><a href="https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>58</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-500x500.jpg" width="500" height="500" />
+<media:credit>Disney+</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Strange prehistoric squid was the chunkiest of its kind</title>
+                <link>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/</link>
+                                    <comments>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Elizabeth Rayne]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[fossils]]></category>
+		<category><![CDATA[paleontology]]></category>
+		<category><![CDATA[Squid]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/</guid>
+
+                                    <description>
+                        <![CDATA[A "relict branch" of the squid family tree bulked up in a new environment.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Is it possible to recreate a soft-bodied animal that died millions of years ago based only on a small piece of bone it left behind? While soft tissues are rarely preserved, extinct squid ancestors known as <a href="https://onlinelibrary.wiley.com/doi/10.1111/gto.12409">belemnites</a> had a cylindrical, slightly tapered internal skeleton known as a <a href="https://nora.nerc.ac.uk/id/eprint/13035/8/2009_Xavier%20Cherel_beak%20guide%20corrected%2022SET2017.pdf">rostrum</a> (not to be confused with the hard beak of existing squid that is also called the rostrum). It is this posterior structure that has earned <i>Wyoteuthis linsterorum </i>the distinction of being the thickest squid ever.</p>
+<p>Millions of belemnite rostrums, nicknamed “squid butts,” have surfaced during paleontological excavations at the <a href="https://wyomingdinosaurcenter.org/4629-2/">Sundance Formation</a> in Wyoming. This only seems bizarre because the region is now a landlocked expanse of shale and sandstone. About 168 to 157 million years ago, during the Middle to Late Jurassic, it was at the bottom of a prehistoric inland sea that stretched across much of the northwestern United States.</p>
+<p>Most Sundance belemnite fossils are much narrower than two specimens unearthed by paleontologist Bill Wahl and his research team. Wahl, of the Wyoming Dinosaur Center, recognized that these belemnite rostra needed further observation. Those observations revealed the oddity that would later be called <i>Wyoteuthis linsterorum.</i></p><p><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>17</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-500x500.jpg" width="500" height="500" />
+<media:credit>Layne Kennedy</media:credit><media:text>Despite being soft bodied, squid remains have fossilized.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+                <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+                                    <comments>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[AI drones]]></category>
+		<category><![CDATA[delivery drones]]></category>
+		<category><![CDATA[delivery robots]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[killer robots]]></category>
+		<category><![CDATA[military drones]]></category>
+		<category><![CDATA[military robots]]></category>
+		<category><![CDATA[physical AI]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[robots]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</guid>
+
+                                    <description>
+                        <![CDATA[Physical AI trends to watch are remaking work, war, and robotics supply chains.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories.</p>
+<p>Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods.</p>
+<p>Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities.</p><p><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>23</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-500x500.jpg" width="500" height="500" />
+<media:credit>Chris Machian/Omaha World-Herald via Getty Images</media:credit><media:text>Delivery drones land at the Amazon Papillion fulfillment center in Papillion, Nebraska on November 24, 2026.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Amazon&#039;s “indigenous breads,” thought to be a fungus, were actually bread</title>
+                <link>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jacek Krywko]]>
+                </dc:creator>
+                <pubDate>Thu, 31 Dec 2026 13:00:55 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[anthropology]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[bread]]></category>
+		<category><![CDATA[chemistry]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/</guid>
+
+                                    <description>
+                        <![CDATA[Misidentified as fungus, humans apparently prepared them and stored them in the soil.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>People living in the Amazon sometimes dig up strange lumps while planting their gardens or walking forest trails. They are dark on the outside, pale inside, and soft when they first come out of the ground. Locals call them pães-de-índio, “indigenous breads,” and some say they're good to eat if you slice them and fry them in a pan. For decades, though, scientists thought they were something else entirely: the growth of an underground fungus. Now, it turns out the locals were right.</p>
+<p>A team of archaeologists led by Laura Pereira Furquim of the University of São Paulo, Brazil, analyzed 44 of these lumps and confirmed they are breads, some made as early as the 13th century and deliberately buried for storage.</p>
+<h2>Amazonian truffles</h2>
+<p>The oldest known bread, found in Jordan, is about 14,400 years old. Ancient bread there and elsewhere usually turns up as charred crumbs that fell into an oven. In the Amazon, the record was blank. Tropical soils teem with microbes, so organic remains rarely survive. “Here, we don't have any record of research that could identify bread pieces in archaeological sites,” Furquim said.</p><p><a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>106</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-500x500.jpg" width="500" height="500" />
+<media:credit>Jordi Romo</media:credit></media:content>
+            </item>
+                    <item>
+                <title>The best cars Ars Technica drove in 2026</title>
+                <link>https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/</link>
+                                    <comments>https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jonathan M. Gitlin]]>
+                </dc:creator>
+                <pubDate>Thu, 31 Dec 2026 12:00:03 +0000</pubDate>
+                		<category><![CDATA[Cars]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[car review]]></category>
+		<category><![CDATA[First drive]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/</guid>
+
+                                    <description>
+                        <![CDATA[Here are the vehicles that pushed our buttons this year—in a good way.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump administration to hobble electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024.</p>
+<h2>By the numbers</h2>
+<p>That said, we drove quite a few new EVs this year, and plenty are on the affordable end of the spectrum. More than half of the 46 cars we either reviewed or first drove in 2026 were battery EVs—24 in total. Nine were hybrids, five of them plug-ins. And the remaining 13 used only internal combustion, sometimes with a 48 V mild hybrid.</p>
+<p>There was less variety when it came to body style, with 29 SUVs and crossovers. Sedans were even outnumbered by coupes, seven to nine. But we did get to drive at least one wagon.</p><p><a href="https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/">Read full article</a></p>
+<p><a href="https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>225</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson | Jonathan Gitlin</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Do drummers face higher death risk? An analysis of the Spinal Tap curse</title>
+                <link>https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Wed, 30 Dec 2026 21:07:58 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[BMJ Christmas issue]]></category>
+		<category><![CDATA[British Medical Journal]]></category>
+		<category><![CDATA[Spinal Tap]]></category>
+		<category><![CDATA[statistics]]></category>
+		<category><![CDATA[This is Spinal Tap]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/</guid>
+
+                                    <description>
+                        <![CDATA["Dozens of people spontaneously combust each year; it's just not widely reported."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>We are staunch <a href="https://en.wikipedia.org/wiki/This_Is_Spinal_Tap"><em>This is Spinal Tap</em></a> fans here at Ars Technica, so naturally we are familiar with the band's infamous "drummer curse." One of Spinal Tap's drummers perished in a "bizarre gardening accident"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just "a green globule" behind; and a fourth blew up onstage in the film's final concert scene.</p>
+<p>But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of <a href="https://www.bmj.com/content/bmj/395/bmj-2026-101536.full.pdf">a new study</a> published in the <a href="https://arstechnica.com/science/2012/12/bmjs-christmas-issue-where-scientists-show-off-a-sense-of-humor/">Christmas issue</a> of the British Medical Journal.</p>
+<p>Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific "papers." This year's crop covers such topics as statistical issues with <a href="https://www.bmj.com/content/395/bmj-2026-101438">Santa's classification</a> of children into "naughty" and "nice"; possible <a href="https://www.bmj.com/content/395/bmj-2026-101551">concussions suffered</a> by <em>Home Alone</em>'s "wet bandits," Harry and Marv; the efficacy of <a href="https://www.bmj.com/content/395/bmj-2026-101385">video game health potions</a>; and why the Roman use of <a href="https://www.bmj.com/content/395/bmj-2026-101637">electrical eels</a> to cure headaches would be unlikely to receive regulatory approval today. (Though given <a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/">our secretary of Health and Human Services in 2026</a>, my money would be on the eels getting fast-tracked through the process.)</p><p><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>171</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-500x500-1798661420.jpg" width="500" height="500" />
+<media:credit>Embassy Pictures</media:credit></media:content>
+            </item>
+                    <item>
+                <title>The Trump Administration doesn&#039;t have a science policy; it has four</title>
+                <link>https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Wed, 30 Dec 2026 20:12:33 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Science policy]]></category>
+		<category><![CDATA[trump administration]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/</guid>
+
+                                    <description>
+                        <![CDATA[The administration's approach to science is even more confused than it needs to be.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much. Democratic administrations have supported research and wanted to act on the scientific community's conclusions on issues like climate change and pollution; Republican administrations have supported research and wanted to avoid taking action on those same conclusions. Support for the research enterprise was a constant.</p>
+<p>The second Trump administration has been... different. When it comes to science-based policy decisions, they're like previous Republican administrations turned up to 11. They're not only refusing to act on scientific findings, but also attempting to roll back previous actions on everything from climate change to forever chemicals to mercury.</p>
+<p>But the administration's policy towards research itself has been nearly impossible to make sense out of. On the one hand, it's proposing <a href="https://arstechnica.com/science/2026/04/trumps-next-budget-once-again-calls-for-massive-cuts-to-science/">crippling cuts to science funding</a> and all but declaring <a href="https://arstechnica.com/culture/2025/04/resist-eggheads-universities-are-not-as-weak-as-they-have-chosen-to-be/">war on universities</a>. On the other hand they're promising to lead a <a href="https://arstechnica.com/science/2026/02/nih-head-still-angry-about-covid-wants-a-second-scientific-revolution/">second scientific revolution</a> and usher in a "<a href="https://arstechnica.com/science/2026/07/white-house-report-says-trump-can-usher-in-a-new-golden-age-of-science/">golden age of science</a>."</p><p><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>100</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-500x500.jpg" width="500" height="500" />
+<media:credit>Getty/Bloomberg/Anna Moneymaker/Alex Wong/Al Drago</media:credit><media:text>Clockwise from upper left: Michael Kratsios, RFK Jr., Jay Bhattacharya, and Russel Vought</media:text></media:content>
+            </item>
+                    <item>
+                <title>Customers paid the price for smart gadget companies’ growing pains in 2026</title>
+                <link>https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Scharon Harding]]>
+                </dc:creator>
+                <pubDate>Wed, 30 Dec 2026 13:00:27 +0000</pubDate>
+                		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[2026]]></category>
+		<category><![CDATA[consumer advocacy]]></category>
+		<category><![CDATA[smart home]]></category>
+		<category><![CDATA[software]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/</guid>
+
+                                    <description>
+                        <![CDATA[Op-ed: A fridge should keep food cold, even without the latest software. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[
+<p>Smart device owners have never had it easy. As early adopters of newly connected devices, they sometimes feel like a testing ground, forced to navigate<a href="https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks"> cybersecurity risks</a>, software bugs, inconsistent support, and high prices. In 2026, some of the missteps smart gadget companies made remind us that people can't—and shouldn't—have to navigate these obstacles alone.</p>
+<p>Part of the challenge is that devices like connected refrigerators and glasses are still nascent compared to some other consumer technologies. Vendors are continuously figuring out how to sustain these products and their businesses. Facing industry-wide hurdles, like managing and scaling infrastructure, keeping proprietary software up to date, and generating revenue, some of these companies forced customers to bear the brunt of their own growing pains.</p>
+<h2>Smart devices making a mess of mealtime</h2>
+<p>Sometimes software updates bring <a href="https://arstechnica.com/gadgets/2025/02/when-software-updates-actually-improve-instead-of-ruin-our-favorite-devices/">smart gadget owners exciting new features or improve functionality.</a> It’s understandable that updates can, on occasion, introduce bugs or flaws. These are certainly forgivable when the manufacturer addresses them promptly and effectively, with a clear explanation for customers. But when an update bricks devices, we’re left wondering if choosing a dumb version would be wiser.</p><p><a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>185</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp" type="image/webp" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-500x500.webp" width="500" height="500" />
+<media:credit>Petlibro</media:credit><media:text>Petlibro's Granary 2 smart pet feeder.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Prediction markets in 2026: We don&#039;t offer gambling. Judges: Yes you do.</title>
+                <link>https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jon Brodkin]]>
+                </dc:creator>
+                <pubDate>Wed, 30 Dec 2026 12:00:04 +0000</pubDate>
+                		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[cftc]]></category>
+		<category><![CDATA[event contracts]]></category>
+		<category><![CDATA[Kalshi]]></category>
+		<category><![CDATA[polymarket]]></category>
+		<category><![CDATA[prediction markets]]></category>
+		<category><![CDATA[trump administration]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/</guid>
+
+                                    <description>
+                        <![CDATA[One court after another rejects claim that sports event contracts aren't gambling.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don't offer gambling at all.</p>
+<p>Market leader Kalshi boasted in January 2025 of bringing "<a href="https://news.kalshi.com/p/game-on-kalshi-sports-trading-is-now-100-legal-in-all-50-states-2">100% legal sports trading to all 50 states</a>," even states that ban or heavily restrict sports gambling. Kalshi advertisements insist that "we operate under US law," and its lawyers argue that it doesn't have to follow state laws. But Kalshi sports bets are no longer available nationwide because of court rulings that forced the company to halt trading in certain states.</p>
+<p>Kalshi says its event contracts are swaps that cannot be regulated by state governments. When a Kalshi user risks money on the possibility of a specific sports outcome, the company says the user is not placing a bet but rather buying a "<a href="https://help.kalshi.com/en/articles/13823806-buying-yes-vs-selling-no">Yes contract</a>" for that outcome.</p><p><a href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>110</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-500x500-1783536860.jpg" width="500" height="500" />
+<media:credit>Getty Images | Bloomberg</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Politics overrules personal experience: partisanship and antidepressants</title>
+                <link>https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 20:41:40 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[antidepressants]]></category>
+		<category><![CDATA[Behavioral science]]></category>
+		<category><![CDATA[belief formation]]></category>
+		<category><![CDATA[partisanship]]></category>
+		<category><![CDATA[rfk jr]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/</guid>
+
+                                    <description>
+                        <![CDATA[Reading people info on RFK Jr.'s statements makes an existing polarization worse.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn't the only factor driving these differences in opinion, it's clear that partisans are more willing to adopt the views of their political peers and leadership.</p>
+<p>Now, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid medical data: antidepressant use. Earlier in 2026, Kennedy announced that the federal government would be seeking to <a href="https://arstechnica.com/health/2026/05/rfk-jr-plans-to-curb-antidepressants-which-he-falsely-compares-to-heroin/">discourage the use of antidepressants</a>. Albertson and Shepherd used polling to show that his statements on the matter seem to expand partisan views on the use of these drugs—even if people had personal experience with them.</p>
+<h2>Political polarization and polling</h2>
+<p>Antidepressants are essential tools for treating a variety of neurological ailments, and we have years of studies showing where they work, as well as many instances where they don't. But RFK Jr., whose misrepresentations of science <a href="https://arstechnica.com/author/beth/">are legion</a>, says that antidepressants are overprescribed and harder to quit than heroin. He has been unable to offer any evidence in support of his claims, as none exists.</p><p><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>138</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-500x500.jpg" width="500" height="500" />
+<media:credit>Alex Wong</media:credit><media:text>Regardless of politics, it's usually safe to assume RFK Jr. is wrong.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</title>
+                <link>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 18:10:01 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[egg drop challenge]]></category>
+		<category><![CDATA[hydrogels]]></category>
+		<category><![CDATA[materials science]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/</guid>
+
+                                    <description>
+                        <![CDATA[Five out of six times, the egg (including the yolk) was still intact after impact.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Egg drop competitions are <a href="https://arstechnica.com/science/2025/05/the-key-to-a-successful-egg-drop-experiment-drop-it-on-its-side/">a staple of physics classes</a>. Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It's not an easy feat; most of the dropped eggs break.</p>
+<p>Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost <a href="https://en.wikipedia.org/wiki/Hydrogel">hydrogel</a> developed by researchers at Tsinghua University in China. According to a <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80485">new paper</a> published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out:</p>
+<figure class="video ars-wp-video ars-wp-video--vertical">
+  <div class="mx-auto" style="max-width: 340px;">
+    <div class="wrapper ars-wp-video-wrapper relative" style="aspect-ratio: 0.56666666666667; max-height: 600px;">
+      <video class="wp-video-shortcode absolute w-full h-full object-contain left-0 top-0" id="video-2187804-1" width="408" height="720" preload="metadata" controls="controls"><source type="video/mp4" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eggdrop.mp4?_=1"></source>Credit: Zhuoyuan Lin et al., 2026</video>
+    </div>
+
+    <figcaption>
+      <span class="icon caption-arrow icon-drop-indicator"></span>
+      <div class="caption font-impact dusk:text-gray-300 mb-4 mt-2 inline-flex flex-row items-stretch gap-1 text-base leading-tight text-gray-400 dark:text-gray-300">
+    <div class="caption-icon bg-[left_top_5px] w-[10px] shrink-0"></div>
+    <div class="caption-content">
+      Credit: Zhuoyuan Lin et al., 2026
+
+          </div>
+  </div>
+    </figcaption>
+  </div>
+</figure>
+
+<p>From a physics standpoint, hydrogel is a non-Newtonian fluid, in this case of the <a href="https://arstechnica.com/science/2023/12/unlocking-the-secrets-of-oobleck-strange-stuff-thats-both-liquid-and-solid/">shear-thickening variety</a>. Ketchup, for instance, is also a shear-thickening non-Newtonian fluid, which is one reason smacking the bottom of the bottle doesn’t make the ketchup come out any faster—the application of force increases its viscosity. By contrast, non-drip paint exhibits a “shear-thinning” effect, brushing on easily but becoming more viscous once it’s on the wall. A <a href="https://www.pnas.org/doi/10.1073/pnas.2310088120">2023 study</a> on oobleck (a popular water-and-corn starch mixture used in science demonstrations) found that the friction between particles was critical to the liquid-to-solid transition, identifying a tipping point when the friction reached a certain level and the viscosity abruptly increased.</p><p><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>65</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-500x500-1748090947.jpg" width="500" height="500" />
+<media:credit>Ben Wildeboer/CC BY-SA 3.0</media:credit><media:text>A physics teacher drops a package designed to protect three eggs from a fall of 10 meters</media:text></media:content>
+            </item>
+                    <item>
+                <title>A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</title>
+                <link>https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/</link>
+                                    <comments>https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Beth Mole]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 13:00:18 +0000</pubDate>
+                		<category><![CDATA[Health]]></category>
+		<category><![CDATA[anti-vaccine]]></category>
+		<category><![CDATA[cancer drugs]]></category>
+		<category><![CDATA[GLP-1]]></category>
+		<category><![CDATA[health news]]></category>
+		<category><![CDATA[Lp(a)]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[mRNA cancer vaccines]]></category>
+		<category><![CDATA[obesity drugs]]></category>
+		<category><![CDATA[outbreak]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/</guid>
+
+                                    <description>
+                        <![CDATA[There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official.</p>
+<p><a href="https://arstechnica.com/health/2026/01/us-stiffs-who-hundreds-of-millions-as-it-officially-withdrawals/">The year began</a> with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics.</p>
+<p>As the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government's public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy.</p><p><a href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/">Read full article</a></p>
+<p><a href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>129</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-500x500.jpg" width="500" height="500" />
+<media:credit>Getty | teven Robinson Pictures</media:credit><media:text>Congratulations! it's a brand new year - and we're vaccinating it.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Film Technica: Our top picks for the best films of 2026</title>
+                <link>https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/</link>
+                                    <comments>https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 29 Dec 2026 12:00:15 +0000</pubDate>
+                		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Best of 2026]]></category>
+		<category><![CDATA[entertainment]]></category>
+		<category><![CDATA[film]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/</guid>
+
+                                    <description>
+                        <![CDATA[Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p><em><strong>Editor’s note:</strong> Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.</em></p>
+<p>Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.</p>
+<p>The entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there's a noticeable trend in this year's list, it's the dominance of smaller, independent production companies—especially A24, which got four entries.</p><p><a href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/">Read full article</a></p>
+<p><a href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>121</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Trump&#039;s attempts to prop up coal aren&#039;t working</title>
+                <link>https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 21:06:04 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[coal]]></category>
+		<category><![CDATA[electricity]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[gas]]></category>
+		<category><![CDATA[nuclear]]></category>
+		<category><![CDATA[solar]]></category>
+		<category><![CDATA[US Grid]]></category>
+		<category><![CDATA[Wind]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/</guid>
+
+                                    <description>
+                        <![CDATA[Coal is down over 6% from a year ago, with wind and solar still expanding.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation.</p>
+<p>(You can always find the most recent month's data, along with links to past months, at <a href="https://www.eia.gov/electricity/monthly/">the EIA website</a>.)</p>
+<p>If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent.</p><p><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>214</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-500x500.jpg" width="500" height="500" />
+<media:credit>Witthaya Prasongsin</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Scientists turned fish cells into lasers</title>
+                <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 19:35:02 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[biolasers]]></category>
+		<category><![CDATA[biomimicry]]></category>
+		<category><![CDATA[iridescence]]></category>
+		<category><![CDATA[lasers]]></category>
+		<category><![CDATA[photonic crystals]]></category>
+		<category><![CDATA[photonics]]></category>
+		<category><![CDATA[Physics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
+
+                                    <description>
+                        <![CDATA[No word on whether the fish were ill-tempered, before or after the lasers.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last year, <a href="https://arstechnica.com/science/2025/07/scientists-use-peacock-feathers-to-make-frickin-laser-beams/">we told</a> you about the discovery that iridescent peacock feathers can <a href="https://www.science.org/content/article/peacock-feathers-can-be-lasers?referrer=https%3A%2F%2Farstechnica.com%2F">emit laser light</a> when dyed multiple times—the <a href="https://www.science.org/content/article/peacock-feathers-can-be-lasers">first example</a> of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a <a href="https://pubs.aip.org/aip/app/article/11/12/126114/3410744/Laser-arrays-from-neon-tetra-iridophores-with">new paper</a> published in the journal APL Photonics.</p>
+<p><a href="https://arstechnica.com/science/2025/07/scientists-use-peacock-feathers-to-make-frickin-laser-beams/">As previously reported</a>, the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured. The scales of chitin (a polysaccharide common to insects) in butterfly wings, for example, are arranged like roof tiles. They form a <a href="https://io9.gizmodo.com/5783709/the-colorful-story-of-diffraction-grating">diffraction grating</a> that produces the entire spectrum of light, much like a prism.</p>
+<p>In the case of peacock feathers, it's the regular, periodic nanostructures of the <a class="mw-redirect" title="Barbule" href="https://en.wikipedia.org/wiki/Barbule">barbules</a>—fiber-like components composed of ordered melanin rods coated in keratin—that put out the iridescent colors. Different colors correspond to different spacing of the barbules.</p><p><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>47</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-500x500.jpg" width="500" height="500" />
+<media:credit>Liu et al., 2026</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Why zombie-ant corpses linger longer</title>
+                <link>https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 17:05:07 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Biology]]></category>
+		<category><![CDATA[Cordyceps]]></category>
+		<category><![CDATA[fungi]]></category>
+		<category><![CDATA[insects]]></category>
+		<category><![CDATA[zombie ants]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/</guid>
+
+                                    <description>
+                        <![CDATA[Infected ant cadavers lasted months longer than other infected arthropod remains.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The parasitic fungi in the <em>Cordyceps</em> genus have infiltrated popular culture via the zombie-apocalypse video game <a href="https://arstechnica.com/gaming/2013/06/the-last-of-us-review-me-you-and-the-infected/"><em>The Last of Us</em></a> (2013) and its <a href="https://arstechnica.com/gaming/2023/01/meet-the-real-zombifying-fungus-behind-the-fictional-last-of-us-outbreak/">TV adaptation</a>, in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species.</p>
+<p>As <a href="https://arstechnica.com/science/2019/07/study-zombie-ant-death-grip-comes-from-muscle-contractions-not-the-brain/">previously reported</a>, there are more than <a href="https://en.wikipedia.org/wiki/Cordyceps">400 different species</a> of <em>Cordyceps </em>fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. <em>Cordyceps </em>essentially turns its host into a zombie slave, compelling the ant to climb to the top of the nearest plant and clamp its tiny jaws in a death grip around a leaf or twig.</p>
+<p>The fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected ants’ mandibles to contract forcefully for that death-grip bite.</p><p><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>46</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-500x500.jpg" width="500" height="500" />
+<media:credit>Phil Hoenle</media:credit><media:text>The fungus &lt;em&gt;Ophiocordyceps llyodii&lt;/em&gt; bursts out of an infected ant.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Big scientific publisher down for five days due to cybersecurity incident</title>
+                <link>https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/</link>
+                                    <comments>https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Mon, 28 Dec 2026 15:13:05 +0000</pubDate>
+                		<category><![CDATA[Science]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[infosec]]></category>
+		<category><![CDATA[Nature]]></category>
+		<category><![CDATA[Scientific publishing]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[Springer]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/</guid>
+
+                                    <description>
+                        <![CDATA[So far, no details on what's gone wrong, or schedule for restoring access.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there's no indication of when it might be restored.</p>
+<p>Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded "503 Service Unavailable" message from the site's Fastly content delivery network saying "Backend is unhealthy." (This is the CDN telling visitors that its connectivity health check to Springer-Nature's origin server or servers is failing, which is what would happen if the origin is offline.)</p>
+<img width="1067" height="454" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM.png" class="fullwidth full" alt="Screenshot of a web page with the following text: Service Unavailable This Springer Nature service is currently unavailable. This could be due to abnormal network traffic or problems with our systems. We are working to resolve the issue. Error details: 503 Backend is unhealthy Server: cache-iad-kiad7000085-IAD Please try again later and thank-you for your patience." decoding="async" loading="lazy" srcset="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM.png 1067w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-640x272.png 640w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-1024x436.png 1024w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-768x327.png 768w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.49.54-AM-980x417.png 980w" sizes="auto, (max-width: 1067px) 100vw, 1067px">
+      Want to read some science over the holidays? You may be out of luck.
+    
+<p><a href="https://www.linkedin.com/messaging/">A statement</a> on the company's LinkedIn page is slightly more forthcoming. "Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident," it reads. "The team has proactively suspended some systems for security reasons while they investigate."</p><p><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>74</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-500x500.jpg" width="500" height="500" />
+<media:credit>Malte Mueller</media:credit></media:content>
+            </item>
+            </channel>
+</rss>
